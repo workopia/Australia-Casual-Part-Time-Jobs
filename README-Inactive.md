@@ -19226,4 +19226,73 @@
 <tr><td>Ventia</td><td>Customer Service Assistant</td><td>Brisbane Airport</td><td>2026-11-28</td></tr>
 <tr><td>Queensland Building and Constru…</td><td>Customer Service Officer, Queensland Building And Construction Commission</td><td>Mackay</td><td>2026-11-28</td></tr>
 <tr><td>PVH Corp.</td><td>Field Visual Merchandiser</td><td>Sydney</td><td>2026-11-28</td></tr>
+<tr><td>Queensland Health</td><td>Home Care Worker</td><td>Barcaldine +1</td><td>2026-11-29</td></tr>
+<tr><td>Family Centered Support Services</td><td>Youth Worker/team Member - Stanthorpe/warwick (january Intake)</td><td>Stanthorpe</td><td>2026-11-29</td></tr>
+<tr><td>Uniting</td><td>Bus Driver Aged Care</td><td>Sydney</td><td>2026-11-29</td></tr>
+<tr><td>Arcare</td><td>Personal Support Worker</td><td>Melbourne +10</td><td>2026-11-29</td></tr>
+<tr><td>Family And Disability Services</td><td>Personal Carer Domestic</td><td>Millbank +2</td><td>2026-11-29</td></tr>
+<tr><td>Catholic Healthcare</td><td>Personal Care Assistant - George Mockler House Mona Vale</td><td>Sydney</td><td>2026-11-29</td></tr>
+<tr><td>CraigCare</td><td>Personal Care Worker</td><td>Melbourne</td><td>2026-11-29</td></tr>
+<tr><td>GV Health</td><td>Allied Health Assistant - Physiotherapy</td><td>Shepparton</td><td>2026-11-29</td></tr>
+<tr><td>St Vincent de Paul Society Aust…</td><td>Support Worker</td><td>Ballina</td><td>2026-11-29</td></tr>
+<tr><td>Greater Shepparton City Council</td><td>Leisure Services Officer - Lifeguard</td><td>Shepparton</td><td>2026-11-29</td></tr>
+<tr><td>Camp Australia</td><td>Casual Educator - Redlands Region - Qld</td><td>Redlands</td><td>2026-11-29</td></tr>
+<tr><td>Belgravia Group</td><td>Lifeguards</td><td>Melbourne +5</td><td>2026-11-29</td></tr>
+<tr><td>The Children's Protection Society</td><td>Early Years Educator</td><td>Melbourne</td><td>2026-11-29</td></tr>
+<tr><td>The Children's Protection Society</td><td>Early Childhood Educator</td><td>Melbourne +1</td><td>2026-11-29</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Early Childhood Teacher</td><td>The Grange</td><td>2026-11-29</td></tr>
+<tr><td>Harmony Early Education</td><td>Early Childhood Educator</td><td>Brisbane +1</td><td>2026-11-29</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Trainee Educator</td><td>Swan Hill +2</td><td>2026-11-29</td></tr>
+<tr><td>The Outdoor Education Group</td><td>Outdoor Educator Wa - Fixed Term</td><td>Karridale</td><td>2026-11-29</td></tr>
+<tr><td>BaptistCare NSW & ACT</td><td>Booking Coordinator</td><td>Adelaide</td><td>2026-11-29</td></tr>
+<tr><td>Whiddon</td><td>Catering Assistant - Maclean</td><td>Maclean</td><td>2026-11-29</td></tr>
+<tr><td>RSL LifeCare</td><td>Catering Assistant</td><td>Belconnen +1</td><td>2026-11-29</td></tr>
+<tr><td>GV Health</td><td>Security Officer</td><td>Shepparton</td><td>2026-11-29</td></tr>
+<tr><td>Evolve Scientific</td><td>Storeperson</td><td>Sydney</td><td>2026-11-29</td></tr>
+<tr><td>GPC Pacific Asia</td><td>Store Person - Rarespares Campbellfield - Casual</td><td>Campbellfield</td><td>2026-11-29</td></tr>
+<tr><td>Evolve Scientific</td><td>Materials Handler / Warehouse Operator</td><td>Melbourne</td><td>2026-11-29</td></tr>
+<tr><td>ANZ Bank</td><td>Agile Delivery Lead,docklands Vic</td><td>Melbourne</td><td>2026-11-29</td></tr>
+<tr><td>NSW Health</td><td>Food And Cleaning Assistant - Braidwood</td><td>Braidwood</td><td>2026-11-29</td></tr>
+<tr><td>Accor Pacific</td><td>Room Attendant</td><td>Australia +9</td><td>2026-11-29</td></tr>
+<tr><td>Arcare</td><td>Cleaner</td><td>Sydney +10</td><td>2026-11-29</td></tr>
+<tr><td>Airlite Group</td><td>Cleaner / Caloundra Village</td><td>Maroochydore</td><td>2026-11-29</td></tr>
+<tr><td>Hemet Hills Post Acute</td><td>Cleaner</td><td>Werribee</td><td>2026-11-29</td></tr>
+<tr><td>Top Office</td><td>17650R / Cleaner (Local Government &#8211; $44.03 p/hour plus superannuation)</td><td>Ipswich</td><td>2026-11-29</td></tr>
+<tr><td>Starbucks Australia</td><td>Casual Barista - Burwood</td><td>Sydney</td><td>2026-11-29</td></tr>
+<tr><td>Hungry Jack’s</td><td>Certified Shift Supervisor</td><td>North Albury +1</td><td>2026-11-29</td></tr>
+<tr><td>Hungry Jack’s</td><td>Shift Supervisor - Casual</td><td>Grafton</td><td>2026-11-29</td></tr>
+<tr><td>Hungry Jack's</td><td>Crew Member Casual</td><td>Melbourne +11</td><td>2026-11-29</td></tr>
+<tr><td>Hungry Jack's</td><td>Crew Member</td><td>Melbourne +20</td><td>2026-11-29</td></tr>
+<tr><td>Federal Group</td><td>Barista</td><td>Hobart</td><td>2026-11-29</td></tr>
+<tr><td>Delegat Group Limited</td><td>Cellar Door Host, Barossa Valley Estate</td><td>Barossa Valley</td><td>2026-11-29</td></tr>
+<tr><td>Lagardère AWPL</td><td>Cook</td><td>Brisbane Airport</td><td>2026-11-29</td></tr>
+<tr><td>EVT</td><td>Food And Beverage Attendants, Baristas And Bartenders - Rydges Flagstaff Gardens Melbourne / Casual, Part-time And Full-time</td><td>Melbourne</td><td>2026-11-29</td></tr>
+<tr><td>Funlab</td><td>Front Of House Casuals</td><td>Melbourne +2</td><td>2026-11-29</td></tr>
+<tr><td>Queensland Government</td><td>Kitchen Hand, Art Gallery</td><td>Brisbane</td><td>2026-11-29</td></tr>
+<tr><td>Nando's Australia & New Zealand</td><td>Team Member- Broadmeadows Tc</td><td>Melbourne</td><td>2026-11-29</td></tr>
+<tr><td>CLUB View</td><td>Guest Experience Host-2</td><td>Darling Harbour</td><td>2026-11-29</td></tr>
+<tr><td>CLUB View</td><td>Guest Service Generalist</td><td>Dinner Plain</td><td>2026-11-29</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Customer Assistant - Dan Murphy's Springwood</td><td>Brisbane</td><td>2026-11-29</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Liquor Team Member - Bws Wonthaggi</td><td>Wonthaggi</td><td>2026-11-29</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Junior Store Assistant - Werribee</td><td>Melbourne</td><td>2026-11-29</td></tr>
+<tr><td>Telstra</td><td>Telstra Retail: Casual Customer Service & Sales Consultant Waurn</td><td>Geelong</td><td>2026-11-29</td></tr>
+<tr><td>Australian Venue Co.</td><td>Bottleshop Attendants & Stock Leaders</td><td>Melbourne</td><td>2026-11-29</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual / Evening / Overnight Shift) - Bp Kingston, Tas</td><td>Brisbane</td><td>2026-11-29</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual) - Bp Artarmon, Nsw</td><td>Sydney</td><td>2026-11-29</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual) - Bp Labrador, Qld</td><td>Gold Coast</td><td>2026-11-29</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual / Night / Midnight Shifts) - Bp Mackay (nebo Rd), Qld</td><td>Mackay</td><td>2026-11-29</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual) - Bp Kangaroo Flat, Vic</td><td>Bendigo</td><td>2026-11-29</td></tr>
+<tr><td>Jaycar Electronics</td><td>Customer Service Representative</td><td>Brisbane +2</td><td>2026-11-29</td></tr>
+<tr><td>Flinders Port Holdings</td><td>Marine Services Team Member (mooring)</td><td>Wallaroo</td><td>2026-11-29</td></tr>
+<tr><td>Retailors</td><td>Retail Assistant - Samsung Werribee</td><td>Melbourne</td><td>2026-11-29</td></tr>
+<tr><td>Repco Australia - A Division of…</td><td>Sales Assistant - Amx Warwick - Casual</td><td>Toowoomba</td><td>2026-11-29</td></tr>
+<tr><td>Anglicare</td><td>Casual Retail Assistant</td><td>Wollongong +2</td><td>2026-11-29</td></tr>
+<tr><td>Kmart Australia</td><td>K Hub Noosa Junction - Casual Team Member</td><td>Maroochydore</td><td>2026-11-29</td></tr>
+<tr><td>The Good Guys</td><td>Christmas Casual - Fyshwick</td><td>Fyshwick</td><td>2026-11-29</td></tr>
+<tr><td>Bendigo Bank</td><td>Customer Service Officer (part-time) / Community Bank Donald / Vic</td><td>Donald</td><td>2026-11-29</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Redbank Plains</td><td>Brisbane</td><td>2026-11-29</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Traralgon</td><td>Carrajung South</td><td>2026-11-29</td></tr>
+<tr><td>MYER</td><td>Visual Merchandise Stylist</td><td>Sydney</td><td>2026-11-29</td></tr>
+<tr><td>Lifeblood</td><td>Customer Service Officer</td><td>Melbourne</td><td>2026-11-29</td></tr>
+<tr><td>Momentum Consulting</td><td>Customer Service Representative</td><td>Sydney</td><td>2026-11-29</td></tr>
 </table>
