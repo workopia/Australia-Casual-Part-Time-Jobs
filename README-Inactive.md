@@ -20500,4 +20500,40 @@
 <tr><td>St Vincent de Paul Society Aust…</td><td>Shop Assistant</td><td>Sydney +2</td><td>2026-12-06</td></tr>
 <tr><td>Beacon Lighting</td><td>Part Time Customer Service And Sales Assistant</td><td>Melbourne +6</td><td>2026-12-06</td></tr>
 <tr><td>Domino's Pizza</td><td>In Store Team Member (part Time)</td><td>Brisbane +1</td><td>2026-12-06</td></tr>
+<tr><td>Nextt</td><td>Disability Support Worker - Glenbawn</td><td>Australia</td><td>2026-12-07</td></tr>
+<tr><td>RSL LifeCare</td><td>Care Service Employee - Carer</td><td>Picton</td><td>2026-12-07</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Gunnedah Casual Educator Nsw 2380</td><td>Gunnedah</td><td>2026-12-07</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Kingaroy Casual Educator Qld 4610</td><td>Kingaroy</td><td>2026-12-07</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Jones Hill Casual Educator Qld 4570</td><td>Jones Hill</td><td>2026-12-07</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Burpengary, Brisbane Casual Educator Qld 4505</td><td>Brisbane</td><td>2026-12-07</td></tr>
+<tr><td>Story House Early Learning</td><td>Casual Educator</td><td>Melbourne +3</td><td>2026-12-07</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Tamworth Educator Nsw 2340</td><td>Tamworth</td><td>2026-12-07</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Coorparoo Bc Inclusion Support Educator Qld 4151</td><td>Coorparoo</td><td>2026-12-07</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Kanimbla, Cairns Educator Qld 4870</td><td>Cairns</td><td>2026-12-07</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Point Vernon, Hervey Bay Educator Qld 4655</td><td>Point Vernon</td><td>2026-12-07</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Ballarat Central Educator Vic 3350</td><td>Ballarat</td><td>2026-12-07</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>East Mackay, Mackay Trainee Educator Qld 4740</td><td>Mackay</td><td>2026-12-07</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Rutherford, Maitland Trainee Educator Nsw 2320</td><td>Newcastle</td><td>2026-12-07</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Anna Bay Educator Nsw 2316</td><td>Anna Bay</td><td>2026-12-07</td></tr>
+<tr><td>Wilson Group</td><td>Job Title: Armed Security Guards- Morwell</td><td>Morwell</td><td>2026-12-07</td></tr>
+<tr><td>Wilson Group</td><td>Job Title: Security Officer - Burnie / Devonport</td><td>Burnie</td><td>2026-12-07</td></tr>
+<tr><td>MYER</td><td>Retail Security Officer / Chadstone</td><td>Melbourne</td><td>2026-12-07</td></tr>
+<tr><td>SA Health</td><td>Catering Assistant</td><td>Adelaide Metro Western</td><td>2026-12-07</td></tr>
+<tr><td>Wilson Group</td><td>Part-time Relief Campus Security Officer</td><td>Southern Adelaide Metro</td><td>2026-12-07</td></tr>
+<tr><td>AusPost</td><td>Motorcycle Delivery Driver</td><td>Geelong +8</td><td>2026-12-07</td></tr>
+<tr><td>AusPost</td><td>Relief Postal Delivery Officer - Motorcycle</td><td>St Leonards</td><td>2026-12-07</td></tr>
+<tr><td>Village Roadshow</td><td>Stocktake Clerk (internal)</td><td>Gold Coast</td><td>2026-12-07</td></tr>
+<tr><td>Link-Force Recruitment</td><td>Hc Truck Driver</td><td>Welshpool</td><td>2026-12-07</td></tr>
+<tr><td>Carinity</td><td>Support Services (cleaning, Kitchen & Laundry)</td><td>Queensland +1</td><td>2026-12-07</td></tr>
+<tr><td>BaptistCare NSW & ACT</td><td>Cleaner</td><td>Sydney +1</td><td>2026-12-07</td></tr>
+<tr><td>Penrith City Council</td><td>Cleaner</td><td>Campbelltown</td><td>2026-12-07</td></tr>
+<tr><td>The Geelong College</td><td>School Caretaker</td><td>Geelong</td><td>2026-12-07</td></tr>
+<tr><td>Hungry Jack’s</td><td>Crew Member - Broadmeadow 4pm-12am</td><td>Broadmeadow</td><td>2026-12-07</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Kangaroo Flat, Bendigo Centre Cook Vic 3555</td><td>Kangaroo Flat</td><td>2026-12-07</td></tr>
+<tr><td>Park Hyatt Melbourne</td><td>【part-time】spa Therapist / Park Hyatt Niseko</td><td>Melbourne</td><td>2026-12-07</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Liquor Team Member - Bws Ballarat Drive</td><td>Ballarat</td><td>2026-12-07</td></tr>
+<tr><td>Kate Spade</td><td>Seasonal Casual Sales Associates / Kate Spade / Harbour Town Adelaide</td><td>Adelaide</td><td>2026-12-07</td></tr>
+<tr><td>Authentics Australia</td><td>Seasonal Christmas Casual Retail Assistants</td><td>South Wharf DFO</td><td>2026-12-07</td></tr>
+<tr><td>Grill’d</td><td>Team Member - Midland</td><td>Perth</td><td>2026-12-07</td></tr>
+<tr><td>EssilorLuxottica SA</td><td>Sales Associate</td><td>Indianapolis</td><td>2026-12-07</td></tr>
 </table>
