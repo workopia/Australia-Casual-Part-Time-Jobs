@@ -21617,4 +21617,21 @@
 <tr><td>EssilorLuxottica SA</td><td>Retail Associate / Opsm Plumpton, Nsw</td><td>Campbelltown</td><td>2026-12-13</td></tr>
 <tr><td>The Salvation Army Australia</td><td>Part-time Sales Assistant</td><td>Alice Springs</td><td>2026-12-13</td></tr>
 <tr><td>The City of Newcastle</td><td>Customer Service Officer X 3</td><td>Newcastle</td><td>2026-12-13</td></tr>
+<tr><td>Central Adelaide Local Health N…</td><td>Education Support Officer</td><td>Adelaide</td><td>2026-12-14</td></tr>
+<tr><td>Queensland Government</td><td>Teacher Aide - Dakabin State High School, Education</td><td>Moreton Bay</td><td>2026-12-14</td></tr>
+<tr><td>Catholic Schools Parramatta Dio…</td><td>Job Title: Classroom & Learning Support</td><td>Sydney</td><td>2026-12-14</td></tr>
+<tr><td>Whiddon</td><td>Catering Assistant - Mudgee Nsw</td><td>Mudgee</td><td>2026-12-14</td></tr>
+<tr><td>QT Hotels and Resorts</td><td>Events Food And Beverage Attendant - Rydges Sydney Airport</td><td>Sydney Airport</td><td>2026-12-14</td></tr>
+<tr><td>Infinite Care</td><td>Food Service Assistant/ Canteen Assistant / Catering Assistant</td><td>Gold Coast</td><td>2026-12-14</td></tr>
+<tr><td>Fantastic Furniture</td><td>Part Time Retail Team Member - Warehouse: Hobart</td><td>Hobart</td><td>2026-12-14</td></tr>
+<tr><td>Universal Parks & Resorts</td><td>Runner, Delivery Services (valid Fldl)</td><td>Orlando</td><td>2026-12-14</td></tr>
+<tr><td>NSW Department of Communities a…</td><td>Senior Devops - Digital Portfolio Systems And Delivery</td><td>Parramatta</td><td>2026-12-14</td></tr>
+<tr><td>Rsl Lifecare Limited</td><td>Cleaning Assistant</td><td>Melbourne +1</td><td>2026-12-14</td></tr>
+<tr><td>Talent Focus</td><td>Industrial Cleaner</td><td>Sydney</td><td>2026-12-14</td></tr>
+<tr><td>Aveo</td><td>Fixed Term - Domestic Attendant/housekeeper</td><td>Newstead</td><td>2026-12-14</td></tr>
+<tr><td>Hyatt Hotels Corporation</td><td>Cdd De Remplacement : Aide Cuisine</td><td>Melbourne</td><td>2026-12-14</td></tr>
+<tr><td>Petbarn</td><td>Casual Sales Assistant - Petbarn Harrisdale</td><td>Perth</td><td>2026-12-14</td></tr>
+<tr><td>GPC Pacific Asia</td><td>Customer Sales & Service - Repco Kalgoorlie - Casual</td><td>Kalgoorlie</td><td>2026-12-14</td></tr>
+<tr><td>Crossmark</td><td>Retail Merchandiser - St Ives - Nsw</td><td>St Ives</td><td>2026-12-14</td></tr>
+<tr><td>Neverland Store</td><td>NEW STORE OPENING: NEVERLAND GREENHILLS - TEAM MEMBERS</td><td>Newcastle</td><td>2026-12-14</td></tr>
 </table>
