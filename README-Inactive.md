@@ -22581,4 +22581,34 @@
 <tr><td>Vinarchy</td><td>Telephone Sales Consultant (pfin399)</td><td>Adelaide</td><td>2026-12-20</td></tr>
 <tr><td>Sephora USA Inc</td><td>Seasonal Retail Assistant - Melbourne Central</td><td>Melbourne</td><td>2026-12-20</td></tr>
 <tr><td>Lululemon</td><td>Visual Merchandising Specialist / CLAREMONT / FULL TIME 38hrs/ 6 month Contract</td><td>Perth</td><td>2026-12-20</td></tr>
+<tr><td>selectability - mental wellbein…</td><td>Lifestyle Support Worker - Bowen</td><td>Bowen</td><td>2026-12-21</td></tr>
+<tr><td>Calvary</td><td>Support Worker - Cleaning</td><td>Melbourne +3</td><td>2026-12-21</td></tr>
+<tr><td>St Vincent de Paul Society NSW</td><td>Disability Support Worker</td><td>Coonamble</td><td>2026-12-21</td></tr>
+<tr><td>Ozcare</td><td>Client Services Assistant - Residential Care</td><td>Gold Coast +3</td><td>2026-12-21</td></tr>
+<tr><td>Tasmanian State Service</td><td>Home Help Personal Carer (506937)</td><td>North</td><td>2026-12-21</td></tr>
+<tr><td>C&K Association</td><td>Lead Educator</td><td>Brisbane</td><td>2026-12-21</td></tr>
+<tr><td>WA Government</td><td>Program Coordinator - Early Childhood Education</td><td>Perth Metropolitan</td><td>2026-12-21</td></tr>
+<tr><td>Pembroke School</td><td>Music Events Assistant</td><td>Pembroke</td><td>2026-12-21</td></tr>
+<tr><td>Millennium Services Group</td><td>Security Officer / Rosny, Tas</td><td>Rosny</td><td>2026-12-21</td></tr>
+<tr><td>Pinnacle Investment Management</td><td>Events Manager</td><td>Sydney</td><td>2026-12-21</td></tr>
+<tr><td>Evolve Scientific</td><td>Warehouse Operator</td><td>Melbourne</td><td>2026-12-21</td></tr>
+<tr><td>Tennis Australia</td><td>Delivery Lead</td><td>Melbourne</td><td>2026-12-21</td></tr>
+<tr><td>Healius</td><td>Courier</td><td>Orange +10</td><td>2026-12-21</td></tr>
+<tr><td>Linfox</td><td>Warehouse Coordinator</td><td>Melbourne</td><td>2026-12-21</td></tr>
+<tr><td>Evolve Scientific</td><td>Warehouse Operator (Pharmaceuticals)</td><td>Melbourne</td><td>2026-12-21</td></tr>
+<tr><td>UOW Pulse</td><td>Casual Cleaner</td><td>Wollongong</td><td>2026-12-21</td></tr>
+<tr><td>Arcare</td><td>Maintenance Officer</td><td>Surrey Hills +1</td><td>2026-12-21</td></tr>
+<tr><td>Respect Group Limited</td><td>Laundry Services Assistant</td><td>Australia</td><td>2026-12-21</td></tr>
+<tr><td>Catholic Healthcare</td><td>Cleaning Assistant - Randwick</td><td>Randwick</td><td>2026-12-21</td></tr>
+<tr><td>Infinite Care</td><td>Hospitality Assistant - Kitchen & Housekeeping Operations</td><td>Mount Lofty +3</td><td>2026-12-21</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Casual Cook - Ashfield</td><td>Sydney</td><td>2026-12-21</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Join Gyg Bathurst</td><td>Bathurst</td><td>2026-12-21</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Casual Cook - St Ives</td><td>St Ives</td><td>2026-12-21</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Overnight Cook / Crew (10pm To 6am Shifts)</td><td>Brisbane</td><td>2026-12-21</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Crew - Cranbourne</td><td>Melbourne</td><td>2026-12-21</td></tr>
+<tr><td>The Pancake Parlour</td><td>Cook</td><td>Melbourne</td><td>2026-12-21</td></tr>
+<tr><td>Hilton Worldwide</td><td>Analyst Workforce Performance (6-month Fixed Term Contract)</td><td>Sydney</td><td>2026-12-21</td></tr>
+<tr><td>Tarocash</td><td>Rockwear Casual Stylist - Rockhampton, Qld</td><td>Rockhampton</td><td>2026-12-21</td></tr>
+<tr><td>Luxottica Retail Australia Pty Ltd</td><td>Sales Associate</td><td>Ponce</td><td>2026-12-21</td></tr>
+<tr><td>The Works Stores Ltd</td><td>Seasonal Retail Sales Assistant</td><td>Perth</td><td>2026-12-21</td></tr>
 </table>
