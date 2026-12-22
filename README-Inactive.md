@@ -22611,4 +22611,77 @@
 <tr><td>Tarocash</td><td>Rockwear Casual Stylist - Rockhampton, Qld</td><td>Rockhampton</td><td>2026-12-21</td></tr>
 <tr><td>Luxottica Retail Australia Pty Ltd</td><td>Sales Associate</td><td>Ponce</td><td>2026-12-21</td></tr>
 <tr><td>The Works Stores Ltd</td><td>Seasonal Retail Sales Assistant</td><td>Perth</td><td>2026-12-21</td></tr>
+<tr><td>Sunrise Post Acute</td><td>Personal Care Assistant</td><td>Melbourne +1</td><td>2026-12-22</td></tr>
+<tr><td>BaptistCare NSW & ACT</td><td>Personal Care Worker</td><td>Melbourne +2</td><td>2026-12-22</td></tr>
+<tr><td>BaptistCare NSW & ACT</td><td>Aged Care Worker (residential)</td><td>Busselton</td><td>2026-12-22</td></tr>
+<tr><td>BaptistCare</td><td>Aged Care Worker (Residential)</td><td>Salter Point +2</td><td>2026-12-22</td></tr>
+<tr><td>Mater Group</td><td>Assistant In Nursing - Mater Private Casual Pool</td><td>Brisbane</td><td>2026-12-22</td></tr>
+<tr><td>Rsl Lifecare Limited</td><td>Carer</td><td>Page</td><td>2026-12-22</td></tr>
+<tr><td>Infinite Care</td><td>Personal Care Worker</td><td>Hahndorf +5</td><td>2026-12-22</td></tr>
+<tr><td>UPA Aged Care Solutions</td><td>Home Care Team Leader - Western Home Care</td><td>Dubbo</td><td>2026-12-22</td></tr>
+<tr><td>UnitingCare</td><td>Disability Life Skills Supporter - Central Coast</td><td>Newcastle</td><td>2026-12-22</td></tr>
+<tr><td>TLC Healthcare</td><td>Personal Care Worker Student</td><td>Geelong +1</td><td>2026-12-22</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Warnbro, Perth Casual Educator Wa 6169</td><td>Rockingham</td><td>2026-12-22</td></tr>
+<tr><td>G8 Education</td><td>Assistant Educator</td><td>ACT +6</td><td>2026-12-22</td></tr>
+<tr><td>G8 Education</td><td>Educator</td><td>Melbourne +5</td><td>2026-12-22</td></tr>
+<tr><td>Busy Bees Australia & New Zealand</td><td>Educator</td><td>Australia</td><td>2026-12-22</td></tr>
+<tr><td>Junior Adventures Group</td><td>Oshc Assistant Coordinator / Northgate</td><td>Adelaide</td><td>2026-12-22</td></tr>
+<tr><td>TeamKids</td><td>Outside School Hours Care (oshc) - Part-time Educators - Cjc</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>The Salvation Army Australia</td><td>Education Support Officer</td><td>Brisbane</td><td>2026-12-22</td></tr>
+<tr><td>Salvation Army Australia</td><td>Education Support Officer</td><td>Brisbane</td><td>2026-12-22</td></tr>
+<tr><td>Brisbane Grammar School</td><td>Boarding Tutor (residential Or Non-residential)</td><td>Brisbane</td><td>2026-12-22</td></tr>
+<tr><td>UnitingCare</td><td>Educator</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>Catholic Education - Archdioces…</td><td>Early Learning Centre Educator</td><td>Gowrie</td><td>2026-12-22</td></tr>
+<tr><td>Novartis</td><td>Congress And Events Associate, 12months Contract Role</td><td>New South Wales</td><td>2026-12-22</td></tr>
+<tr><td>Event Cinemas Brisbane City</td><td>Cinema Worker Level 2 (seasonal) - Event Cinemas Brisbane City</td><td>Brisbane</td><td>2026-12-22</td></tr>
+<tr><td>University of Queensland Union</td><td>Events Officer (fixed Term Contract)</td><td>St Lucia</td><td>2026-12-22</td></tr>
+<tr><td>Symal</td><td>Plant Operator</td><td>Mortlake +1</td><td>2026-12-22</td></tr>
+<tr><td>Sunrise Post Acute</td><td>Community Transport Driver</td><td>Home Care Newcastle</td><td>2026-12-22</td></tr>
+<tr><td>Programmed / PERSOLKELLY</td><td>Forklift Drivers</td><td>South Albury</td><td>2026-12-22</td></tr>
+<tr><td>Qube Holdings</td><td>Casual Mc/hc Truck Drivers</td><td>Burnie</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Pathology Courier Driver</td><td>Randwick</td><td>2026-12-22</td></tr>
+<tr><td>Fuse Recruitment</td><td>High Reach Forklift Operates - $43.12 P/hr – Pm Shift – St Marys</td><td>St Marys</td><td>2026-12-22</td></tr>
+<tr><td>Fuse Recruitment</td><td>Warehouse Operator</td><td>Pinkenba</td><td>2026-12-22</td></tr>
+<tr><td>MECCA</td><td>Retail Inventory Operations Manager</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>transport</td><td>Wayfinding Interface & Delivery Specialist (temporary Opportunity Up To 24 Months)</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>CityFM</td><td>Cleaner Casual - Revo Braybrook Vic</td><td>Revo Braybrook</td><td>2026-12-22</td></tr>
+<tr><td>Catholic Healthcare</td><td>Cleaning Assistant - Jemalong Forbes</td><td>Jemalong</td><td>2026-12-22</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Laundry Attendant</td><td>Cairns</td><td>2026-12-22</td></tr>
+<tr><td>VMCH</td><td>Domestic Assistant</td><td>Northern Metropolitan Region</td><td>2026-12-22</td></tr>
+<tr><td>University of Wollongong</td><td>Casual Cleaner</td><td>Wollongong</td><td>2026-12-22</td></tr>
+<tr><td>CityFM</td><td>Cleaner Part Time - Woodville Revo Sa</td><td>Revo Woodville</td><td>2026-12-22</td></tr>
+<tr><td>CityFM</td><td>Cleaner Part Time - Fernvale</td><td>Fernvale</td><td>2026-12-22</td></tr>
+<tr><td>CityFM</td><td>Cleaner Part Time - Redland Bay</td><td>Brisbane</td><td>2026-12-22</td></tr>
+<tr><td>CityFM</td><td>Cleaner Part Time - Brighton Sa</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>transport</td><td>Fulltime And Parttime Train Cleaning Attendant - Flemington / Mortdale</td><td>Flemington</td><td>2026-12-22</td></tr>
+<tr><td>Queensland Government</td><td>Cleaner - Charleville State School, Education</td><td>Charleville</td><td>2026-12-22</td></tr>
+<tr><td>Hungry Jack's</td><td>Crew Member</td><td>Brisbane +16</td><td>2026-12-22</td></tr>
+<tr><td>Hungry Jack’s</td><td>Dubbo Crew</td><td>Dubbo</td><td>2026-12-22</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Gyg Baringa Crew</td><td>Baringa</td><td>2026-12-22</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Chef - Exeter Hotel</td><td>Exeter</td><td>2026-12-22</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Handyperson - Narrabeen Sands Hotel</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>Guzman y Gomez</td><td>Casual Crew - Gyg Southbank</td><td>South Bank</td><td>2026-12-22</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Casual Cook</td><td>Yarrawonga South</td><td>2026-12-22</td></tr>
+<tr><td>Central Adelaide Local Health N…</td><td>Wch Kitchenhand Casual Pool 2027</td><td>Adelaide</td><td>2026-12-22</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Reservations Agent</td><td>Gold Coast +1</td><td>2026-12-22</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Houseman And Room Attendants</td><td>Brisbane</td><td>2026-12-22</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Kitchen Hand</td><td>Brisbane Airport</td><td>2026-12-22</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Commis Chef</td><td>Sydney +2</td><td>2026-12-22</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Part Time Crew - Heatherbrae</td><td>Heatherbrae</td><td>2026-12-22</td></tr>
+<tr><td>Wyndham Destinations</td><td>Cook</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Daydream Island Resort</td><td>Activities Attendant (coxswain Grade Iii)</td><td>Daydream Island</td><td>2026-12-22</td></tr>
+<tr><td>Daydream Island Resort</td><td>Food & Beverage Attendant (food & Beverage Attendant)</td><td>Daydream Island</td><td>2026-12-22</td></tr>
+<tr><td>MYER</td><td>Sales Assistant - Casual - Jay Jays -</td><td>Newcastle</td><td>2026-12-22</td></tr>
+<tr><td>Dotti</td><td>Sales Assistant - Casual - Just Jeans -</td><td>Wangaratta +1</td><td>2026-12-22</td></tr>
+<tr><td>Dotti</td><td>Sales Assistant - Casual - Jay Jays -</td><td>Newcastle</td><td>2026-12-22</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Newton</td><td>Newton</td><td>2026-12-22</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Glynde</td><td>Glynde</td><td>2026-12-22</td></tr>
+<tr><td>Village Roadshow</td><td>Assistant Retail Duty Supervisor (internal)</td><td>Gold Coast</td><td>2026-12-22</td></tr>
+<tr><td>Wyndham Destinations</td><td>Sales Consultant</td><td>Manly Beach</td><td>2026-12-22</td></tr>
+<tr><td>Forever New</td><td>Part Time Sales Assistant - Chermside</td><td>Brisbane</td><td>2026-12-22</td></tr>
+<tr><td>Forever New</td><td>Part Time Sales Assistant - Adelaide Harbourtown Dfo</td><td>Adelaide</td><td>2026-12-22</td></tr>
+<tr><td>Parkdale Aged Care</td><td>Wellbeing Team Member</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>BGIS</td><td>Customer Service Officer</td><td>Adelaide +1</td><td>2026-12-22</td></tr>
+<tr><td>Xavier College SA</td><td>Canteen And Uniform Shop Assistant</td><td>Gawler Belt</td><td>2026-12-22</td></tr>
+<tr><td>The City of Newcastle</td><td>Customer Service Officer X 3</td><td>Newcastle</td><td>2026-12-22</td></tr>
 </table>
