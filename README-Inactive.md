@@ -22839,4 +22839,147 @@
 <tr><td>Bank of Queensland</td><td>Customer Service Officer - North Lakes</td><td>Brisbane</td><td>2026-12-23</td></tr>
 <tr><td>WA Government</td><td>Case Management Officer And Customer Service Officer</td><td>Perth Metropolitan</td><td>2026-12-23</td></tr>
 <tr><td>OfficeWorks</td><td>Peak Trade Team Members - Casuall & Fixed Term (Morayfield QLD)</td><td>Brisbane</td><td>2026-12-23</td></tr>
+<tr><td>Cater Care</td><td>Catering Assistant - Aged Care/retirement</td><td>The Basin +7</td><td>2026-12-24</td></tr>
+<tr><td>NSW Health</td><td>Assistant In Nursing (ain 1-4) , Primary Care - Casual - South Coast Correctional Centre</td><td>South Nowra</td><td>2026-12-24</td></tr>
+<tr><td>Respect Group Limited</td><td>Personal Care Assistance</td><td>Tasmania +1</td><td>2026-12-24</td></tr>
+<tr><td>Newcastle Anglican</td><td>Family Visit Support Worker</td><td>Newcastle</td><td>2026-12-24</td></tr>
+<tr><td>Uniting Communities</td><td>Support Worker (community Aged Care)</td><td>Adelaide</td><td>2026-12-24</td></tr>
+<tr><td>WA Government Jobs</td><td>Patient Care Assistant</td><td>Mid West Region</td><td>2026-12-24</td></tr>
+<tr><td>Harwell Home Care Pty Ltd</td><td>Personal Care Worker (toowoomba)</td><td>Toowoomba</td><td>2026-12-24</td></tr>
+<tr><td>Luxe Care</td><td>Support Worker / Carer (qualified)</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Estia Health</td><td>Personal Care Worker / Golden Grove</td><td>Adelaide</td><td>2026-12-24</td></tr>
+<tr><td>Australian Unity</td><td>Home Care Support Worker / Hawkesbury, Parramatta And Inner West Sydney</td><td>Hawkesbury</td><td>2026-12-24</td></tr>
+<tr><td>Arcare</td><td>Personal Support Worker</td><td>Melbourne +10</td><td>2026-12-24</td></tr>
+<tr><td>Bolton Clarke</td><td>Personal Care Worker</td><td>Melbourne +16</td><td>2026-12-24</td></tr>
+<tr><td>Sunrise Post Acute</td><td>Personal Care Assistant</td><td>Melbourne +2</td><td>2026-12-24</td></tr>
+<tr><td>Anglicare</td><td>Resident Engagement & Wellbeing Carer</td><td>The Terraces</td><td>2026-12-24</td></tr>
+<tr><td>Multicap</td><td>Disability Support Worker</td><td>Gold Coast +3</td><td>2026-12-24</td></tr>
+<tr><td>Queensland Health</td><td>Personal Care Worker</td><td>Brisbane</td><td>2026-12-24</td></tr>
+<tr><td>East Grampians Health Service</td><td>Australian National Aged Care Classification (an-acc) Coordinator – Garden View Court</td><td>Ararat</td><td>2026-12-24</td></tr>
+<tr><td>Opal HealthCare</td><td>Assistant In Nursing Cert Iv - Lidcombe Place Care Community</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Queensland Government</td><td>Specialist Services Clinician, Families, Seniors, Disability Services And Child Safety</td><td>Ipswich</td><td>2026-12-24</td></tr>
+<tr><td>Busy Bees Australia & New Zealand</td><td>Casual Educator</td><td>Shepparton +1</td><td>2026-12-24</td></tr>
+<tr><td>G8 Education</td><td>Casual Educator</td><td>Sydney +10</td><td>2026-12-24</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Casual Educator</td><td>Orange +8</td><td>2026-12-24</td></tr>
+<tr><td>The Y Australia</td><td>Educator - Park Ridge</td><td>Park Ridge</td><td>2026-12-24</td></tr>
+<tr><td>Gowrie NSW</td><td>Oshc Assistant Manager - Kelso</td><td>Kelso</td><td>2026-12-24</td></tr>
+<tr><td>Gowrie NSW</td><td>Oshc Educator - Kelso</td><td>Kelso</td><td>2026-12-24</td></tr>
+<tr><td>Junior Adventures Group</td><td>Oshc Coordinator / Camillo Area</td><td>Camillo</td><td>2026-12-24</td></tr>
+<tr><td>Junior Adventures Group</td><td>Oshc Coordinator / Girrawheen Area</td><td>Perth</td><td>2026-12-24</td></tr>
+<tr><td>Junior Adventures Group</td><td>Oshc Educator / Ferny Grove</td><td>Brisbane</td><td>2026-12-24</td></tr>
+<tr><td>Junior Adventures Group</td><td>Oshc Assistant Coordinator / Northgate</td><td>Adelaide</td><td>2026-12-24</td></tr>
+<tr><td>Junior Adventures Group</td><td>New Service Opening / Oshc Assistant Coordinator & Coordinator / Maryborough West (qld)</td><td>Ballarat</td><td>2026-12-24</td></tr>
+<tr><td>CATHOLIC SCHOOLS PARRAMATTA DIO…</td><td>Job Title: Classroom & Learning Support</td><td>Llandilio</td><td>2026-12-24</td></tr>
+<tr><td>Junior Adventures Group</td><td>Oshc Coordinator / Australian Islamic College, Henley Brook</td><td>Perth</td><td>2026-12-24</td></tr>
+<tr><td>Lululemon</td><td>Educator (Part-time, 20hr/week, 3-month contract) / Claremont</td><td>Perth</td><td>2026-12-24</td></tr>
+<tr><td>BaptistCare NSW & ACT</td><td>Catering Assistant</td><td>Alstonville</td><td>2026-12-24</td></tr>
+<tr><td>Blaze Staffing</td><td>Production Workers - Textiles / Promo Products</td><td>Epping VIC 3076</td><td>2026-12-24</td></tr>
+<tr><td>Hillsong Church Australia</td><td>Campus Events Coordinator</td><td>Campbelltown</td><td>2026-12-24</td></tr>
+<tr><td>Burson Auto Parts</td><td>Casual Driver</td><td>Sumner Park +2</td><td>2026-12-24</td></tr>
+<tr><td>Boral</td><td>Driver - Logistics Tipper</td><td>Toowoomba</td><td>2026-12-24</td></tr>
+<tr><td>Programmed / PERSOLKELLY</td><td>Process Worker - Rotational Shift</td><td>Adelaide</td><td>2026-12-24</td></tr>
+<tr><td>Programmed / PERSOLKELLY</td><td>Storeperson</td><td>Smeaton Grange +1</td><td>2026-12-24</td></tr>
+<tr><td>Programmed / PERSOLKELLY</td><td>Machine Operators</td><td>Rockhampton +1</td><td>2026-12-24</td></tr>
+<tr><td>Programmed / PERSOLKELLY</td><td>Mr Drivers Wanted!</td><td>Eagle Farm</td><td>2026-12-24</td></tr>
+<tr><td>Programmed / PERSOLKELLY</td><td>Production Worker / Mr Driver</td><td>Burnie</td><td>2026-12-24</td></tr>
+<tr><td>Healius</td><td>Courier</td><td>Orange +10</td><td>2026-12-24</td></tr>
+<tr><td>ProQuest Recruitment & Training</td><td>A/s & N/s High Reach Forklift Operators 6 Hours Shifts</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>The Good Guys</td><td>Warehouse Team Member</td><td>Brisbane +6</td><td>2026-12-24</td></tr>
+<tr><td>Canex Resources</td><td>**hr Driver - Townsville</td><td>Townsville</td><td>2026-12-24</td></tr>
+<tr><td>Findstaff</td><td>Warehouse Maintenance Assistant</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Inghams Enterprises</td><td>Process Worker</td><td>Sydney +3</td><td>2026-12-24</td></tr>
+<tr><td>Nestle Ltd</td><td>Production Assistant Casual</td><td>Australia</td><td>2026-12-24</td></tr>
+<tr><td>Mader Group</td><td>Water Truck / Vac Truck Operator</td><td>Queensland</td><td>2026-12-24</td></tr>
+<tr><td>Repco Australia - A Division of…</td><td>Delivery Driver - Repco Biloela - Casual</td><td>Biloela</td><td>2026-12-24</td></tr>
+<tr><td>impactHR</td><td>Pick Packer</td><td>Murarrie</td><td>2026-12-24</td></tr>
+<tr><td>Flexi Staff</td><td>Machine Operator</td><td>Rockingham</td><td>2026-12-24</td></tr>
+<tr><td>Flexi Staff</td><td>Truck Driver</td><td>Perth</td><td>2026-12-24</td></tr>
+<tr><td>Fuse Recruitment</td><td>Logistics Officer</td><td>Wacol</td><td>2026-12-24</td></tr>
+<tr><td>Fuse Recruitment</td><td>Food Production / Forklift Operators – Day Shift- $38.25 P/hr - Smithfield</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Eastern Health</td><td>Storeperson Advanced</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Staff Australia</td><td>Technical Machine operator</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Staff Australia</td><td>Voice Pickers</td><td>Brendale</td><td>2026-12-24</td></tr>
+<tr><td>lululemon</td><td>Outbound Logistics Specialist / 12 Month Contract (distribution Center, Ravenhall)</td><td>Ravenhall</td><td>2026-12-24</td></tr>
+<tr><td>Estia Health</td><td>Housekeeper / Casual</td><td>Tuncurry</td><td>2026-12-24</td></tr>
+<tr><td>Arcare</td><td>Cleaner</td><td>Sydney +6</td><td>2026-12-24</td></tr>
+<tr><td>Opal HealthCare</td><td>Housekeeping Services Officer - Warrandyte Gardens Care Community</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Lutheran Services</td><td>Cleaner</td><td>Toowoomba +1</td><td>2026-12-24</td></tr>
+<tr><td>Airlite Group</td><td>Casual Cleaner / Maroochydore Qld</td><td>Maroochydore</td><td>2026-12-24</td></tr>
+<tr><td>Civeo</td><td>Casual Mine Site Utility - Darwin Based</td><td>Tennant Creek</td><td>2026-12-24</td></tr>
+<tr><td>SVHA</td><td>Register Your Interest To Join Our Gympie Team - Cleaner, Housekeeper & Food Services Assistant</td><td>Maroochydore</td><td>2026-12-24</td></tr>
+<tr><td>St Vincent’s Hospital Melbourne</td><td>Housekeeper</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Room Attendant - Part-time</td><td>Gold Coast</td><td>2026-12-24</td></tr>
+<tr><td>BaptistCare NSW & ACT</td><td>Cleaning Assistant</td><td>Drumoyne</td><td>2026-12-24</td></tr>
+<tr><td>Airlite Group</td><td>Cleaner / Lilydale Vic</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Airlite Group</td><td>Cleaner / Port Augusta Sa</td><td>Port Augusta</td><td>2026-12-24</td></tr>
+<tr><td>Airlite Group</td><td>Cleaner /cranbourne West, Vic</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>RSL LifeCare LIMITED</td><td>Maintenance Officer</td><td>Rc Condobolin +1</td><td>2026-12-24</td></tr>
+<tr><td>SVHA</td><td>Housekeeper</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Northeast Health Wangaratta</td><td>Afternoon & Night Shift Cleaner - Operating Theatre</td><td>Wangaratta</td><td>2026-12-24</td></tr>
+<tr><td>Calvary</td><td>Maintenance Officer</td><td>Geelong</td><td>2026-12-24</td></tr>
+<tr><td>Hungry Jack's</td><td>Casual Crew Member</td><td>Brisbane +6</td><td>2026-12-24</td></tr>
+<tr><td>Hungry Jack’s</td><td>Shift Supervisor</td><td>Bulla +1</td><td>2026-12-24</td></tr>
+<tr><td>Pegasus Leisure Group</td><td>Commis Chef</td><td>Melbourne +2</td><td>2026-12-24</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Cook - Casual</td><td>Campbelltown +1</td><td>2026-12-24</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Gaming Attendant - Royal Beenleigh</td><td>Brisbane</td><td>2026-12-24</td></tr>
+<tr><td>Ramsay Health Care</td><td>Hotel Services Assistant</td><td>Wangaratta</td><td>2026-12-24</td></tr>
+<tr><td>The Sporting Globe</td><td>Waiter/waitress</td><td>Geelong +1</td><td>2026-12-24</td></tr>
+<tr><td>TGI Fridays</td><td>Bartender</td><td>Perth</td><td>2026-12-24</td></tr>
+<tr><td>Frontline Recruitment Group</td><td>Fast Casual Head Chef $80k - $85k + Super</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Marriott International</td><td>Commis Chef - Pastry (casual/part Time)</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>IHG Hotels & Resorts</td><td>Guest Service Agent - Part Time - Holiday Inn Perth City Centre</td><td>Perth</td><td>2026-12-24</td></tr>
+<tr><td>IHG Hotels & Resorts</td><td>F&b / Section Waiters / Full/part Time / Ronnie's (intercontinental Melbourne)</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Heatley, Townsville Centre Cook Qld 4814</td><td>Townsville</td><td>2026-12-24</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Forbes Centre Cook Nsw 2871</td><td>Forbes</td><td>2026-12-24</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Reservations Agent Hotel</td><td>Gold Coast</td><td>2026-12-24</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Assistant Manager</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Public Area Supervisor</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Front Office Receptionist</td><td>Sydney +1</td><td>2026-12-24</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Front Office Welcomer (porter)</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Overnight Cook / Crew (10pm-6am Shifts)</td><td>Brisbane</td><td>2026-12-24</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Part Time Cook - Chatswood</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Contemporary Catering</td><td>Cook</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Estia Health</td><td>Cook</td><td>Sydney +2</td><td>2026-12-24</td></tr>
+<tr><td>Marriott International</td><td>Food & Beverage Service Expert - Part-time</td><td>Perth</td><td>2026-12-24</td></tr>
+<tr><td>CLUB View</td><td>Guest Experience Host</td><td>Airlie Beach +1</td><td>2026-12-24</td></tr>
+<tr><td>G8 Education</td><td>Cook</td><td>Goulburn +1</td><td>2026-12-24</td></tr>
+<tr><td>BaptistCare NSW & ACT</td><td>Facility Cook</td><td>Wagga Wagga +1</td><td>2026-12-24</td></tr>
+<tr><td>Hilton Worldwide</td><td>Commis Chef (part-time)</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Central Adelaide Local Health N…</td><td>Cook</td><td>Adelaide +1</td><td>2026-12-24</td></tr>
+<tr><td>JD Sports Fashion Australia</td><td>Part-time Back Of House Assistant - Macquarie</td><td>Macquarie Park</td><td>2026-12-24</td></tr>
+<tr><td>Schnitz</td><td>Cook</td><td>Melbourne +2</td><td>2026-12-24</td></tr>
+<tr><td>Bolton Clarke</td><td>Cook</td><td>Sydney CBD</td><td>2026-12-24</td></tr>
+<tr><td>Neurosurgeon role (org unclear)</td><td>Pastry Chef - Eltham</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>St Vincent’s Hospital Melbourne</td><td>Pastry Chef - Eltham</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Concierge I Fixed Term Contract</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>City of Kingston</td><td>Family & Children's Centre Cook</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Brighton, Adelaide Centre Cook Sa 5048</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Liquor Team Member - Bws Waltzing Matlida Drive</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Liquor Team Member - Bws York On Lilydale</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Liquor Team Member - Bws Collingwood Park</td><td>Brisbane</td><td>2026-12-24</td></tr>
+<tr><td>Adairs</td><td>Sales Advisor Midland Homemaker -cas</td><td>Wa</td><td>2026-12-24</td></tr>
+<tr><td>ManualUSA</td><td>Customer Sales & Service - Repco Treendale - Casual</td><td>Australind</td><td>2026-12-24</td></tr>
+<tr><td>Bed, Bath N' Table</td><td>Casual Sales Assistant / Albury</td><td>Albury</td><td>2026-12-24</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Junior Store Assistant - Mudgee</td><td>Mudgee</td><td>2026-12-24</td></tr>
+<tr><td>Spendless Shoes</td><td>Casual Retail Sales Assistant</td><td>Miranda +13</td><td>2026-12-24</td></tr>
+<tr><td>Mondelez International Foundation</td><td>Cadbury Casual Retail Support - Cranbourne</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>R.M. Williams</td><td>Casual Sales Associate - Mackay</td><td>Mackay</td><td>2026-12-24</td></tr>
+<tr><td>APG & Co</td><td>Sportscraft & Jag - Casual Sales Consultant - Myer Cairns</td><td>Cairns</td><td>2026-12-24</td></tr>
+<tr><td>Mountain Warehouse</td><td>Casual Retail Sales Assistant</td><td>Melbourne +1</td><td>2026-12-24</td></tr>
+<tr><td>Genuine Parts Company</td><td>Customer Sales & Service - Repco Derwent Park - Casual</td><td>Derwent Park</td><td>2026-12-24</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Balgowlah</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Rouse Hill</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Waverley Gardens</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Bargara</td><td>Bargara</td><td>2026-12-24</td></tr>
+<tr><td>Salvos Stores</td><td>Volunteer Retail Assistant - Joondalup Salvos Stores (wa)</td><td>Perth</td><td>2026-12-24</td></tr>
+<tr><td>Telstra</td><td>Telstra Retail: Part Time Customer Service & Sales Consultant Chadstone</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Crossmark</td><td>Retail Merchandiser - Eastern Creek - Nsw</td><td>Eastern Creek</td><td>2026-12-24</td></tr>
+<tr><td>Crossmark</td><td>Retail Planogram Merchandiser - Perth - Wa</td><td>Perth</td><td>2026-12-24</td></tr>
+<tr><td>Crossmark</td><td>Retail Planogram Merchandiser - Oran Park - Nsw</td><td>Oran Park</td><td>2026-12-24</td></tr>
+<tr><td>Tennis Australia/ Tennis World</td><td>Customer Service Officer</td><td>Queensland Tennis Centre</td><td>2026-12-24</td></tr>
+<tr><td>Fantastic Furniture</td><td>Part Time Retail Team Member Sales - Robina</td><td>Gold Coast</td><td>2026-12-24</td></tr>
+<tr><td>Fantastic Furniture</td><td>Part Time Retail Team Member Sales - Maroochydore</td><td>Maroochydore</td><td>2026-12-24</td></tr>
+<tr><td>Medibank Private Ltd</td><td>Customer Service And Sales Consultant</td><td>Rockhampton +1</td><td>2026-12-24</td></tr>
+<tr><td>mementor DE GmbH</td><td>Accounting & Process Improvement Lead – Anz Direct To Consumer/retail (12month Parental Leave Cover)</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>AusPost</td><td>Retail Operations Manager - North</td><td>Sydney</td><td>2026-12-24</td></tr>
 </table>
