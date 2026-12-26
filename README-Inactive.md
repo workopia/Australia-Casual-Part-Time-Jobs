@@ -23090,4 +23090,69 @@
 <tr><td>St Vincent de Paul Society Vict…</td><td>Retail Assistant Manager - Wodonga</td><td>Wodonga</td><td>2026-12-25</td></tr>
 <tr><td>Telstra Corporation Limited</td><td>Telstra Retail: Part Time Customer Service & Sales Consultant Kingaroy</td><td>Kingaroy</td><td>2026-12-25</td></tr>
 <tr><td>Stylerunner</td><td>Holiday Stylist / Sorrento</td><td>Perth</td><td>2026-12-25</td></tr>
+<tr><td>Bolton Clarke</td><td>Personal Care Worker</td><td>Melbourne +17</td><td>2026-12-26</td></tr>
+<tr><td>Catholic Healthcare</td><td>Support Worker - Home And Community Care</td><td>Bargo +1</td><td>2026-12-26</td></tr>
+<tr><td>Queensland Health</td><td>Assistant In Nursing (ain)</td><td>Brisbane</td><td>2026-12-26</td></tr>
+<tr><td>North Memorial Health</td><td>Nursing Assistant: Adult Medical/surgical With Pediatrics</td><td>Robbinsdale</td><td>2026-12-26</td></tr>
+<tr><td>Cater Care</td><td>Chef - Aged Care/retirement - Anglican Care - Mcintosh Court Nsw</td><td>Newcastle</td><td>2026-12-26</td></tr>
+<tr><td>EACH</td><td>Paediatric Allied Health Assistant (client Administration And Coordination)</td><td>Melbourne</td><td>2026-12-26</td></tr>
+<tr><td>Catholic Healthcare</td><td>Support Worker - Western Sydney Area</td><td>Sydney +1</td><td>2026-12-26</td></tr>
+<tr><td>Moyne Health Services</td><td>Allied Health Assistant</td><td>Port Fairy</td><td>2026-12-26</td></tr>
+<tr><td>Family And Disability Services</td><td>Personal Carer Domestic</td><td>Ballarat +1</td><td>2026-12-26</td></tr>
+<tr><td>Rsl Lifecare Limited</td><td>Community Support Worker</td><td>HC Nepean</td><td>2026-12-26</td></tr>
+<tr><td>BaptistCare NSW & ACT</td><td>Home Care Worker</td><td>Bundoora</td><td>2026-12-26</td></tr>
+<tr><td>SHA Job</td><td>Personal Care Assistant @ Carseldine (part Time)</td><td>Brisbane</td><td>2026-12-26</td></tr>
+<tr><td>Queensland Government</td><td>Business Officer, Families, Seniors, Disability Services And Child Safety</td><td>Mount Isa</td><td>2026-12-26</td></tr>
+<tr><td>NSW Health</td><td>Mental Health Assistant In Nursing Rns, Macquarie, Hornsby Ku-ring-gai And Northern Beaches Hospitals</td><td>Macquarie Hospital</td><td>2026-12-26</td></tr>
+<tr><td>Mind Australia</td><td>Psychosocial Disability Support Worker</td><td>Bendigo</td><td>2026-12-26</td></tr>
+<tr><td>G8 Education</td><td>Educator</td><td>Melbourne +6</td><td>2026-12-26</td></tr>
+<tr><td>Green Leaves Early Learning</td><td>Educator - Seaford Heights</td><td>Seaford Heights</td><td>2026-12-26</td></tr>
+<tr><td>Story House Early Learning</td><td>Educator (oak On Jellicoe)</td><td>Toowoomba</td><td>2026-12-26</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Coffs Harbour Trainee Educator Nsw 2450</td><td>Coffs Harbour</td><td>2026-12-26</td></tr>
+<tr><td>Gowrie NSW</td><td>Early Childhood Teacher / Mat Leave Contract - Until May 2027</td><td>Clemton Park</td><td>2026-12-26</td></tr>
+<tr><td>Lululemon</td><td>Educator (Part-time, 20hr/week, 3-month contract) / Claremont</td><td>Perth</td><td>2026-12-26</td></tr>
+<tr><td>Cater Care</td><td>Catering Assistant - Education/university</td><td>Perth +3</td><td>2026-12-26</td></tr>
+<tr><td>Cater Care</td><td>Catering Assistant - Urban Sector - Curl Curl</td><td>Curl Curl</td><td>2026-12-26</td></tr>
+<tr><td>Cater Care</td><td>Catering Assistant - Education/university - Hurlstone Agricultural High School Nsw</td><td>Campbelltown</td><td>2026-12-26</td></tr>
+<tr><td>Cater Care</td><td>Casual Catering Assistant - Education/university</td><td>Abergowrie</td><td>2026-12-26</td></tr>
+<tr><td>Moonee Valley City Council</td><td>Casual Events Officer</td><td>Melbourne</td><td>2026-12-26</td></tr>
+<tr><td>Queensland Government</td><td>Marketing And Events Officer - Proserpine State High School, Education</td><td>Mackay Region</td><td>2026-12-26</td></tr>
+<tr><td>Programmed / PERSOLKELLY</td><td>Hc Truck Drivers</td><td>Ingleburn NSW 2565 +1</td><td>2026-12-26</td></tr>
+<tr><td>National Workforce</td><td>Luxury Pick Packers - Kemps Creek</td><td>Kemps Creek</td><td>2026-12-26</td></tr>
+<tr><td>National Workforce</td><td>Part Time Forklift Driver - Kemps Creek</td><td>Kemps Creek</td><td>2026-12-26</td></tr>
+<tr><td>Grace Worldwide</td><td>Grg - Assistant Packer/loader</td><td>Melbourne +3</td><td>2026-12-26</td></tr>
+<tr><td>Talent Focus</td><td>Process Worker</td><td>Sydney</td><td>2026-12-26</td></tr>
+<tr><td>Kilcoy Global Foods</td><td>Machine Operator / Kilcoy Cuisine Solutions</td><td>Bells Creek</td><td>2026-12-26</td></tr>
+<tr><td>Chemist Warehouse</td><td>Part Time Store person - CWH Caringbah NSW</td><td>Sydney</td><td>2026-12-26</td></tr>
+<tr><td>Labourpower</td><td>HIGH REACH FORKLIFT OPERATOR HORNSBY</td><td>Sydney</td><td>2026-12-26</td></tr>
+<tr><td>Scentre Group Ltd</td><td>Content Delivery Coordinator</td><td>Sydney</td><td>2026-12-26</td></tr>
+<tr><td>Gippsland Health Alliance</td><td>Cleaner- Casual</td><td>Foster</td><td>2026-12-26</td></tr>
+<tr><td>Trident Services Australia</td><td>Casual Cleaning Operative - Tweed City</td><td>Tweed City</td><td>2026-12-26</td></tr>
+<tr><td>Infinite Care</td><td>Hotel Services - Cleaner / Rose Court, Gilles Plains Sa</td><td>Gilles Plains</td><td>2026-12-26</td></tr>
+<tr><td>Infinite Care</td><td>Hospitality Assistant - Housekeeping</td><td>Cairns</td><td>2026-12-26</td></tr>
+<tr><td>transport</td><td>Cleaning Attendant</td><td>Leppington</td><td>2026-12-26</td></tr>
+<tr><td>Australian Unity</td><td>Laundry Assistant</td><td>Melbourne</td><td>2026-12-26</td></tr>
+<tr><td>Uniting NSW.ACT</td><td>Cleaner - Garden Suburb</td><td>Garden Suburb</td><td>2026-12-26</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Baringa Crew</td><td>Baringa</td><td>2026-12-26</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Food And Beverage Attendant - Deception Bay Tavern</td><td>Brisbane</td><td>2026-12-26</td></tr>
+<tr><td>Pegasus Leisure Group</td><td>Commis Chef</td><td>Melbourne +3</td><td>2026-12-26</td></tr>
+<tr><td>Ramsay Health Care</td><td>Cafe Attendant</td><td>Gold Coast</td><td>2026-12-26</td></tr>
+<tr><td>Ovolo Hotels</td><td>Food And Beverage Attendants</td><td>Belconnen</td><td>2026-12-26</td></tr>
+<tr><td>IHG Hotels & Resorts</td><td>Sommelier / Part Time / Kimpton Mayfair Adelaide</td><td>Adelaide</td><td>2026-12-26</td></tr>
+<tr><td>IHG Hotels & Resorts</td><td>Food & Beverage Attendant - Barista / Full Time Or Part Time / Kimpton Mayfair Adelaide</td><td>Adelaide</td><td>2026-12-26</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Casual Crew - Gyg Burleigh Heads - 5pm Till 12/12.30am</td><td>Gold Coast</td><td>2026-12-26</td></tr>
+<tr><td>Green by Nature</td><td>Brush Cutting & Mowing Team Member</td><td>Brisbane +2</td><td>2026-12-26</td></tr>
+<tr><td>Ampol</td><td>Team Member - Shepparton</td><td>Shepparton</td><td>2026-12-26</td></tr>
+<tr><td>Ampol</td><td>Team Member - Alligator Creek Townsville</td><td>Townsville</td><td>2026-12-26</td></tr>
+<tr><td>Ampol</td><td>Kitchen Team Member - Exmouth</td><td>Exmouth</td><td>2026-12-26</td></tr>
+<tr><td>GPC Pacific Asia</td><td>Customer Sales & Service - Repco Whyalla - Casual</td><td>Whyalla</td><td>2026-12-26</td></tr>
+<tr><td>GPC Pacific Asia</td><td>Sales Assistant - AMX Rockhampton - Casual</td><td>Rockhampton</td><td>2026-12-26</td></tr>
+<tr><td>Burson Auto Parts</td><td>Casual Sales Assistant</td><td>Yarrawonga +10</td><td>2026-12-26</td></tr>
+<tr><td>Strikeforce AMC</td><td>Casual Merchandiser - Mars Snacking - Hobart & Surrounds</td><td>Hobart</td><td>2026-12-26</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Mildura</td><td>Mildura</td><td>2026-12-26</td></tr>
+<tr><td>Sydney Trains</td><td>Full Time & Part Time Customer Service Attendant - Blue Mountains / Western Nsw</td><td>Blackheath</td><td>2026-12-26</td></tr>
+<tr><td>Savers</td><td>Merchandiser - Ringwood</td><td>Melbourne</td><td>2026-12-26</td></tr>
+<tr><td>Programmed / PERSOLKELLY</td><td>Customer Service Officer</td><td>Coffs Harbour NSW 2450</td><td>2026-12-26</td></tr>
+<tr><td>State Revenue Office Victoria</td><td>Senior Customer Service Officer</td><td>Melbourne</td><td>2026-12-26</td></tr>
+<tr><td>Bega Group</td><td>Vendor Replenishment Planner</td><td>Melbourne</td><td>2026-12-26</td></tr>
 </table>

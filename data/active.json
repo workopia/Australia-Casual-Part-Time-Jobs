@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-25",
- "count": 1170,
+ "asOf": "2026-12-26",
+ "count": 1169,
  "jobs": {
+  "4572d40275c4fa5b9f232fd917062c67": {
+   "id": "4572d40275c4fa5b9f232fd917062c67",
+   "company": "Southern Cross Care WA",
+   "role": "Pastoral Carer",
+   "location": "Kalgoorlie"
+  },
   "87a49a3774872c82faef0f473cff93da": {
    "id": "87a49a3774872c82faef0f473cff93da",
    "company": "cohealth",
@@ -43,12 +49,6 @@
    "company": "BlueCare",
    "role": "Personal Carer",
    "location": "Ashgrove +14"
-  },
-  "7abccc823463b12247b9c2756f3be4c9": {
-   "id": "7abccc823463b12247b9c2756f3be4c9",
-   "company": "Bolton Clarke",
-   "role": "Personal Care Worker",
-   "location": "Melbourne +17"
   },
   "2cc86c3f69dcecacb6024cd67dd70b9a": {
    "id": "2cc86c3f69dcecacb6024cd67dd70b9a",
@@ -152,17 +152,17 @@
    "role": "Community Worker - Overnight Respite Cottage And Home Club",
    "location": "Dubbo"
   },
-  "d20c2218721d0095b95d93e650d397ce": {
-   "id": "d20c2218721d0095b95d93e650d397ce",
-   "company": "Catholic Healthcare",
-   "role": "Support Worker - Home And Community Care",
-   "location": "Bargo +1"
-  },
   "67fdb03e86c9e7d77277d565756e0cce": {
    "id": "67fdb03e86c9e7d77277d565756e0cce",
    "company": "Catholic Healthcare",
    "role": "Clinical Assessor - Aged Care Assessment Services",
-   "location": "Griffith +3"
+   "location": "Griffith +2"
+  },
+  "d98dabfcbdc79ae15e19648375acdfcb": {
+   "id": "d98dabfcbdc79ae15e19648375acdfcb",
+   "company": "Catholic Healthcare",
+   "role": "Personal Care Assistant - St Joseph's Coffs Harbour",
+   "location": "Coffs Harbour"
   },
   "b9d88eb043ec80eea15c1344265de8fa": {
    "id": "b9d88eb043ec80eea15c1344265de8fa",
@@ -362,6 +362,108 @@
    "role": "Aged Care Clinical Assessor / Casual",
    "location": "Melbourne"
   },
+  "c172c002557c9f94f60cc609f507e79f": {
+   "id": "c172c002557c9f94f60cc609f507e79f",
+   "company": "Community Living Options",
+   "role": "Person Centred Support Worker",
+   "location": "Victor Harbor"
+  },
+  "23512a1cb8edc2d92e90eefaef8f7549": {
+   "id": "23512a1cb8edc2d92e90eefaef8f7549",
+   "company": "Anglicare",
+   "role": "Peer Support Worker",
+   "location": "Moree"
+  },
+  "d5ab76c76d95b6c6fa644799fc06e324": {
+   "id": "d5ab76c76d95b6c6fa644799fc06e324",
+   "company": "Anglicare",
+   "role": "Lifestyle Carer (castle Hill) - Expression Of Interest",
+   "location": "Sydney"
+  },
+  "52d0f9d103351d17b96911ee6395de40": {
+   "id": "52d0f9d103351d17b96911ee6395de40",
+   "company": "Anglicare",
+   "role": "Pastoral Carer",
+   "location": "Melbourne"
+  },
+  "43a57eb4ec8b1bd652ccf05a0d0b545e": {
+   "id": "43a57eb4ec8b1bd652ccf05a0d0b545e",
+   "company": "Anglicare",
+   "role": "Carer (castle Hill) Permanent Pool",
+   "location": "Sydney"
+  },
+  "3b37ad9ea76b4da7e0a2b0c27ecb3dfd": {
+   "id": "3b37ad9ea76b4da7e0a2b0c27ecb3dfd",
+   "company": "IRT",
+   "role": "Home Care Employee - Cooma",
+   "location": "Search By Postal Code Distance 15 Km 25 Km 50 Km 100 Km 150 Km 250 Km"
+  },
+  "613f044a1dba3c0575bd262a9a0337b4": {
+   "id": "613f044a1dba3c0575bd262a9a0337b4",
+   "company": "IRT",
+   "role": "Aged Care Employee - Irt Tarrawanna",
+   "location": "Tarrawanna"
+  },
+  "b6d73116396bf98fe3b6cfc4e64d2a1a": {
+   "id": "b6d73116396bf98fe3b6cfc4e64d2a1a",
+   "company": "IRT",
+   "role": "Home Care Employee - Batemans Bay",
+   "location": "Search By Postal Code Distance 15 Km 25 Km 50 Km 100 Km 150 Km 250 Km"
+  },
+  "10e9382e7e89e7345f993599b7928a36": {
+   "id": "10e9382e7e89e7345f993599b7928a36",
+   "company": "IRT",
+   "role": "Home Care Employee - Narooma",
+   "location": "Search By Postal Code Distance 15 Km 25 Km 50 Km 100 Km 150 Km 250 Km"
+  },
+  "5cd7960e14bb922b51dea3c5d5844254": {
+   "id": "5cd7960e14bb922b51dea3c5d5844254",
+   "company": "IRT",
+   "role": "Aged Care Educator - Batemans Bay",
+   "location": "Batemans Bay"
+  },
+  "53b774a3eb609f82b38f45e027100ff0": {
+   "id": "53b774a3eb609f82b38f45e027100ff0",
+   "company": "Bolton Clarke",
+   "role": "Personal Care Worker",
+   "location": "Melbourne +17"
+  },
+  "0f02b150ffd4815acdab7756c6063730": {
+   "id": "0f02b150ffd4815acdab7756c6063730",
+   "company": "Catholic Healthcare",
+   "role": "Support Worker - Home And Community Care",
+   "location": "Bargo +2"
+  },
+  "50932a3d196f02a273091d3b14a1a4f7": {
+   "id": "50932a3d196f02a273091d3b14a1a4f7",
+   "company": "Catholic Healthcare",
+   "role": "Support Worker - Western Sydney Area",
+   "location": "Sydney +1"
+  },
+  "510d6136ac87e0003a1380492bf1acb9": {
+   "id": "510d6136ac87e0003a1380492bf1acb9",
+   "company": "Moran Health Care",
+   "role": "Personal Care Worker/ Engadine",
+   "location": "Engadine"
+  },
+  "cf3e97b47c60f55ee67bd2f4a7266168": {
+   "id": "cf3e97b47c60f55ee67bd2f4a7266168",
+   "company": "Moran Health Care",
+   "role": "Qualified Carer / Stockton, Newcastle",
+   "location": "Stockton"
+  },
+  "1266a0a066df025348c7b77f2fdc659d": {
+   "id": "1266a0a066df025348c7b77f2fdc659d",
+   "company": "Grampians Health",
+   "role": "Allied Health Assistant - Grade 2",
+   "location": "Horsham"
+  },
+  "e1f3f28243de4e3d7ed6db9980c9929a": {
+   "id": "e1f3f28243de4e3d7ed6db9980c9929a",
+   "company": "Grampians Health",
+   "role": "Allied Health Assistant Grade 3- Edenhope",
+   "location": "Edenhope"
+  },
   "4f572249432564eb260dd89fc3a6be86": {
    "id": "4f572249432564eb260dd89fc3a6be86",
    "company": "St John of God Health Care",
@@ -380,6 +482,12 @@
    "role": "Personal Care Worker Student",
    "location": "Geelong +2"
   },
+  "ca2c61587634a282ef81e9a4910bd42f": {
+   "id": "ca2c61587634a282ef81e9a4910bd42f",
+   "company": "Mediix",
+   "role": "Psychiatrist - Intellectual Disability (0.4 Fte) / Regional Coastal Nsw",
+   "location": "Sydney"
+  },
   "9060435cc28303fbd804dffe9734634c": {
    "id": "9060435cc28303fbd804dffe9734634c",
    "company": "Arcare",
@@ -390,7 +498,7 @@
    "id": "f6e9a6a085e60294fa48050e5f112830",
    "company": "Arcare",
    "role": "Personal Support Worker",
-   "location": "Melbourne +11"
+   "location": "Sydney +10"
   },
   "01966d7da75dc65f1ff150ddf0811f36": {
    "id": "01966d7da75dc65f1ff150ddf0811f36",
@@ -458,12 +566,6 @@
    "role": "Clinical Nurse (specialist Palliative Care In Residential Aged Care Facilities)",
    "location": "Townsville"
   },
-  "84e8a7b6b901743252d2e7c9c3d6803b": {
-   "id": "84e8a7b6b901743252d2e7c9c3d6803b",
-   "company": "Queensland Health",
-   "role": "Assistant In Nursing (ain)",
-   "location": "Brisbane"
-  },
   "005596c4df61d821e73d8572cbbc86cd": {
    "id": "005596c4df61d821e73d8572cbbc86cd",
    "company": "Ozcare",
@@ -482,59 +584,11 @@
    "role": "Nursing Assistant: Medical/surgical And Neurology Unit",
    "location": "Robbinsdale AU"
   },
-  "2430a977590fff21f2e660216cc1924c": {
-   "id": "2430a977590fff21f2e660216cc1924c",
-   "company": "North Memorial Health",
-   "role": "Nursing Assistant: Adult Medical/surgical With Pediatrics",
-   "location": "Robbinsdale"
-  },
   "f932a72ac0be007d582153430ac3786a": {
    "id": "f932a72ac0be007d582153430ac3786a",
    "company": "Richmind WA",
    "role": "Recovery Support Worker",
    "location": "Perth"
-  },
-  "613f044a1dba3c0575bd262a9a0337b4": {
-   "id": "613f044a1dba3c0575bd262a9a0337b4",
-   "company": "IRT",
-   "role": "Aged Care Employee - Irt Tarrawanna",
-   "location": "Tarrawanna"
-  },
-  "b6d73116396bf98fe3b6cfc4e64d2a1a": {
-   "id": "b6d73116396bf98fe3b6cfc4e64d2a1a",
-   "company": "IRT",
-   "role": "Home Care Employee - Batemans Bay",
-   "location": "Search By Postal Code Distance 15 Km 25 Km 50 Km 100 Km 150 Km 250 Km"
-  },
-  "10e9382e7e89e7345f993599b7928a36": {
-   "id": "10e9382e7e89e7345f993599b7928a36",
-   "company": "IRT",
-   "role": "Home Care Employee - Narooma",
-   "location": "Search By Postal Code Distance 15 Km 25 Km 50 Km 100 Km 150 Km 250 Km"
-  },
-  "5cd7960e14bb922b51dea3c5d5844254": {
-   "id": "5cd7960e14bb922b51dea3c5d5844254",
-   "company": "IRT",
-   "role": "Aged Care Educator - Batemans Bay",
-   "location": "Batemans Bay"
-  },
-  "d5ab76c76d95b6c6fa644799fc06e324": {
-   "id": "d5ab76c76d95b6c6fa644799fc06e324",
-   "company": "Anglicare",
-   "role": "Lifestyle Carer (castle Hill) - Expression Of Interest",
-   "location": "Sydney"
-  },
-  "52d0f9d103351d17b96911ee6395de40": {
-   "id": "52d0f9d103351d17b96911ee6395de40",
-   "company": "Anglicare",
-   "role": "Pastoral Carer",
-   "location": "Melbourne"
-  },
-  "43a57eb4ec8b1bd652ccf05a0d0b545e": {
-   "id": "43a57eb4ec8b1bd652ccf05a0d0b545e",
-   "company": "Anglicare",
-   "role": "Carer (castle Hill) Permanent Pool",
-   "location": "Sydney"
   },
   "84753b3eedf51f32886f271223337878": {
    "id": "84753b3eedf51f32886f271223337878",
@@ -547,12 +601,6 @@
    "company": "Lifeblood",
    "role": "Nursing Assistant - Greenslopes Mall Donor Centre",
    "location": "Brisbane"
-  },
-  "e1f3f28243de4e3d7ed6db9980c9929a": {
-   "id": "e1f3f28243de4e3d7ed6db9980c9929a",
-   "company": "Grampians Health",
-   "role": "Allied Health Assistant Grade 3- Edenhope",
-   "location": "Edenhope"
   },
   "c2856779ee8e8d048af9f99355ee5f84": {
    "id": "c2856779ee8e8d048af9f99355ee5f84",
@@ -638,29 +686,17 @@
    "role": "Chef / Cold Larder - Aged Care/retirement - Lake Cathie Manor Nsw",
    "location": "Lake Cathie"
   },
-  "4048f741c308d077a65e165230c490d9": {
-   "id": "4048f741c308d077a65e165230c490d9",
-   "company": "Cater Care",
-   "role": "Chef - Aged Care/retirement - Anglican Care - Mcintosh Court Nsw",
-   "location": "Newcastle"
-  },
   "7d5a620fac706891a1d158a0e5882720": {
    "id": "7d5a620fac706891a1d158a0e5882720",
    "company": "EACH",
    "role": "Support At Home Care Partner (non-clinical Case Manager)",
    "location": "Port Macquarie"
   },
-  "f2c0891eb49039dc3a2f06b5d24e291a": {
-   "id": "f2c0891eb49039dc3a2f06b5d24e291a",
-   "company": "EACH",
-   "role": "Paediatric Allied Health Assistant (client Administration And Coordination)",
-   "location": "Melbourne"
-  },
   "8a581b67846e663dfc991859ca98cdc4": {
    "id": "8a581b67846e663dfc991859ca98cdc4",
    "company": "Amana Living",
    "role": "Carer",
-   "location": "Salter Point +2"
+   "location": "Mandurah +1"
   },
   "726e872e88dc93dbb07396149cab35e4": {
    "id": "726e872e88dc93dbb07396149cab35e4",
@@ -674,12 +710,6 @@
    "role": "Community Support Worker",
    "location": "Cowell +1"
   },
-  "74810fc37e2fd46830df585d50f5939f": {
-   "id": "74810fc37e2fd46830df585d50f5939f",
-   "company": "Catholic Healthcare",
-   "role": "Support Worker - Western Sydney Area",
-   "location": "Sydney +1"
-  },
   "b4126271b9f30c735dc283ca22310437": {
    "id": "b4126271b9f30c735dc283ca22310437",
    "company": "Respect Group Limited",
@@ -692,41 +722,17 @@
    "role": "Personal Care Attendant",
    "location": "Brisbane +1"
   },
-  "27cfe950efee7969215a59d388ef9a54": {
-   "id": "27cfe950efee7969215a59d388ef9a54",
-   "company": "Moyne Health Services",
-   "role": "Allied Health Assistant",
-   "location": "Port Fairy"
+  "c0004529ad0b8bda505ac1512b131aaf": {
+   "id": "c0004529ad0b8bda505ac1512b131aaf",
+   "company": "Uplyft",
+   "role": "Peer Support Worker",
+   "location": "Kalgoorlie"
   },
-  "4eeb3013f37a27778f2b11fe5ca2350b": {
-   "id": "4eeb3013f37a27778f2b11fe5ca2350b",
-   "company": "Family And Disability Services",
-   "role": "Personal Carer Domestic",
-   "location": "Ballarat +1"
-  },
-  "f5483a36a4008e10a6a19e9c4d1b4b62": {
-   "id": "f5483a36a4008e10a6a19e9c4d1b4b62",
-   "company": "Rsl Lifecare Limited",
-   "role": "Community Support Worker",
-   "location": "HC Nepean"
-  },
-  "a271aa8519ff6eff4aaa87be93b696d1": {
-   "id": "a271aa8519ff6eff4aaa87be93b696d1",
-   "company": "BaptistCare NSW & ACT",
-   "role": "Home Care Worker",
-   "location": "Bundoora"
-  },
-  "b7447a63937371703e561875cbec91c2": {
-   "id": "b7447a63937371703e561875cbec91c2",
-   "company": "SHA Job",
-   "role": "Personal Care Assistant @ Carseldine (part Time)",
-   "location": "Brisbane"
-  },
-  "e46005cff90e5501c218a9ef9e3c3f76": {
-   "id": "e46005cff90e5501c218a9ef9e3c3f76",
-   "company": "Wellways",
-   "role": "Mental Health, Alcohol And Other Drug Support Worker",
-   "location": "Geelong"
+  "4c8909fa7a8dc62f4e65deb46ab8c2ae": {
+   "id": "4c8909fa7a8dc62f4e65deb46ab8c2ae",
+   "company": "Queensland Government",
+   "role": "Administration Officer, Families, Seniors, Disability Services And Child Safety",
+   "location": "Mackay"
   },
   "561301f70ece88c1ddc4a2dece36cc4f": {
    "id": "561301f70ece88c1ddc4a2dece36cc4f",
@@ -752,11 +758,11 @@
    "role": "Youth Worker - Stafford Heights State School, Education",
    "location": "Brisbane"
   },
-  "d8609ed9f11746e9fa07c608ce725f27": {
-   "id": "d8609ed9f11746e9fa07c608ce725f27",
-   "company": "Queensland Government",
-   "role": "Business Officer, Families, Seniors, Disability Services And Child Safety",
-   "location": "Mount Isa"
+  "8eaa64b649241f695994430c8b9a2b56": {
+   "id": "8eaa64b649241f695994430c8b9a2b56",
+   "company": "Windermere Child & Family Services",
+   "role": "Victim Support Worker - Family Violence Practitioner",
+   "location": "Box Hill"
   },
   "e423a6226900b699ad5f14fe58e76566": {
    "id": "e423a6226900b699ad5f14fe58e76566",
@@ -775,6 +781,12 @@
    "company": "Windermere Child & Family Services",
    "role": "Victims Support Worker",
    "location": "Morwell"
+  },
+  "e46005cff90e5501c218a9ef9e3c3f76": {
+   "id": "e46005cff90e5501c218a9ef9e3c3f76",
+   "company": "Wellways",
+   "role": "Mental Health, Alcohol And Other Drug Support Worker",
+   "location": "Geelong"
   },
   "46dc974703f0b7690f87670dbc2df1c4": {
    "id": "46dc974703f0b7690f87670dbc2df1c4",
@@ -823,12 +835,6 @@
    "company": "NSW Health",
    "role": "Fixed Term Up To 0.6 Fte Staff Specialist - Rehabilitation And Aged Care - Blacktown And Mount Druitt Hospitals / Apply Via Ecredential",
    "location": "Sydney"
-  },
-  "2353dbd9ff4688758706af1e0a87e1e7": {
-   "id": "2353dbd9ff4688758706af1e0a87e1e7",
-   "company": "NSW Health",
-   "role": "Mental Health Assistant In Nursing Rns, Macquarie, Hornsby Ku-ring-gai And Northern Beaches Hospitals",
-   "location": "Macquarie Hospital"
   },
   "e9727273dbc929321e4606700ff624b2": {
    "id": "e9727273dbc929321e4606700ff624b2",
@@ -1058,12 +1064,6 @@
    "role": "Mental Health Support Worker (internal Applicants Only)",
    "location": "Melbourne +1"
   },
-  "f77107c8e8f55c96972a29c7b01e192f": {
-   "id": "f77107c8e8f55c96972a29c7b01e192f",
-   "company": "Mind Australia",
-   "role": "Psychosocial Disability Support Worker",
-   "location": "Bendigo"
-  },
   "1ce853446db153ffc410f98619944c4b": {
    "id": "1ce853446db153ffc410f98619944c4b",
    "company": "Vision Australia",
@@ -1082,6 +1082,18 @@
    "role": "Allied Health Assistant/technician",
    "location": "Darwin"
   },
+  "80cf15253906c6264752bf821c8c9f1b": {
+   "id": "80cf15253906c6264752bf821c8c9f1b",
+   "company": "G8 Education",
+   "role": "Educator",
+   "location": "Melbourne +6"
+  },
+  "a4ff347b4e71c3d16f0ea313e09f4546": {
+   "id": "a4ff347b4e71c3d16f0ea313e09f4546",
+   "company": "G8 Education",
+   "role": "Casual Educator",
+   "location": "Sydney +9"
+  },
   "fccce27e164b63b17145ff7a796890c9": {
    "id": "fccce27e164b63b17145ff7a796890c9",
    "company": "Busy Bees Australia & New Zealand",
@@ -1093,18 +1105,6 @@
    "company": "Busy Bees Australia & New Zealand",
    "role": "Casual Educator / Busy Bees At Beenleigh",
    "location": "Brisbane"
-  },
-  "a4ff347b4e71c3d16f0ea313e09f4546": {
-   "id": "a4ff347b4e71c3d16f0ea313e09f4546",
-   "company": "G8 Education",
-   "role": "Casual Educator",
-   "location": "Sydney +9"
-  },
-  "1f2b9521c39612690cd250c36b4bd441": {
-   "id": "1f2b9521c39612690cd250c36b4bd441",
-   "company": "G8 Education",
-   "role": "Educator",
-   "location": "Melbourne +6"
   },
   "eb1950ff285f736d2993d677ab528e9a": {
    "id": "eb1950ff285f736d2993d677ab528e9a",
@@ -1302,7 +1302,7 @@
    "id": "ae8d5e25014d163d2bb7da8bc805bd5a",
    "company": "Green Leaves Early Learning",
    "role": "Casual Early Childhood Educator",
-   "location": "Highlands +3"
+   "location": "Bacchus Marsh +2"
   },
   "7bb35c76cd6ae4400912fca3b0b90e2d": {
    "id": "7bb35c76cd6ae4400912fca3b0b90e2d",
@@ -1410,7 +1410,7 @@
    "id": "734bb44c0ef5a3ab9ca6c8e1ad0e628b",
    "company": "Story House Early Learning",
    "role": "Casual Educator",
-   "location": "Melbourne +4"
+   "location": "Campbelltown +3"
   },
   "68cbf307c0ca7c6acd2828a55a035f3b": {
    "id": "68cbf307c0ca7c6acd2828a55a035f3b",
@@ -1441,6 +1441,36 @@
    "company": "Catholic Education Sandhurst Li…",
    "role": "Casual Relief Teacher",
    "location": "Wodonga +2"
+  },
+  "665da58384a3d2ade35ef59163c23bd8": {
+   "id": "665da58384a3d2ade35ef59163c23bd8",
+   "company": "Green Leaves Early Learning",
+   "role": "Educator - Birtinya",
+   "location": "Birtinya"
+  },
+  "6f35eca6c769c9b9b8956716f64ef241": {
+   "id": "6f35eca6c769c9b9b8956716f64ef241",
+   "company": "Green Leaves Early Learning",
+   "role": "Early Childhood Teacher",
+   "location": "Wodonga"
+  },
+  "9d249389f59a7bbcb130122f17425f68": {
+   "id": "9d249389f59a7bbcb130122f17425f68",
+   "company": "Green Leaves Early Learning",
+   "role": "Educator - Glynde",
+   "location": "Glynde"
+  },
+  "c6a9c3bc5c73204e2e779a47adbc6f08": {
+   "id": "c6a9c3bc5c73204e2e779a47adbc6f08",
+   "company": "Green Leaves Early Learning",
+   "role": "Early Childhood Teacher - Belgian Gardens",
+   "location": "Belgian Gardens"
+  },
+  "a4995e3fd452523add368d50dfdc5d21": {
+   "id": "a4995e3fd452523add368d50dfdc5d21",
+   "company": "Green Leaves Early Learning",
+   "role": "Educator - South Plympton",
+   "location": "South Plympton"
   },
   "12260b2c8ef633b0ea6b72720e9f0162": {
    "id": "12260b2c8ef633b0ea6b72720e9f0162",
@@ -1488,6 +1518,12 @@
    "id": "161a5f4b1d351a56415351b9645578f1",
    "company": "Goodstart Early Learning Ltd",
    "role": "Karana Downs, Brisbane Educator Qld 4306",
+   "location": "Brisbane"
+  },
+  "5389456fae032f3fb4cfd7c5acc2d067": {
+   "id": "5389456fae032f3fb4cfd7c5acc2d067",
+   "company": "Goodstart Early Learning Ltd",
+   "role": "Inclusion Support Educator",
    "location": "Brisbane"
   },
   "8ee7ec9f7e31de896fe000f36ab8a7ce": {
@@ -1616,36 +1652,6 @@
    "role": "Pitc Senior Coordinator Early Childhood",
    "location": "Mowbray"
   },
-  "6f35eca6c769c9b9b8956716f64ef241": {
-   "id": "6f35eca6c769c9b9b8956716f64ef241",
-   "company": "Green Leaves Early Learning",
-   "role": "Early Childhood Teacher",
-   "location": "Wodonga"
-  },
-  "9d249389f59a7bbcb130122f17425f68": {
-   "id": "9d249389f59a7bbcb130122f17425f68",
-   "company": "Green Leaves Early Learning",
-   "role": "Educator - Glynde",
-   "location": "Glynde"
-  },
-  "c6a9c3bc5c73204e2e779a47adbc6f08": {
-   "id": "c6a9c3bc5c73204e2e779a47adbc6f08",
-   "company": "Green Leaves Early Learning",
-   "role": "Early Childhood Teacher - Belgian Gardens",
-   "location": "Belgian Gardens"
-  },
-  "a4995e3fd452523add368d50dfdc5d21": {
-   "id": "a4995e3fd452523add368d50dfdc5d21",
-   "company": "Green Leaves Early Learning",
-   "role": "Educator - South Plympton",
-   "location": "South Plympton"
-  },
-  "a18d04ae2ba2c1b89ae2e60bb0f14dfa": {
-   "id": "a18d04ae2ba2c1b89ae2e60bb0f14dfa",
-   "company": "Green Leaves Early Learning",
-   "role": "Educator - Seaford Heights",
-   "location": "Seaford Heights"
-  },
   "94e994ab5ec943bef19060e1836a7a58": {
    "id": "94e994ab5ec943bef19060e1836a7a58",
    "company": "KU Children’s Services",
@@ -1730,12 +1736,6 @@
    "role": "Early Childhood Teacher",
    "location": "Gold Coast +1"
   },
-  "5b59f8747fd8e1f7cd06ef3180c2b1c6": {
-   "id": "5b59f8747fd8e1f7cd06ef3180c2b1c6",
-   "company": "Story House Early Learning",
-   "role": "Educator (oak On Jellicoe)",
-   "location": "Toowoomba"
-  },
   "0d45fc1bacb573f6e84180571ee7bdbd": {
    "id": "0d45fc1bacb573f6e84180571ee7bdbd",
    "company": "Story House Early Learning",
@@ -1801,6 +1801,60 @@
    "company": "MACSEYE (Melbourne Archdiocese…",
    "role": "Oshc Educator / Lara",
    "location": "Geelong"
+  },
+  "567d0217113d978120e5036fad7c4ddd": {
+   "id": "567d0217113d978120e5036fad7c4ddd",
+   "company": "Goodstart Early Learning Ltd",
+   "role": "Horsham Trainee Educator Vic 3400",
+   "location": "Horsham"
+  },
+  "54417435aaa3621d371915600f5143ca": {
+   "id": "54417435aaa3621d371915600f5143ca",
+   "company": "Goodstart Early Learning Ltd",
+   "role": "Portland North Educator Vic 3305",
+   "location": "Portland"
+  },
+  "94ed71772c0b4bd74d9ea3a59486a0bd": {
+   "id": "94ed71772c0b4bd74d9ea3a59486a0bd",
+   "company": "Goodstart Early Learning Ltd",
+   "role": "Thornbury, Melbourne Early Childhood Teacher Educational Leader Vic 3071",
+   "location": "Melbourne"
+  },
+  "f354172881068a67cefb1f50e385df70": {
+   "id": "f354172881068a67cefb1f50e385df70",
+   "company": "Goodstart Early Learning Ltd",
+   "role": "Trainee Educator",
+   "location": "Newcastle"
+  },
+  "4a7580c382939519af2e815fb23d4f73": {
+   "id": "4a7580c382939519af2e815fb23d4f73",
+   "company": "Goodstart Early Learning Ltd",
+   "role": "Educator",
+   "location": "Ballarat +4"
+  },
+  "6a01c8e40aecf150d0f6f39407d92616": {
+   "id": "6a01c8e40aecf150d0f6f39407d92616",
+   "company": "Tasmanian State Service",
+   "role": "Admin And Education Support Officer (534113)",
+   "location": "Hobart"
+  },
+  "21380cc2b3fe57406f027bf841bb3085": {
+   "id": "21380cc2b3fe57406f027bf841bb3085",
+   "company": "Tasmanian State Service",
+   "role": "Education Support Specialist - Queechy High School - 981567",
+   "location": "North"
+  },
+  "771ac5b53c2a315c5e5eb0d323a3b433": {
+   "id": "771ac5b53c2a315c5e5eb0d323a3b433",
+   "company": "Tasmanian State Service",
+   "role": "Education And Care Regulatory Officer - Early Childhood Outcomes And Regulation - 975662",
+   "location": "South"
+  },
+  "cb685f264005a7b018240aff14134b7e": {
+   "id": "cb685f264005a7b018240aff14134b7e",
+   "company": "Story House Early Learning",
+   "role": "Educator",
+   "location": "Sydney +3"
   },
   "ea4b9a4dfb29377062bd6eed59496b61": {
    "id": "ea4b9a4dfb29377062bd6eed59496b61",
@@ -1897,36 +1951,6 @@
    "company": "BaptistCare NSW & ACT",
    "role": "Partner In The Community Early Childhood Coordinator",
    "location": "Mowbray"
-  },
-  "54417435aaa3621d371915600f5143ca": {
-   "id": "54417435aaa3621d371915600f5143ca",
-   "company": "Goodstart Early Learning Ltd",
-   "role": "Portland North Educator Vic 3305",
-   "location": "Portland"
-  },
-  "94ed71772c0b4bd74d9ea3a59486a0bd": {
-   "id": "94ed71772c0b4bd74d9ea3a59486a0bd",
-   "company": "Goodstart Early Learning Ltd",
-   "role": "Thornbury, Melbourne Early Childhood Teacher Educational Leader Vic 3071",
-   "location": "Melbourne"
-  },
-  "f354172881068a67cefb1f50e385df70": {
-   "id": "f354172881068a67cefb1f50e385df70",
-   "company": "Goodstart Early Learning Ltd",
-   "role": "Trainee Educator",
-   "location": "Newcastle"
-  },
-  "4a7580c382939519af2e815fb23d4f73": {
-   "id": "4a7580c382939519af2e815fb23d4f73",
-   "company": "Goodstart Early Learning Ltd",
-   "role": "Educator",
-   "location": "Ballarat +4"
-  },
-  "490e5f31fcec410d34b74266bd6f6c67": {
-   "id": "490e5f31fcec410d34b74266bd6f6c67",
-   "company": "Goodstart Early Learning Ltd",
-   "role": "Coffs Harbour Trainee Educator Nsw 2450",
-   "location": "Coffs Harbour"
   },
   "17fbf71acabfc1e542cacfa018de5797": {
    "id": "17fbf71acabfc1e542cacfa018de5797",
@@ -2072,18 +2096,6 @@
    "role": "Learning Support Assistant",
    "location": "Melbourne"
   },
-  "21380cc2b3fe57406f027bf841bb3085": {
-   "id": "21380cc2b3fe57406f027bf841bb3085",
-   "company": "Tasmanian State Service",
-   "role": "Education Support Specialist - Queechy High School - 981567",
-   "location": "North"
-  },
-  "771ac5b53c2a315c5e5eb0d323a3b433": {
-   "id": "771ac5b53c2a315c5e5eb0d323a3b433",
-   "company": "Tasmanian State Service",
-   "role": "Education And Care Regulatory Officer - Early Childhood Outcomes And Regulation - 975662",
-   "location": "South"
-  },
   "66b68a7bbb77ffaa0b95cf3cfa53f491": {
    "id": "66b68a7bbb77ffaa0b95cf3cfa53f491",
    "company": "Victorian Aboriginal Child and…",
@@ -2132,12 +2144,6 @@
    "role": "Teaching Assistant - Food Technology",
    "location": "Gold Coast"
   },
-  "bcba8b1a95dccab57fe328790f4b0eb3": {
-   "id": "bcba8b1a95dccab57fe328790f4b0eb3",
-   "company": "Gowrie NSW",
-   "role": "Early Childhood Teacher / Mat Leave Contract - Until May 2027",
-   "location": "Clemton Park"
-  },
   "3ed63a8916ef90e99c61d475b377daf3": {
    "id": "3ed63a8916ef90e99c61d475b377daf3",
    "company": "Lululemon",
@@ -2156,17 +2162,11 @@
    "role": "Full-Time Educator / Karrinyup (6 month contract)",
    "location": "Perth"
   },
-  "afe7e6dcf44f8626377337508825451c": {
-   "id": "afe7e6dcf44f8626377337508825451c",
-   "company": "Lululemon",
-   "role": "Educator (Part-time, 20hr/week, 3-month contract) / Claremont",
-   "location": "Perth"
-  },
-  "e6ffe9f9a028d92bbc09b2d2196312a0": {
-   "id": "e6ffe9f9a028d92bbc09b2d2196312a0",
-   "company": "Infinite Aged Care",
-   "role": "Hotel Services - Food Service Assistant/ Catering Assistant",
-   "location": "Ipswich"
+  "80ad57749e8c663c92079e85466c6413": {
+   "id": "80ad57749e8c663c92079e85466c6413",
+   "company": "Queensland Health",
+   "role": "Fire Safety And Security Officer (bundaberg, Hervey Bay And Maryborough)",
+   "location": "Bundaberg"
   },
   "c6732a696470d60b92ee6ba021717cff": {
    "id": "c6732a696470d60b92ee6ba021717cff",
@@ -2185,6 +2185,42 @@
    "company": "Queensland Health",
    "role": "Rbwh Security Officer Casual",
    "location": "Brisbane"
+  },
+  "a7f50690e624beba3ccbf880995963c9": {
+   "id": "a7f50690e624beba3ccbf880995963c9",
+   "company": "Cater Care",
+   "role": "Functions Supervisor/cook/catering Assistant - Education/university",
+   "location": "Adelaide"
+  },
+  "227a663412198690a05e3f442c457fec": {
+   "id": "227a663412198690a05e3f442c457fec",
+   "company": "Cater Care",
+   "role": "Catering Assistant/cold Larder Cook - Education/university",
+   "location": "North Adelaide"
+  },
+  "2ffc6ef8187f6c606de904e957ddd282": {
+   "id": "2ffc6ef8187f6c606de904e957ddd282",
+   "company": "Cater Care",
+   "role": "Catering Assistant - Education/university",
+   "location": "Perth +4"
+  },
+  "fd20922e6d31cbc65e63b983bffc5c4d": {
+   "id": "fd20922e6d31cbc65e63b983bffc5c4d",
+   "company": "Cater Care",
+   "role": "Evening Supervisor/senior Catering Assistant - Education/university",
+   "location": "North Adelaide"
+  },
+  "d9f05bde99f7e934343a3de3157a8827": {
+   "id": "d9f05bde99f7e934343a3de3157a8827",
+   "company": "Cater Care",
+   "role": "Casual Catering Assistant",
+   "location": "Maroochydore"
+  },
+  "e6ffe9f9a028d92bbc09b2d2196312a0": {
+   "id": "e6ffe9f9a028d92bbc09b2d2196312a0",
+   "company": "Infinite Aged Care",
+   "role": "Hotel Services - Food Service Assistant/ Catering Assistant",
+   "location": "Ipswich"
   },
   "066c47902ee17011d14f07e39f2af454": {
    "id": "066c47902ee17011d14f07e39f2af454",
@@ -2258,36 +2294,6 @@
    "role": "Maritime Security Officer - Gladstone",
    "location": "Gladstone"
   },
-  "d13b71da0f5f199236aef0280e3072e9": {
-   "id": "d13b71da0f5f199236aef0280e3072e9",
-   "company": "Cater Care",
-   "role": "Catering Assistant - Education/university",
-   "location": "Perth +3"
-  },
-  "d9f05bde99f7e934343a3de3157a8827": {
-   "id": "d9f05bde99f7e934343a3de3157a8827",
-   "company": "Cater Care",
-   "role": "Casual Catering Assistant",
-   "location": "Maroochydore"
-  },
-  "f120689e1ba9793fcc3cb439b5928f97": {
-   "id": "f120689e1ba9793fcc3cb439b5928f97",
-   "company": "Cater Care",
-   "role": "Catering Assistant - Urban Sector - Curl Curl",
-   "location": "Curl Curl"
-  },
-  "be1dff3a4c755fbc85817689738ffe20": {
-   "id": "be1dff3a4c755fbc85817689738ffe20",
-   "company": "Cater Care",
-   "role": "Catering Assistant - Education/university - Hurlstone Agricultural High School Nsw",
-   "location": "Campbelltown"
-  },
-  "e10abcdc23812a393bc84406c81aea6d": {
-   "id": "e10abcdc23812a393bc84406c81aea6d",
-   "company": "Cater Care",
-   "role": "Casual Catering Assistant - Education/university",
-   "location": "Abergowrie"
-  },
   "2bc8ead4821bc6da08c6ccd6a96697ff": {
    "id": "2bc8ead4821bc6da08c6ccd6a96697ff",
    "company": "Mercy Community",
@@ -2353,12 +2359,6 @@
    "company": "Wilson Group",
    "role": "Job Title: Security Officer - Townsville",
    "location": "Townsville"
-  },
-  "c6feec5f38c05f9cb99a6f5e1d3ad1ff": {
-   "id": "c6feec5f38c05f9cb99a6f5e1d3ad1ff",
-   "company": "Moonee Valley City Council",
-   "role": "Casual Events Officer",
-   "location": "Melbourne"
   },
   "e5e0ee6e9b628184b226b68d247a3b65": {
    "id": "e5e0ee6e9b628184b226b68d247a3b65",
@@ -2657,7 +2657,7 @@
   "5e1b30e91a105ab79a38eb810d34301e": {
    "id": "5e1b30e91a105ab79a38eb810d34301e",
    "company": "Airlite Group",
-   "role": "Security Officer / Wonthaggi Vic",
+   "role": "Security Officer / Wonthaggi, Vic",
    "location": "Wonthaggi"
   },
   "a7340271ea2b834f75d1a0d1127ed3ff": {
@@ -2780,23 +2780,17 @@
    "role": "Ticketing and Customer Service Officer",
    "location": "Perth"
   },
-  "4971cf676a7f60554b6368e7ab00b67a": {
-   "id": "4971cf676a7f60554b6368e7ab00b67a",
-   "company": "Victorian Aboriginal Child Care…",
-   "role": "Marketing And Events Advisor",
-   "location": "Melbourne"
+  "68ad011007b3f1b77cf5e92a3182d2c1": {
+   "id": "68ad011007b3f1b77cf5e92a3182d2c1",
+   "company": "Queensland Government",
+   "role": "Marketing And Events Officer - Proserpine State High School, Education",
+   "location": "Mackay Region"
   },
   "2dd3dd98f5601666abf7c9ba47323074": {
    "id": "2dd3dd98f5601666abf7c9ba47323074",
    "company": "Queensland Government",
    "role": "Marketing And Events Officer - Mackay State High School, Education",
    "location": "Mackay"
-  },
-  "1fb8c6b2b72a82f0119a4def38020e6f": {
-   "id": "1fb8c6b2b72a82f0119a4def38020e6f",
-   "company": "Queensland Government",
-   "role": "Marketing And Events Officer - Proserpine State High School, Education",
-   "location": "Mackay Region"
   },
   "87b6a05c3062e6da74b554f7933b83e3": {
    "id": "87b6a05c3062e6da74b554f7933b83e3",
@@ -2815,6 +2809,12 @@
    "company": "Queensland Government",
    "role": "Marketing And Events Officer - Springwood State High School, Education",
    "location": "Brisbane"
+  },
+  "4971cf676a7f60554b6368e7ab00b67a": {
+   "id": "4971cf676a7f60554b6368e7ab00b67a",
+   "company": "Victorian Aboriginal Child Care…",
+   "role": "Marketing And Events Advisor",
+   "location": "Melbourne"
   },
   "c467dd88fe07d34d4f448c8f4ad52387": {
    "id": "c467dd88fe07d34d4f448c8f4ad52387",
@@ -3008,6 +3008,24 @@
    "role": "QLD – Aboriginal Health Worker – Health Promotion",
    "location": "South West Queensland"
   },
+  "1b5c1916036fb31d88c803dc02755c5f": {
+   "id": "1b5c1916036fb31d88c803dc02755c5f",
+   "company": "Anglicare",
+   "role": "Casual Driver",
+   "location": "Sydney"
+  },
+  "a7077be007dc04c53d4276cb45c6715f": {
+   "id": "a7077be007dc04c53d4276cb45c6715f",
+   "company": "Symal",
+   "role": "Hc Truck & Dog Drivers",
+   "location": "Brendale"
+  },
+  "945fdffa41bf26ab371ab6afc2fe588c": {
+   "id": "945fdffa41bf26ab371ab6afc2fe588c",
+   "company": "Symal",
+   "role": "Plant Operator",
+   "location": "Mortlake"
+  },
   "4aed7a9f6bf6fcf23f22c647bbacac1a": {
    "id": "4aed7a9f6bf6fcf23f22c647bbacac1a",
    "company": "Lifeline Direct",
@@ -3025,6 +3043,72 @@
    "company": "Symmetry Human Resources",
    "role": "D/shift Production Operator - Foam Cutter",
    "location": "Geebung"
+  },
+  "621f7891cc1d1d0feaf25d3c7de3da72": {
+   "id": "621f7891cc1d1d0feaf25d3c7de3da72",
+   "company": "National Workforce",
+   "role": "Forklift Operators",
+   "location": "Redbank"
+  },
+  "4ccd74e23c046cae61705cd1b9212fa0": {
+   "id": "4ccd74e23c046cae61705cd1b9212fa0",
+   "company": "National Workforce",
+   "role": "Forklift Operators - Twin Tine (night Shift)",
+   "location": "Melbourne"
+  },
+  "8d6bf91e8ab8b4908321d15c6831b30a": {
+   "id": "8d6bf91e8ab8b4908321d15c6831b30a",
+   "company": "National Workforce",
+   "role": "Pick Packers",
+   "location": "Redbank"
+  },
+  "ad1cc6e4b9f4b98f186c6b10232b3cc0": {
+   "id": "ad1cc6e4b9f4b98f186c6b10232b3cc0",
+   "company": "National Workforce",
+   "role": "High Reach Forklift Driver",
+   "location": "Melbourne"
+  },
+  "ac6a6a4234210a22c3fd7b0df8cabd93": {
+   "id": "ac6a6a4234210a22c3fd7b0df8cabd93",
+   "company": "National Workforce",
+   "role": "Lf/lo Operators",
+   "location": "Marsden Park"
+  },
+  "752d9a512e4974c7167641b1fddec1af": {
+   "id": "752d9a512e4974c7167641b1fddec1af",
+   "company": "Barwon Health",
+   "role": "Advanced Storeperson, Casual",
+   "location": "Melbourne"
+  },
+  "ab38205d243320cebb301dca9686e199": {
+   "id": "ab38205d243320cebb301dca9686e199",
+   "company": "Programmed / PERSOLKELLY",
+   "role": "Production Operators / Process Workers",
+   "location": "Somersby NSW 2250"
+  },
+  "6c0574f73cc1fcb9a748189dfe527ac0": {
+   "id": "6c0574f73cc1fcb9a748189dfe527ac0",
+   "company": "Programmed / PERSOLKELLY",
+   "role": "Machine Operators With Forklift Licence",
+   "location": "Campbelltown"
+  },
+  "42122136f0d6def2fa65ba57737f6660": {
+   "id": "42122136f0d6def2fa65ba57737f6660",
+   "company": "Programmed / PERSOLKELLY",
+   "role": "Production Operator- Dalby",
+   "location": "Dalby"
+  },
+  "d5fd04c4683ba68a4479518dbe5dfedd": {
+   "id": "d5fd04c4683ba68a4479518dbe5dfedd",
+   "company": "Programmed / PERSOLKELLY",
+   "role": "Production Operator - Kingsthorpe",
+   "location": "Kingsthorpe"
+  },
+  "0c5f90a53ac4f4f5c4239992972d9b52": {
+   "id": "0c5f90a53ac4f4f5c4239992972d9b52",
+   "company": "Programmed / PERSOLKELLY",
+   "role": "Freight Handlers & Courier Drivers - Toowoomba",
+   "location": "Toowoomba"
   },
   "1e9a47aeeeb1cbcc1b576b7401fb0b41": {
    "id": "1e9a47aeeeb1cbcc1b576b7401fb0b41",
@@ -3096,43 +3180,13 @@
    "id": "fd6082e6c3654e55dac422a70c3623be",
    "company": "Burson Auto Parts",
    "role": "Driver",
-   "location": "Orange +1"
+   "location": "Orange"
   },
   "5212761c8e5d3e7ee864cef5680d6f0c": {
    "id": "5212761c8e5d3e7ee864cef5680d6f0c",
    "company": "Burson Auto Parts",
    "role": "Internal Salesperson/driver",
    "location": "Melbourne"
-  },
-  "d02d12a7302301a7bdd2609008c2629e": {
-   "id": "d02d12a7302301a7bdd2609008c2629e",
-   "company": "Programmed / PERSOLKELLY",
-   "role": "Hc Truck Drivers",
-   "location": "Ingleburn NSW 2565 +1"
-  },
-  "6c0574f73cc1fcb9a748189dfe527ac0": {
-   "id": "6c0574f73cc1fcb9a748189dfe527ac0",
-   "company": "Programmed / PERSOLKELLY",
-   "role": "Machine Operators With Forklift Licence",
-   "location": "Campbelltown"
-  },
-  "42122136f0d6def2fa65ba57737f6660": {
-   "id": "42122136f0d6def2fa65ba57737f6660",
-   "company": "Programmed / PERSOLKELLY",
-   "role": "Production Operator- Dalby",
-   "location": "Dalby"
-  },
-  "d5fd04c4683ba68a4479518dbe5dfedd": {
-   "id": "d5fd04c4683ba68a4479518dbe5dfedd",
-   "company": "Programmed / PERSOLKELLY",
-   "role": "Production Operator - Kingsthorpe",
-   "location": "Kingsthorpe"
-  },
-  "0c5f90a53ac4f4f5c4239992972d9b52": {
-   "id": "0c5f90a53ac4f4f5c4239992972d9b52",
-   "company": "Programmed / PERSOLKELLY",
-   "role": "Freight Handlers & Courier Drivers - Toowoomba",
-   "location": "Toowoomba"
   },
   "e08275f24e0812d908ac80a68d8d60b1": {
    "id": "e08275f24e0812d908ac80a68d8d60b1",
@@ -3206,36 +3260,6 @@
    "role": "Truck Driver",
    "location": "Sydney"
   },
-  "8d6bf91e8ab8b4908321d15c6831b30a": {
-   "id": "8d6bf91e8ab8b4908321d15c6831b30a",
-   "company": "National Workforce",
-   "role": "Pick Packers",
-   "location": "Redbank"
-  },
-  "ad1cc6e4b9f4b98f186c6b10232b3cc0": {
-   "id": "ad1cc6e4b9f4b98f186c6b10232b3cc0",
-   "company": "National Workforce",
-   "role": "High Reach Forklift Driver",
-   "location": "Melbourne"
-  },
-  "ac6a6a4234210a22c3fd7b0df8cabd93": {
-   "id": "ac6a6a4234210a22c3fd7b0df8cabd93",
-   "company": "National Workforce",
-   "role": "Lf/lo Operators",
-   "location": "Marsden Park"
-  },
-  "31f9b4d81e5bf7474bbde857da4014ae": {
-   "id": "31f9b4d81e5bf7474bbde857da4014ae",
-   "company": "National Workforce",
-   "role": "Luxury Pick Packers - Kemps Creek",
-   "location": "Kemps Creek"
-  },
-  "07ca2ebee9495e26e4f3b01aeee4a477": {
-   "id": "07ca2ebee9495e26e4f3b01aeee4a477",
-   "company": "National Workforce",
-   "role": "Part Time Forklift Driver - Kemps Creek",
-   "location": "Kemps Creek"
-  },
   "50b7fb413c7721d442bb84989c0fa087": {
    "id": "50b7fb413c7721d442bb84989c0fa087",
    "company": "Fantastic Furniture",
@@ -3308,12 +3332,6 @@
    "role": "Casual Bus Driver - Busselton",
    "location": "Busselton"
   },
-  "945fdffa41bf26ab371ab6afc2fe588c": {
-   "id": "945fdffa41bf26ab371ab6afc2fe588c",
-   "company": "Symal",
-   "role": "Plant Operator",
-   "location": "Mortlake"
-  },
   "f4cbb62f07880548a328b7ab6fddd2b8": {
    "id": "f4cbb62f07880548a328b7ab6fddd2b8",
    "company": "VDI Australia",
@@ -3350,29 +3368,23 @@
    "role": "Yard Person / Forklift Operator – Dry Creek",
    "location": "South Australia 5094"
   },
-  "3c12995e486907fe066a64626f95cc17": {
-   "id": "3c12995e486907fe066a64626f95cc17",
-   "company": "Grace Worldwide",
-   "role": "Grg - Assistant Packer/loader",
-   "location": "Melbourne +3"
-  },
-  "2628c0e7f53759b33a129f850647b721": {
-   "id": "2628c0e7f53759b33a129f850647b721",
-   "company": "Talent Focus",
-   "role": "Process Worker",
+  "1e67590723297e9009f6bbdf6cc657f0": {
+   "id": "1e67590723297e9009f6bbdf6cc657f0",
+   "company": "Opal HealthCare",
+   "role": "Bus Driver - Lansdowne Gardens On Wycombe Care Community",
    "location": "Sydney"
-  },
-  "4541cf4491b69f813193717a00b43bbe": {
-   "id": "4541cf4491b69f813193717a00b43bbe",
-   "company": "Kilcoy Global Foods",
-   "role": "Machine Operator / Kilcoy Cuisine Solutions",
-   "location": "Bells Creek"
   },
   "3537e6a0e770f0c623632bebb61d957f": {
    "id": "3537e6a0e770f0c623632bebb61d957f",
    "company": "Aldi Stores Limited",
    "role": "Warehouse Assistant Section Leader - Dandenong",
    "location": "Melbourne"
+  },
+  "482a88b52485bb37aaf30a3c86f6977b": {
+   "id": "482a88b52485bb37aaf30a3c86f6977b",
+   "company": "Aldi Stores Limited",
+   "role": "Warehouse Operator - Prestons",
+   "location": "Campbelltown"
   },
   "e14cb583f40c6fe4a8ae7fa6e7242453": {
    "id": "e14cb583f40c6fe4a8ae7fa6e7242453",
@@ -3392,11 +3404,17 @@
    "role": "Warehouse Operator - Regency Park",
    "location": "Regency Park"
   },
+  "210242e3e1069328ff16e003072ecaa5": {
+   "id": "210242e3e1069328ff16e003072ecaa5",
+   "company": "Woolworths Group",
+   "role": "DC Storeperson - Primary Connect Wodonga",
+   "location": "Wodonga"
+  },
   "0bcb333b08ff62a6c9e60cb0ec635ec7": {
    "id": "0bcb333b08ff62a6c9e60cb0ec635ec7",
    "company": "The Good Guys",
    "role": "Warehouse Team Member",
-   "location": "Sydney +6"
+   "location": "Perth +6"
   },
   "36657463c475f0abaee06453d0ca392d": {
    "id": "36657463c475f0abaee06453d0ca392d",
@@ -3499,12 +3517,6 @@
    "company": "Reece Group",
    "role": "Trade Counter Assistant / Delivery Driver - Waverley",
    "location": "Waverley"
-  },
-  "210242e3e1069328ff16e003072ecaa5": {
-   "id": "210242e3e1069328ff16e003072ecaa5",
-   "company": "Woolworths Group",
-   "role": "DC Storeperson - Primary Connect Wodonga",
-   "location": "Wodonga"
   },
   "0c00baec8b6671566d6fe145230de70a": {
    "id": "0c00baec8b6671566d6fe145230de70a",
@@ -3716,16 +3728,10 @@
    "role": "Storeperson - Part Time",
    "location": "Berrinba"
   },
-  "d174347b2461bcdbb662c2c20e8643c3": {
-   "id": "d174347b2461bcdbb662c2c20e8643c3",
-   "company": "Chemist Warehouse",
-   "role": "Part Time Store person - CWH Caringbah NSW",
-   "location": "Sydney"
-  },
-  "37a198af84e496571a84ad79dc710bd7": {
-   "id": "37a198af84e496571a84ad79dc710bd7",
-   "company": "Labourpower",
-   "role": "HIGH REACH FORKLIFT OPERATOR HORNSBY",
+  "861799f18221f7e7f1ae03c09560f532": {
+   "id": "861799f18221f7e7f1ae03c09560f532",
+   "company": "AKQA",
+   "role": "Technical Delivery Manager (FTC)",
    "location": "Sydney"
   },
   "5e2e45b76cf5fdd2cf52b3dec9585580": {
@@ -4082,11 +4088,41 @@
    "role": "Customer Communications Delivery Specialist (digital Journey Expert)",
    "location": "Melbourne"
   },
-  "333b0f434ea6295e7fbee1bb7cdf51b5": {
-   "id": "333b0f434ea6295e7fbee1bb7cdf51b5",
-   "company": "Scentre Group Ltd",
-   "role": "Content Delivery Coordinator",
+  "9bc90b5c068ae65d8837384ba64b7221": {
+   "id": "9bc90b5c068ae65d8837384ba64b7221",
+   "company": "Moran Health Care",
+   "role": "Cleaner",
+   "location": "Stockton"
+  },
+  "1a2e91f976675c4476fa1b5009a40856": {
+   "id": "1a2e91f976675c4476fa1b5009a40856",
+   "company": "Programmed / PERSOLKELLY",
+   "role": "Cleaners - Sunshine Coast",
+   "location": "Maroochydore"
+  },
+  "146584b32dfd5926c06ba4bf9d2d9cf2": {
+   "id": "146584b32dfd5926c06ba4bf9d2d9cf2",
+   "company": "Programmed / PERSOLKELLY",
+   "role": "Cleaners New Year Start",
+   "location": "Toowoomba"
+  },
+  "cb3f54bb166ebbbf78fe306af70ddb15": {
+   "id": "cb3f54bb166ebbbf78fe306af70ddb15",
+   "company": "ISS Global",
+   "role": "Cleaner",
+   "location": "Adelaide"
+  },
+  "4f96aee2720f88d40cda8c95d3b492c9": {
+   "id": "4f96aee2720f88d40cda8c95d3b492c9",
+   "company": "ISS Global",
+   "role": "Expressions Of Interest- Cleaner",
    "location": "Sydney"
+  },
+  "d4490cd5c2546a92a0e21ca252280d08": {
+   "id": "d4490cd5c2546a92a0e21ca252280d08",
+   "company": "ISS Global",
+   "role": "Campaign Cleaner - Gold Coast Airport",
+   "location": "Gold Coast"
   },
   "0611bbf02060b011198d6a51ae8d9dee": {
    "id": "0611bbf02060b011198d6a51ae8d9dee",
@@ -4226,12 +4262,6 @@
    "role": "Cleaner Casual - Revo Salisbury Downs Sa",
    "location": "Adelaide"
   },
-  "146584b32dfd5926c06ba4bf9d2d9cf2": {
-   "id": "146584b32dfd5926c06ba4bf9d2d9cf2",
-   "company": "Programmed / PERSOLKELLY",
-   "role": "Cleaners New Year Start",
-   "location": "Toowoomba"
-  },
   "5edd810cfb4ca8141f06ed714cd20d0e": {
    "id": "5edd810cfb4ca8141f06ed714cd20d0e",
    "company": "Ballarat Grammar",
@@ -4309,12 +4339,6 @@
    "company": "Journey Beyond",
    "role": "Housekeeping Attendant / Rail",
    "location": "Adelaide"
-  },
-  "d4490cd5c2546a92a0e21ca252280d08": {
-   "id": "d4490cd5c2546a92a0e21ca252280d08",
-   "company": "ISS Global",
-   "role": "Campaign Cleaner - Gold Coast Airport",
-   "location": "Gold Coast"
   },
   "d32fb1f22956f768403b3fa6945e21dc": {
    "id": "d32fb1f22956f768403b3fa6945e21dc",
@@ -4400,12 +4424,6 @@
    "role": "Waste Depot Attendant",
    "location": "West Nowra"
   },
-  "7d5d291e2b333827960868d3461e4aea": {
-   "id": "7d5d291e2b333827960868d3461e4aea",
-   "company": "Gippsland Health Alliance",
-   "role": "Cleaner- Casual",
-   "location": "Foster"
-  },
   "1e1dca7786dd6df3d067595cddaa9d2f": {
    "id": "1e1dca7786dd6df3d067595cddaa9d2f",
    "company": "Art Series Hotel Group",
@@ -4430,23 +4448,17 @@
    "role": "Room Attendant",
    "location": "Portsea"
   },
-  "d7c91974ea0b6f3cf4be77e64b5bb865": {
-   "id": "d7c91974ea0b6f3cf4be77e64b5bb865",
-   "company": "Trident Services Australia",
-   "role": "Casual Cleaning Operative - Tweed City",
-   "location": "Tweed City"
+  "aab6b43db14e6929ea2134c439973635": {
+   "id": "aab6b43db14e6929ea2134c439973635",
+   "company": "Moran Health Care Group",
+   "role": "Cleaner/housekeeping / Kellyville",
+   "location": "Kellyville"
   },
-  "b885c6b2cdb7e812d03a0830ea5c2c87": {
-   "id": "b885c6b2cdb7e812d03a0830ea5c2c87",
-   "company": "Infinite Care",
-   "role": "Hotel Services - Cleaner / Rose Court, Gilles Plains Sa",
-   "location": "Gilles Plains"
-  },
-  "81b851d2e30dcf6487e4c5fb9cbc0a23": {
-   "id": "81b851d2e30dcf6487e4c5fb9cbc0a23",
-   "company": "Infinite Care",
-   "role": "Hospitality Assistant - Housekeeping",
-   "location": "Cairns"
+  "949b4a77e09b92a7d90b1764fed3b16a": {
+   "id": "949b4a77e09b92a7d90b1764fed3b16a",
+   "company": "Moran Health Care",
+   "role": "Maintenance Officer",
+   "location": "Sylvania"
   },
   "5f8cdd01a168c29f0208649bb61560ad": {
    "id": "5f8cdd01a168c29f0208649bb61560ad",
@@ -4536,7 +4548,7 @@
    "id": "c184a73cf276c51bce08979131d5fb4b",
    "company": "Arcare",
    "role": "Laundry",
-   "location": "Melbourne +3"
+   "location": "Knox +3"
   },
   "174125badc7d1173027fe1f776ab962b": {
    "id": "174125badc7d1173027fe1f776ab962b",
@@ -4688,12 +4700,6 @@
    "role": "Full Time & Part Time Train Cleaning Attendant - Gosford/ Hamilton",
    "location": "Gosford"
   },
-  "adac1c1e099036f446d26de5d9a24581": {
-   "id": "adac1c1e099036f446d26de5d9a24581",
-   "company": "transport",
-   "role": "Cleaning Attendant",
-   "location": "Leppington"
-  },
   "2497fa316546e4c0e351f1d5febe12d9": {
    "id": "2497fa316546e4c0e351f1d5febe12d9",
    "company": "Sofitel Sydney Wentworth",
@@ -4802,11 +4808,11 @@
    "role": "School Cleaners",
    "location": "Townsville"
   },
-  "43fa2f77ebb1ee8a5fe779932c507cd2": {
-   "id": "43fa2f77ebb1ee8a5fe779932c507cd2",
-   "company": "Australian Unity",
-   "role": "Laundry Assistant",
-   "location": "Melbourne"
+  "85d28536c7e491efaa34d3292889ded1": {
+   "id": "85d28536c7e491efaa34d3292889ded1",
+   "company": "The Perth Mint",
+   "role": "Cleaner",
+   "location": "Perth"
   },
   "f215533402d9ee2cd828f6c56f1d6e42": {
    "id": "f215533402d9ee2cd828f6c56f1d6e42",
@@ -4916,12 +4922,6 @@
    "role": "Laundry Assistant - Holy Cross Kincumber",
    "location": "Kincumber"
   },
-  "c75976ddf4eb672f5ba3237edb5ad39d": {
-   "id": "c75976ddf4eb672f5ba3237edb5ad39d",
-   "company": "Uniting NSW.ACT",
-   "role": "Cleaner - Garden Suburb",
-   "location": "Garden Suburb"
-  },
   "b3397fcce3b9cfff967ce9160f7283cc": {
    "id": "b3397fcce3b9cfff967ce9160f7283cc",
    "company": "Labourpower",
@@ -4946,6 +4946,24 @@
    "role": "School Groundsperson",
    "location": "Perth"
   },
+  "fcd9a26f20f324918fe3615c570432b5": {
+   "id": "fcd9a26f20f324918fe3615c570432b5",
+   "company": "Pegasus Leisure Group",
+   "role": "Commis Chef",
+   "location": "Melbourne +4"
+  },
+  "f33a65e5198f6213df0612352eaae0dd": {
+   "id": "f33a65e5198f6213df0612352eaae0dd",
+   "company": "Pegasus Leisure Group",
+   "role": "Gaming Attendant",
+   "location": "Caroline Springs"
+  },
+  "9a1e6b5342e4cea205673487100c6fe2": {
+   "id": "9a1e6b5342e4cea205673487100c6fe2",
+   "company": "Pegasus Leisure Group",
+   "role": "Chef De Partie",
+   "location": "Melbourne +2"
+  },
   "698d45a520d2b1f4075f32fbfef0cc56": {
    "id": "698d45a520d2b1f4075f32fbfef0cc56",
    "company": "Basscare",
@@ -4962,7 +4980,7 @@
    "id": "59108035f64a0aa98ce83d7a3e19a693",
    "company": "Hungry Jack's",
    "role": "Casual Crew Member",
-   "location": "Brisbane +7"
+   "location": "Campbelltown +5"
   },
   "be0a8054761cbd72cf7df176650b934b": {
    "id": "be0a8054761cbd72cf7df176650b934b",
@@ -4974,13 +4992,13 @@
    "id": "539aa99a2b94f203a1a195e0ae9b3d91",
    "company": "Hungry Jack's",
    "role": "Crew Member",
-   "location": "Brisbane +16"
+   "location": "Perth +16"
   },
   "2537b61fc4b6979ac68f6c4045862653": {
    "id": "2537b61fc4b6979ac68f6c4045862653",
    "company": "Hungry Jack's",
    "role": "Crew Member - Casual",
-   "location": "Sydney +12"
+   "location": "Sydney +11"
   },
   "422227afa35ffc717b9e209ef425b698": {
    "id": "422227afa35ffc717b9e209ef425b698",
@@ -5000,17 +5018,23 @@
    "role": "Casual Crew Cronulla- New Restaurant Opening!!!",
    "location": "Sydney"
   },
+  "3689e80ac225c4512e3680b356a87244": {
+   "id": "3689e80ac225c4512e3680b356a87244",
+   "company": "Guzman y Gomez Mexican Kitchen",
+   "role": "Cook And Kitchen Crew Gyg Bondi Junction",
+   "location": "Sydney"
+  },
   "7651519bb90a146bd10a6dd94146304c": {
    "id": "7651519bb90a146bd10a6dd94146304c",
    "company": "Guzman y Gomez Mexican Kitchen",
    "role": "Cook – Guzman Y Gomez (gyg) Frenchs Forest",
    "location": "Sydney"
   },
-  "c37cf35fa977f46599c1406d799e5506": {
-   "id": "c37cf35fa977f46599c1406d799e5506",
-   "company": "Guzman y Gomez Mexican Kitchen",
-   "role": "Baringa Crew",
-   "location": "Baringa"
+  "334435cc4106ebf31cdd4763ce6fed18": {
+   "id": "334435cc4106ebf31cdd4763ce6fed18",
+   "company": "Pinnacle Drinks",
+   "role": "Cook - Emu Hotel",
+   "location": "Adelaide"
   },
   "cb17f7bc15daab9a0bb5ddb738e1fa2a": {
    "id": "cb17f7bc15daab9a0bb5ddb738e1fa2a",
@@ -5036,23 +5060,11 @@
    "role": "Food And Beverage Attendant - Miami Tavern",
    "location": "Gold Coast"
   },
-  "83cba2428e00c9f6e3cf043583676a5f": {
-   "id": "83cba2428e00c9f6e3cf043583676a5f",
-   "company": "Pinnacle Drinks",
-   "role": "Food And Beverage Attendant - Deception Bay Tavern",
-   "location": "Brisbane"
-  },
-  "9a1e6b5342e4cea205673487100c6fe2": {
-   "id": "9a1e6b5342e4cea205673487100c6fe2",
-   "company": "Pegasus Leisure Group",
-   "role": "Chef De Partie",
-   "location": "Melbourne +2"
-  },
-  "ab73a3b9b32f5df60f87a04b31d9d1b1": {
-   "id": "ab73a3b9b32f5df60f87a04b31d9d1b1",
-   "company": "Pegasus Leisure Group",
-   "role": "Commis Chef",
-   "location": "Melbourne +3"
+  "ebd1af4d5dd718b692f72d68512159bb": {
+   "id": "ebd1af4d5dd718b692f72d68512159bb",
+   "company": "Central Adelaide Local Health N…",
+   "role": "Hotel Services Assistant - Casual Pool - Burra Hospital",
+   "location": "Burra"
   },
   "5f5a5d823da2a0822c6f098f11c2e077": {
    "id": "5f5a5d823da2a0822c6f098f11c2e077",
@@ -5062,7 +5074,7 @@
   },
   "70582355707096e7afca9a689dc7793c": {
    "id": "70582355707096e7afca9a689dc7793c",
-   "company": "RACV",
+   "company": "Royal Automobile Club of Victoria",
    "role": "Food & Beverage Attendant Grade 2",
    "location": "Gold Coast"
   },
@@ -5095,12 +5107,6 @@
    "company": "Guzman y Gomez",
    "role": "Cook - Franchise",
    "location": "Brisbane +1"
-  },
-  "9f39b939c3987e069138f451ae16078e": {
-   "id": "9f39b939c3987e069138f451ae16078e",
-   "company": "Ramsay Health Care",
-   "role": "Cafe Attendant",
-   "location": "Gold Coast"
   },
   "4eff528671409fe335e3279f5153522c": {
    "id": "4eff528671409fe335e3279f5153522c",
@@ -5300,17 +5306,23 @@
    "role": "Kitchen Hand",
    "location": "Melbourne"
   },
-  "42d8a45b4f7e386c4309a377aa54e6c7": {
-   "id": "42d8a45b4f7e386c4309a377aa54e6c7",
-   "company": "Ovolo Hotels",
-   "role": "Food And Beverage Attendants",
-   "location": "Belconnen"
+  "b62b0668968b7f5dad20f3a4baba6222": {
+   "id": "b62b0668968b7f5dad20f3a4baba6222",
+   "company": "Moran Health Care Group",
+   "role": "Cook",
+   "location": "Campbelltown"
   },
   "b9eb24f368f94a65098d2eeefa6bc6bc": {
    "id": "b9eb24f368f94a65098d2eeefa6bc6bc",
    "company": "Moran Health Care Group",
    "role": "Chef",
    "location": "Sydney"
+  },
+  "96882fb6d496933e74dbdedf70aacbcf": {
+   "id": "96882fb6d496933e74dbdedf70aacbcf",
+   "company": "Respect Group Limited",
+   "role": "Food Service Cook.",
+   "location": "Cooma +1"
   },
   "c2cc9e6f5f3b431c8ad77d27637a3b05": {
    "id": "c2cc9e6f5f3b431c8ad77d27637a3b05",
@@ -5539,18 +5551,6 @@
    "company": "IHG Hotels & Resorts",
    "role": "Front Office Guest Service Agent (part Time)",
    "location": "Perth"
-  },
-  "0f2455ea398b442970f5636fa4513a8c": {
-   "id": "0f2455ea398b442970f5636fa4513a8c",
-   "company": "IHG Hotels & Resorts",
-   "role": "Sommelier / Part Time / Kimpton Mayfair Adelaide",
-   "location": "Adelaide"
-  },
-  "4238409523cdfa71b5f72b69aec68704": {
-   "id": "4238409523cdfa71b5f72b69aec68704",
-   "company": "IHG Hotels & Resorts",
-   "role": "Food & Beverage Attendant - Barista / Full Time Or Part Time / Kimpton Mayfair Adelaide",
-   "location": "Adelaide"
   },
   "24a0f2c29bb5dec92e724c22c2422207": {
    "id": "24a0f2c29bb5dec92e724c22c2422207",
@@ -5876,12 +5876,6 @@
    "role": "Bar & Floor Crew",
    "location": "Queensland"
   },
-  "d239917f8b388a5e3541af25bcd604b5": {
-   "id": "d239917f8b388a5e3541af25bcd604b5",
-   "company": "Guzman y Gomez Mexican Kitchen",
-   "role": "Casual Crew - Gyg Burleigh Heads - 5pm Till 12/12.30am",
-   "location": "Gold Coast"
-  },
   "fe91b04ecb617a464e2cbac07d72e5eb": {
    "id": "fe91b04ecb617a464e2cbac07d72e5eb",
    "company": "McDonald's Australia",
@@ -5942,83 +5936,29 @@
    "role": "Underground Service Crew – Gold Mine",
    "location": "Perth"
   },
-  "25c542c989bc23dc416790b18a255988": {
-   "id": "25c542c989bc23dc416790b18a255988",
-   "company": "Kmart",
-   "role": "Kmart Cobram - Casual Team Member",
-   "location": "Cobram"
-  },
-  "e59dd66dcc93cdf9ecd715ff41670363": {
-   "id": "e59dd66dcc93cdf9ecd715ff41670363",
-   "company": "Seed Heritage",
-   "role": "Styling Assistant (casual)",
-   "location": "Sydney +1"
-  },
-  "641ac3bab67370bc7709b9a710791851": {
-   "id": "641ac3bab67370bc7709b9a710791851",
-   "company": "Seed Heritage",
-   "role": "Stylist (casual)",
-   "location": "Australia"
-  },
-  "980660449af5174fa2b346b79a854812": {
-   "id": "980660449af5174fa2b346b79a854812",
-   "company": "Green by Nature",
-   "role": "Brush Cutting & Mowing Team Member",
-   "location": "Brisbane +2"
-  },
-  "477759d78e01b25a320516d57c601fc7": {
-   "id": "477759d78e01b25a320516d57c601fc7",
-   "company": "Ampol",
-   "role": "Team Member - Kingsley",
-   "location": "Perth"
-  },
-  "3a1f8f9b037a0c714ec39247de0902d1": {
-   "id": "3a1f8f9b037a0c714ec39247de0902d1",
-   "company": "Ampol",
-   "role": "Team Member - Yass Valley Way",
-   "location": "Belconnen"
-  },
-  "dc07c4f69f33d6677d3546edc9853f1b": {
-   "id": "dc07c4f69f33d6677d3546edc9853f1b",
-   "company": "Ampol",
-   "role": "Team Member - Shepparton",
-   "location": "Shepparton"
-  },
-  "35f3cccac833d8d45230f80eb201b6bb": {
-   "id": "35f3cccac833d8d45230f80eb201b6bb",
-   "company": "Ampol",
-   "role": "Team Member - Alligator Creek Townsville",
-   "location": "Townsville"
-  },
-  "586b7f075591ad1c569925d255ef8b5c": {
-   "id": "586b7f075591ad1c569925d255ef8b5c",
-   "company": "Ampol",
-   "role": "Kitchen Team Member - Exmouth",
-   "location": "Exmouth"
-  },
-  "745ec68c24329208840883fed4711d88": {
-   "id": "745ec68c24329208840883fed4711d88",
-   "company": "POP MART Global",
-   "role": "Casual Sales Associate",
+  "071e594f7c692bd702111fc8ec4ec0d9": {
+   "id": "071e594f7c692bd702111fc8ec4ec0d9",
+   "company": "Aldi Stores Limited",
+   "role": "Junior Store Assistant - Somerville",
    "location": "Melbourne"
   },
-  "1e49134dd5c80c99fcc8e51250112cf6": {
-   "id": "1e49134dd5c80c99fcc8e51250112cf6",
-   "company": "POP MART Global",
-   "role": "Field Replenishment Merchandiser",
-   "location": "Brisbane"
+  "0fde828692b2e5990c92bf5e97d79a20": {
+   "id": "0fde828692b2e5990c92bf5e97d79a20",
+   "company": "Aldi Stores Limited",
+   "role": "Junior Store Assistant - Maryborough",
+   "location": "Ballarat"
   },
-  "be09299ae618bac6395dda3729c4a8eb": {
-   "id": "be09299ae618bac6395dda3729c4a8eb",
-   "company": "Seafolly",
-   "role": "Seasonal Stylist / Sorrento",
-   "location": "Perth"
+  "e09d261d3688b3212737f6b54c1328ea": {
+   "id": "e09d261d3688b3212737f6b54c1328ea",
+   "company": "Aldi Stores Limited",
+   "role": "Junior Store Assistant - Karingal",
+   "location": "Karingal"
   },
-  "debceb38c9322ac863c8db6fbf0c76be": {
-   "id": "debceb38c9322ac863c8db6fbf0c76be",
-   "company": "JB Hi-Fi",
-   "role": "Retail Team Member",
-   "location": "Mackay +1"
+  "ba8c570207d3c4a73e5e868599f52417": {
+   "id": "ba8c570207d3c4a73e5e868599f52417",
+   "company": "Pinnacle Drinks",
+   "role": "Liquor Team Member - Bws Kyogle",
+   "location": "Kyogle"
   },
   "f717c7e4f43cd18ab5d0b92bf9781f4c": {
    "id": "f717c7e4f43cd18ab5d0b92bf9781f4c",
@@ -6044,17 +5984,95 @@
    "role": "Liquor Team Member - Bws Port Hedland",
    "location": "Port Hedland"
   },
-  "0fde828692b2e5990c92bf5e97d79a20": {
-   "id": "0fde828692b2e5990c92bf5e97d79a20",
-   "company": "Aldi Stores Limited",
-   "role": "Junior Store Assistant - Maryborough",
-   "location": "Ballarat"
+  "890897d38f21d39ae448ed9edbe6cb06": {
+   "id": "890897d38f21d39ae448ed9edbe6cb06",
+   "company": "Burson Auto Parts",
+   "role": "Casual Sales Assistant",
+   "location": "Melbourne +10"
   },
-  "e09d261d3688b3212737f6b54c1328ea": {
-   "id": "e09d261d3688b3212737f6b54c1328ea",
-   "company": "Aldi Stores Limited",
-   "role": "Junior Store Assistant - Karingal",
-   "location": "Karingal"
+  "25c542c989bc23dc416790b18a255988": {
+   "id": "25c542c989bc23dc416790b18a255988",
+   "company": "Kmart",
+   "role": "Kmart Cobram - Casual Team Member",
+   "location": "Cobram"
+  },
+  "732353504b40b0fd4f6a0121eb337949": {
+   "id": "732353504b40b0fd4f6a0121eb337949",
+   "company": "Ampol",
+   "role": "Team Member - Mansfield",
+   "location": "Mansfield"
+  },
+  "40064f545365be84f90f6bfb52b23708": {
+   "id": "40064f545365be84f90f6bfb52b23708",
+   "company": "Ampol",
+   "role": "Team Member - Norseman",
+   "location": "Norseman"
+  },
+  "477759d78e01b25a320516d57c601fc7": {
+   "id": "477759d78e01b25a320516d57c601fc7",
+   "company": "Ampol",
+   "role": "Team Member - Kingsley",
+   "location": "Perth"
+  },
+  "8278243639c18397a5b8d2481d426bd1": {
+   "id": "8278243639c18397a5b8d2481d426bd1",
+   "company": "Ampol",
+   "role": "Team Member - Broome North",
+   "location": "Broome North"
+  },
+  "3a1f8f9b037a0c714ec39247de0902d1": {
+   "id": "3a1f8f9b037a0c714ec39247de0902d1",
+   "company": "Ampol",
+   "role": "Team Member - Yass Valley Way",
+   "location": "Belconnen"
+  },
+  "e59dd66dcc93cdf9ecd715ff41670363": {
+   "id": "e59dd66dcc93cdf9ecd715ff41670363",
+   "company": "Seed Heritage",
+   "role": "Styling Assistant (casual)",
+   "location": "Sydney +1"
+  },
+  "641ac3bab67370bc7709b9a710791851": {
+   "id": "641ac3bab67370bc7709b9a710791851",
+   "company": "Seed Heritage",
+   "role": "Stylist (casual)",
+   "location": "Australia"
+  },
+  "f9869cc3a5d3e62f9e2bff12dc9ea3cd": {
+   "id": "f9869cc3a5d3e62f9e2bff12dc9ea3cd",
+   "company": "Green by Nature",
+   "role": "Brush Cutting & Mowing Team Member",
+   "location": "Maroochydore +2"
+  },
+  "745ec68c24329208840883fed4711d88": {
+   "id": "745ec68c24329208840883fed4711d88",
+   "company": "POP MART Global",
+   "role": "Casual Sales Associate",
+   "location": "Melbourne"
+  },
+  "1e49134dd5c80c99fcc8e51250112cf6": {
+   "id": "1e49134dd5c80c99fcc8e51250112cf6",
+   "company": "POP MART Global",
+   "role": "Field Replenishment Merchandiser",
+   "location": "Brisbane"
+  },
+  "00392b40798a8a135d5feb9a6a6207a2": {
+   "id": "00392b40798a8a135d5feb9a6a6207a2",
+   "company": "Smiggle",
+   "role": "Sales Assistant - Casual - Smiggle - Tuggerah",
+   "location": "Tuggerah"
+  },
+  "be09299ae618bac6395dda3729c4a8eb": {
+   "id": "be09299ae618bac6395dda3729c4a8eb",
+   "company": "Seafolly",
+   "role": "Seasonal Stylist / Sorrento",
+   "location": "Perth"
+  },
+  "debceb38c9322ac863c8db6fbf0c76be": {
+   "id": "debceb38c9322ac863c8db6fbf0c76be",
+   "company": "JB Hi-Fi",
+   "role": "Retail Team Member",
+   "location": "Mackay +1"
   },
   "0311a63b10a56ce8947b28518922ee9e": {
    "id": "0311a63b10a56ce8947b28518922ee9e",
@@ -6182,18 +6200,6 @@
    "role": "Customer Service Assistant",
    "location": "Hobart"
   },
-  "1745b93102b9f4df84f931390adf122b": {
-   "id": "1745b93102b9f4df84f931390adf122b",
-   "company": "GPC Pacific Asia",
-   "role": "Customer Sales & Service - Repco Whyalla - Casual",
-   "location": "Whyalla"
-  },
-  "016a4a3daf1cba3fc61119253b3d3958": {
-   "id": "016a4a3daf1cba3fc61119253b3d3958",
-   "company": "GPC Pacific Asia",
-   "role": "Sales Assistant - AMX Rockhampton - Casual",
-   "location": "Rockhampton"
-  },
   "6b40939c4cd3ca80b66b2675fa2f9cba": {
    "id": "6b40939c4cd3ca80b66b2675fa2f9cba",
    "company": "BP Service Stations",
@@ -6228,13 +6234,13 @@
    "id": "5cdc7912f78dde66b084bf49ff44c1e5",
    "company": "Spendless Shoes",
    "role": "Casual Retail Sales Assistant",
-   "location": "Miranda +13"
+   "location": "Grand Central/Toowoomba +9"
   },
   "3874a6ce7a287cdf85da747489700ab3": {
    "id": "3874a6ce7a287cdf85da747489700ab3",
    "company": "Beacon Lighting",
    "role": "Casual Customer Service And Sales Assistant",
-   "location": "Port Macquarie +5"
+   "location": "Ballarat VIC +4"
   },
   "785c4886dcc41478f99dc30194b64a96": {
    "id": "785c4886dcc41478f99dc30194b64a96",
@@ -6259,12 +6265,6 @@
    "company": "Hanes Australasia",
    "role": "Casual Sales Assistant / Bonds Outlet / Canberra",
    "location": "Belconnen"
-  },
-  "580a946d96c75aec2d967f77458d70d2": {
-   "id": "580a946d96c75aec2d967f77458d70d2",
-   "company": "Burson Auto Parts",
-   "role": "Casual Sales Assistant",
-   "location": "Yarrawonga +10"
   },
   "32735206600909e1402f783469bae74c": {
    "id": "32735206600909e1402f783469bae74c",
@@ -6296,11 +6296,17 @@
    "role": "Casual Merchandiser - Mars Snacking - Adelaide All Areas",
    "location": "Adelaide"
   },
-  "e256f63747d3527c8373215c1a7f75c3": {
-   "id": "e256f63747d3527c8373215c1a7f75c3",
-   "company": "Strikeforce AMC",
-   "role": "Casual Merchandiser - Mars Snacking - Hobart & Surrounds",
-   "location": "Hobart"
+  "2c34711c8c0b09d87f3d350f3fa7e405": {
+   "id": "2c34711c8c0b09d87f3d350f3fa7e405",
+   "company": "Estée Lauder",
+   "role": "Stylist - Tom Ford - Part Time - Myer - Melbourne",
+   "location": "Melbourne"
+  },
+  "2bea03ea2ef8051d112d835304136243": {
+   "id": "2bea03ea2ef8051d112d835304136243",
+   "company": "Estée Lauder",
+   "role": "Retail Manager - Mac Cosmetics - Parttime - Myer Retail Store - Ballarat, Vic",
+   "location": "Ballarat"
   },
   "c58caddffbcfb0f6442a4a5db1d24f06": {
    "id": "c58caddffbcfb0f6442a4a5db1d24f06",
@@ -6326,6 +6332,12 @@
    "role": "Retail Assistant - Richmond",
    "location": "Melbourne"
   },
+  "c15ee8a72e321e554559fae6b06e28b8": {
+   "id": "c15ee8a72e321e554559fae6b06e28b8",
+   "company": "Aldi Stores Limited",
+   "role": "Retail Assistant - Gilles Plains",
+   "location": "Gilles Plains"
+  },
   "99e1e4cdc07bd96162f1fd4ff1f3d446": {
    "id": "99e1e4cdc07bd96162f1fd4ff1f3d446",
    "company": "Aldi Stores Limited",
@@ -6338,12 +6350,6 @@
    "role": "Retail Assistant - Norwood",
    "location": "Adelaide"
   },
-  "984c34e280ecaee38b61a49bfd0933a5": {
-   "id": "984c34e280ecaee38b61a49bfd0933a5",
-   "company": "Aldi Stores Limited",
-   "role": "Retail Assistant - Mildura",
-   "location": "Mildura"
-  },
   "e2dd5a6060d63e6be9f5513733e4d508": {
    "id": "e2dd5a6060d63e6be9f5513733e4d508",
    "company": "BlueCare",
@@ -6355,6 +6361,18 @@
    "company": "BlueCare",
    "role": "Retail Assistant",
    "location": "Brisbane"
+  },
+  "8c73c3dd9434423de9ac2f550ca4b695": {
+   "id": "8c73c3dd9434423de9ac2f550ca4b695",
+   "company": "The Reject Shop",
+   "role": "Retail Team Member - New Store Opening - Diggers Rest",
+   "location": "Diggers Rest"
+  },
+  "b0fb8b3b40d28702f47611f172373464": {
+   "id": "b0fb8b3b40d28702f47611f172373464",
+   "company": "The Reject Shop",
+   "role": "Retail Assistant Store Manager - Banchory Grove",
+   "location": "Banchory Grove"
   },
   "8079c5cd6dbb4171ccc33e04fa1fb6d4": {
    "id": "8079c5cd6dbb4171ccc33e04fa1fb6d4",
@@ -6416,12 +6434,6 @@
    "role": "Part Time Sales Assistant - Casuarina",
    "location": "Casuarina"
   },
-  "2bea03ea2ef8051d112d835304136243": {
-   "id": "2bea03ea2ef8051d112d835304136243",
-   "company": "Estée Lauder",
-   "role": "Retail Manager - Mac Cosmetics - Parttime - Myer Retail Store - Ballarat, Vic",
-   "location": "Ballarat"
-  },
   "99c50a6fff858596f4392a12bd6359db": {
    "id": "99c50a6fff858596f4392a12bd6359db",
    "company": "Pillow Talk",
@@ -6439,12 +6451,6 @@
    "company": "SHEIKE",
    "role": "Stock Controller- Dfo Brisbane",
    "location": "Brisbane"
-  },
-  "b0fb8b3b40d28702f47611f172373464": {
-   "id": "b0fb8b3b40d28702f47611f172373464",
-   "company": "The Reject Shop",
-   "role": "Retail Assistant Store Manager - Banchory Grove",
-   "location": "Banchory Grove"
   },
   "371f5173dd9241467f611c0060a5c5a5": {
    "id": "371f5173dd9241467f611c0060a5c5a5",
@@ -6535,12 +6541,6 @@
    "company": "Petbarn",
    "role": "Part Time Sales Assistant - Petbarn Malaga",
    "location": "Malaga"
-  },
-  "163de37f9a0074892a6efcb575531398": {
-   "id": "163de37f9a0074892a6efcb575531398",
-   "company": "Sydney Trains",
-   "role": "Full Time & Part Time Customer Service Attendant - Blue Mountains / Western Nsw",
-   "location": "Blackheath"
   },
   "ff22f2a603fc18a09a6db581e733476e": {
    "id": "ff22f2a603fc18a09a6db581e733476e",
@@ -6656,11 +6656,17 @@
    "role": "Team Member - Albert Street",
    "location": "Brisbane"
   },
-  "d8aa44987ed60a6470ee51726656946d": {
-   "id": "d8aa44987ed60a6470ee51726656946d",
-   "company": "Savers",
-   "role": "Merchandiser - Ringwood",
-   "location": "Melbourne"
+  "47cf3912202c07111339218697dd3fdd": {
+   "id": "47cf3912202c07111339218697dd3fdd",
+   "company": "L’Oréal",
+   "role": "Loreal Luxe Expression Of Interest / 2027 Ascend Retail Trainee Program / Tier 01",
+   "location": "Sydney"
+  },
+  "20029aaf531b2595c8a9159e5af08d07": {
+   "id": "20029aaf531b2595c8a9159e5af08d07",
+   "company": "Super Retail Group",
+   "role": "Digital Adoption Lead – Walkme / Shape The Future Of Digital Adoption At Super Retail Group! 24-month Maximum Term Contract",
+   "location": "Strathpine"
   },
   "afdb689ca4bf267615a9e9eebab69505": {
    "id": "afdb689ca4bf267615a9e9eebab69505",
@@ -6697,12 +6703,6 @@
    "company": "Programmed / PERSOLKELLY",
    "role": "Customer Service Representative",
    "location": "Mascot NSW 2020"
-  },
-  "6b71a706fea5d9cac6551704d864fa31": {
-   "id": "6b71a706fea5d9cac6551704d864fa31",
-   "company": "Programmed / PERSOLKELLY",
-   "role": "Customer Service Officer",
-   "location": "Coffs Harbour NSW 2450"
   },
   "b43301d03bcb4a9ed897871661601190": {
    "id": "b43301d03bcb4a9ed897871661601190",
@@ -6992,18 +6992,6 @@
    "role": "Retail Finance Project Specialist",
    "location": "Sydney"
   },
-  "c97859105dc2260febc3aeec0b7c0bf2": {
-   "id": "c97859105dc2260febc3aeec0b7c0bf2",
-   "company": "State Revenue Office Victoria",
-   "role": "Senior Customer Service Officer",
-   "location": "Melbourne"
-  },
-  "7e9a895a271847c714c94a9bda3bf78b": {
-   "id": "7e9a895a271847c714c94a9bda3bf78b",
-   "company": "Bega Group",
-   "role": "Vendor Replenishment Planner",
-   "location": "Melbourne"
-  },
   "738d065f7a5ad99d7320ac20057718c4": {
    "id": "738d065f7a5ad99d7320ac20057718c4",
    "company": "Lululemon",
@@ -7015,6 +7003,12 @@
    "company": "OfficeWorks",
    "role": "Team Member - Fixed Term",
    "location": "Sydney +1"
+  },
+  "04a66536d61b9ea08c565cd8a02d1113": {
+   "id": "04a66536d61b9ea08c565cd8a02d1113",
+   "company": "OfficeWorks",
+   "role": "Peak Trade Team Members - Casuall & Fixed Term (Morayfield QLD)",
+   "location": "Brisbane"
   },
   "30fe53b57bb1d3a97aa709fbd178a27e": {
    "id": "30fe53b57bb1d3a97aa709fbd178a27e",
