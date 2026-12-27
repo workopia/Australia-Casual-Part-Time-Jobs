@@ -23155,4 +23155,18 @@
 <tr><td>Programmed / PERSOLKELLY</td><td>Customer Service Officer</td><td>Coffs Harbour NSW 2450</td><td>2026-12-26</td></tr>
 <tr><td>State Revenue Office Victoria</td><td>Senior Customer Service Officer</td><td>Melbourne</td><td>2026-12-26</td></tr>
 <tr><td>Bega Group</td><td>Vendor Replenishment Planner</td><td>Melbourne</td><td>2026-12-26</td></tr>
+<tr><td>Cater Care</td><td>Chef - Aged Care/retirement</td><td>Gold Coast +3</td><td>2026-12-27</td></tr>
+<tr><td>IRT</td><td>Aged Care Educator - Batemans Bay</td><td>Batemans Bay</td><td>2026-12-27</td></tr>
+<tr><td>Aveo</td><td>Personal Care Attendant</td><td>Brisbane +1</td><td>2026-12-27</td></tr>
+<tr><td>Tasmanian State Service</td><td>Education And Care Regulatory Officer - Early Childhood Outcomes And Regulation - 975662</td><td>South</td><td>2026-12-27</td></tr>
+<tr><td>C&K Association</td><td>Trainee Educator</td><td>Parkhurst</td><td>2026-12-27</td></tr>
+<tr><td>Legal Aid Queensland</td><td>Principal Cyber Security Officer, Legal Aid</td><td>Brisbane Inner City</td><td>2026-12-27</td></tr>
+<tr><td>Hungry Jack's</td><td>Crew Member</td><td>Perth +16</td><td>2026-12-27</td></tr>
+<tr><td>Hungry Jack's</td><td>Crew Member - Casual</td><td>Sydney +11</td><td>2026-12-27</td></tr>
+<tr><td>Wyndham Destinations</td><td>Commis Chef</td><td>Melbourne</td><td>2026-12-27</td></tr>
+<tr><td>CLUB View</td><td>Cook</td><td>Phillip Island</td><td>2026-12-27</td></tr>
+<tr><td>Brewdog PLC</td><td>Bar & Floor Crew</td><td>Queensland</td><td>2026-12-27</td></tr>
+<tr><td>Strikeforce AMC</td><td>Casual Merchandiser - Mars Snacking - Adelaide All Areas</td><td>Adelaide</td><td>2026-12-27</td></tr>
+<tr><td>Grill’d</td><td>Team Member - Albert Street</td><td>Brisbane</td><td>2026-12-27</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Retail Finance Project Specialist</td><td>Sydney</td><td>2026-12-27</td></tr>
 </table>

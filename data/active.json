@@ -1,7 +1,37 @@
 {
- "asOf": "2026-12-26",
+ "asOf": "2026-12-27",
  "count": 1169,
  "jobs": {
+  "1895806c6103b074decec16fba2ca755": {
+   "id": "1895806c6103b074decec16fba2ca755",
+   "company": "Cater Care",
+   "role": "Catering Assistant - Aged Care/retirement - Uniting Pacifica, Nambucca Heads Nsw",
+   "location": "Nambucca Heads"
+  },
+  "c268df906a45a85ef06f80b388cdcbb4": {
+   "id": "c268df906a45a85ef06f80b388cdcbb4",
+   "company": "Cater Care",
+   "role": "Catering Assistant - Aged Care/retirement",
+   "location": "The Basin +8"
+  },
+  "2baa1810be2fed5cdd69ded4986ca1de": {
+   "id": "2baa1810be2fed5cdd69ded4986ca1de",
+   "company": "Cater Care",
+   "role": "Catering Assistant - Aged Care/retirement - Peakhurst - Nsw",
+   "location": "Sydney"
+  },
+  "729ce6133d1d3ed42dc80536f13c04ce": {
+   "id": "729ce6133d1d3ed42dc80536f13c04ce",
+   "company": "Cater Care",
+   "role": "Catering Assistant - Aged Care/retirement - Pines Living Act",
+   "location": "Belconnen"
+  },
+  "ed8c6ec846e1061198f82f724991e487": {
+   "id": "ed8c6ec846e1061198f82f724991e487",
+   "company": "Cater Care",
+   "role": "Catering Assistant - Aged Care/retirement - Uniting - Wesley Heights Nsw",
+   "location": "Sydney"
+  },
   "4572d40275c4fa5b9f232fd917062c67": {
    "id": "4572d40275c4fa5b9f232fd917062c67",
    "company": "Southern Cross Care WA",
@@ -103,36 +133,6 @@
    "company": "Infinite Care",
    "role": "Personal Care Worker",
    "location": "Cleveland Qld +6"
-  },
-  "c268df906a45a85ef06f80b388cdcbb4": {
-   "id": "c268df906a45a85ef06f80b388cdcbb4",
-   "company": "Cater Care",
-   "role": "Catering Assistant - Aged Care/retirement",
-   "location": "The Basin +8"
-  },
-  "2baa1810be2fed5cdd69ded4986ca1de": {
-   "id": "2baa1810be2fed5cdd69ded4986ca1de",
-   "company": "Cater Care",
-   "role": "Catering Assistant - Aged Care/retirement - Peakhurst - Nsw",
-   "location": "Sydney"
-  },
-  "729ce6133d1d3ed42dc80536f13c04ce": {
-   "id": "729ce6133d1d3ed42dc80536f13c04ce",
-   "company": "Cater Care",
-   "role": "Catering Assistant - Aged Care/retirement - Pines Living Act",
-   "location": "Belconnen"
-  },
-  "ed8c6ec846e1061198f82f724991e487": {
-   "id": "ed8c6ec846e1061198f82f724991e487",
-   "company": "Cater Care",
-   "role": "Catering Assistant - Aged Care/retirement - Uniting - Wesley Heights Nsw",
-   "location": "Sydney"
-  },
-  "220df97c680aaa5f269515c13474150b": {
-   "id": "220df97c680aaa5f269515c13474150b",
-   "company": "Cater Care",
-   "role": "Chef - Aged Care/retirement",
-   "location": "Gold Coast +3"
   },
   "18bf6216ccd4ef802d10224cc96423a1": {
    "id": "18bf6216ccd4ef802d10224cc96423a1",
@@ -264,7 +264,7 @@
    "id": "e89b906878d2bbc89315417410d8c0a9",
    "company": "BaptistCare NSW & ACT",
    "role": "Personal Care Worker",
-   "location": "Melbourne +3"
+   "location": "Melbourne +2"
   },
   "268618fc5c84c28fcc606698d47d9d0b": {
    "id": "268618fc5c84c28fcc606698d47d9d0b",
@@ -362,6 +362,42 @@
    "role": "Aged Care Clinical Assessor / Casual",
    "location": "Melbourne"
   },
+  "b7f09578a2631eb5bda8bb582f55c2e0": {
+   "id": "b7f09578a2631eb5bda8bb582f55c2e0",
+   "company": "NSW Health",
+   "role": "Assistant In Nursing, Endoscopy Unit - Lismore",
+   "location": "Lismore"
+  },
+  "f21ae2a639a3fbe99625f098f96fbab8": {
+   "id": "f21ae2a639a3fbe99625f098f96fbab8",
+   "company": "NSW Health",
+   "role": "Allied Health Assistant Level 3 - Sub-acute - Coffs Harbour Health Campus",
+   "location": "Coffs Harbour"
+  },
+  "f4a9cf03ca51c8e5d2d5fa73ec8e5f6a": {
+   "id": "f4a9cf03ca51c8e5d2d5fa73ec8e5f6a",
+   "company": "NSW Health",
+   "role": "Garrawarra Centre - Assistant In Nursing Permanent Full Time/part Time",
+   "location": "Waterfall"
+  },
+  "6dbdd061d2b755b6f6fa02211e3588d5": {
+   "id": "6dbdd061d2b755b6f6fa02211e3588d5",
+   "company": "Cater Care",
+   "role": "Catering Assistant - Aged Care/retirement - Uniting - Nareen Gardens Nsw 2261",
+   "location": "Newcastle"
+  },
+  "91db97734b948fe94b8e3b861ac1ac4f": {
+   "id": "91db97734b948fe94b8e3b861ac1ac4f",
+   "company": "Cater Care",
+   "role": "Chef Manager - Aged Care/retirement",
+   "location": "Melbourne"
+  },
+  "23a0ecf064ae5aa33c884018a22a5b1a": {
+   "id": "23a0ecf064ae5aa33c884018a22a5b1a",
+   "company": "Cater Care",
+   "role": "Chef / Cold Larder - Aged Care/retirement - Lake Cathie Manor Nsw",
+   "location": "Lake Cathie"
+  },
   "c172c002557c9f94f60cc609f507e79f": {
    "id": "c172c002557c9f94f60cc609f507e79f",
    "company": "Community Living Options",
@@ -415,12 +451,6 @@
    "company": "IRT",
    "role": "Home Care Employee - Narooma",
    "location": "Search By Postal Code Distance 15 Km 25 Km 50 Km 100 Km 150 Km 250 Km"
-  },
-  "5cd7960e14bb922b51dea3c5d5844254": {
-   "id": "5cd7960e14bb922b51dea3c5d5844254",
-   "company": "IRT",
-   "role": "Aged Care Educator - Batemans Bay",
-   "location": "Batemans Bay"
   },
   "53b774a3eb609f82b38f45e027100ff0": {
    "id": "53b774a3eb609f82b38f45e027100ff0",
@@ -498,13 +528,13 @@
    "id": "f6e9a6a085e60294fa48050e5f112830",
    "company": "Arcare",
    "role": "Personal Support Worker",
-   "location": "Sydney +10"
+   "location": "Sydney +9"
   },
   "01966d7da75dc65f1ff150ddf0811f36": {
    "id": "01966d7da75dc65f1ff150ddf0811f36",
    "company": "Calvary",
    "role": "Support Worker - Catering",
-   "location": "Lower Plenty +2"
+   "location": "Berri +1"
   },
   "101489a170fd68e3f68c59de4382fcc2": {
    "id": "101489a170fd68e3f68c59de4382fcc2",
@@ -516,7 +546,7 @@
    "id": "1aab952e12725cdbbe45e06e1f935f5d",
    "company": "Calvary",
    "role": "Personal Care Worker",
-   "location": "Melbourne +5"
+   "location": "Melbourne +4"
   },
   "9a348995ec1938794aaada943c47a141": {
    "id": "9a348995ec1938794aaada943c47a141",
@@ -547,18 +577,6 @@
    "company": "Australian Unity",
    "role": "Home Care Support Worker / Katoomba",
    "location": "Campbelltown"
-  },
-  "f21ae2a639a3fbe99625f098f96fbab8": {
-   "id": "f21ae2a639a3fbe99625f098f96fbab8",
-   "company": "NSW Health",
-   "role": "Allied Health Assistant Level 3 - Sub-acute - Coffs Harbour Health Campus",
-   "location": "Coffs Harbour"
-  },
-  "f4a9cf03ca51c8e5d2d5fa73ec8e5f6a": {
-   "id": "f4a9cf03ca51c8e5d2d5fa73ec8e5f6a",
-   "company": "NSW Health",
-   "role": "Garrawarra Centre - Assistant In Nursing Permanent Full Time/part Time",
-   "location": "Waterfall"
   },
   "4961cea59aa9ac8068daf4c77ffd53eb": {
    "id": "4961cea59aa9ac8068daf4c77ffd53eb",
@@ -674,18 +692,6 @@
    "role": "Personal Carer - Yeoval Hostel",
    "location": "Yeoval"
   },
-  "91db97734b948fe94b8e3b861ac1ac4f": {
-   "id": "91db97734b948fe94b8e3b861ac1ac4f",
-   "company": "Cater Care",
-   "role": "Chef Manager - Aged Care/retirement",
-   "location": "Melbourne"
-  },
-  "23a0ecf064ae5aa33c884018a22a5b1a": {
-   "id": "23a0ecf064ae5aa33c884018a22a5b1a",
-   "company": "Cater Care",
-   "role": "Chef / Cold Larder - Aged Care/retirement - Lake Cathie Manor Nsw",
-   "location": "Lake Cathie"
-  },
   "7d5a620fac706891a1d158a0e5882720": {
    "id": "7d5a620fac706891a1d158a0e5882720",
    "company": "EACH",
@@ -715,12 +721,6 @@
    "company": "Respect Group Limited",
    "role": "Personal Care Assistant",
    "location": "Gunnedah +19"
-  },
-  "89fd5006f77737676888a1e94deb3394": {
-   "id": "89fd5006f77737676888a1e94deb3394",
-   "company": "Aveo",
-   "role": "Personal Care Attendant",
-   "location": "Brisbane +1"
   },
   "c0004529ad0b8bda505ac1512b131aaf": {
    "id": "c0004529ad0b8bda505ac1512b131aaf",
@@ -888,7 +888,7 @@
    "id": "796dbde18ad59b3c9b63fb909f564d28",
    "company": "UnitingCare",
    "role": "Carer Engagement And Support Consultant (foster Carer Recruitment And Assessment)",
-   "location": "Dubbo +1"
+   "location": "Dubbo"
   },
   "1987571e4c838614b8bd4a24b5a235a9": {
    "id": "1987571e4c838614b8bd4a24b5a235a9",
@@ -960,7 +960,7 @@
    "id": "faefe88f638d600c4d51bae57474cf64",
    "company": "Uniting",
    "role": "Carer Engagement And Support Consultant (foster Carer Recruitment And Assessment)",
-   "location": "Sydney +1"
+   "location": "Sydney"
   },
   "4a105f55d2cff66e7163cce6967ac61c": {
    "id": "4a105f55d2cff66e7163cce6967ac61c",
@@ -1302,7 +1302,7 @@
    "id": "ae8d5e25014d163d2bb7da8bc805bd5a",
    "company": "Green Leaves Early Learning",
    "role": "Casual Early Childhood Educator",
-   "location": "Bacchus Marsh +2"
+   "location": "Melbourne +1"
   },
   "7bb35c76cd6ae4400912fca3b0b90e2d": {
    "id": "7bb35c76cd6ae4400912fca3b0b90e2d",
@@ -1844,17 +1844,11 @@
    "role": "Education Support Specialist - Queechy High School - 981567",
    "location": "North"
   },
-  "771ac5b53c2a315c5e5eb0d323a3b433": {
-   "id": "771ac5b53c2a315c5e5eb0d323a3b433",
-   "company": "Tasmanian State Service",
-   "role": "Education And Care Regulatory Officer - Early Childhood Outcomes And Regulation - 975662",
-   "location": "South"
-  },
   "cb685f264005a7b018240aff14134b7e": {
    "id": "cb685f264005a7b018240aff14134b7e",
    "company": "Story House Early Learning",
    "role": "Educator",
-   "location": "Sydney +3"
+   "location": "Sydney +2"
   },
   "ea4b9a4dfb29377062bd6eed59496b61": {
    "id": "ea4b9a4dfb29377062bd6eed59496b61",
@@ -1891,12 +1885,6 @@
    "company": "C&K Association",
    "role": "Early Childhood Teacher",
    "location": "Brisbane"
-  },
-  "e4fb7781dda97ad028fb548284abe94b": {
-   "id": "e4fb7781dda97ad028fb548284abe94b",
-   "company": "C&K Association",
-   "role": "Trainee Educator",
-   "location": "Parkhurst"
   },
   "c29cfe66d21ec7dd06e7c320aa843d5a": {
    "id": "c29cfe66d21ec7dd06e7c320aa843d5a",
@@ -2161,6 +2149,18 @@
    "company": "Lululemon",
    "role": "Full-Time Educator / Karrinyup (6 month contract)",
    "location": "Perth"
+  },
+  "afe7e6dcf44f8626377337508825451c": {
+   "id": "afe7e6dcf44f8626377337508825451c",
+   "company": "Lululemon",
+   "role": "Educator (Part-time, 20hr/week, 3-month contract) / Claremont",
+   "location": "Perth"
+  },
+  "716729aa15383cdaea237a8ce5cd1a01": {
+   "id": "716729aa15383cdaea237a8ce5cd1a01",
+   "company": "St Edward’s College",
+   "role": "Library Assistant Temporary Job Share",
+   "location": "Gosford"
   },
   "80ad57749e8c663c92079e85466c6413": {
    "id": "80ad57749e8c663c92079e85466c6413",
@@ -2521,6 +2521,12 @@
    "company": "ISS Global",
    "role": "Event Cleaner",
    "location": "Brisbane"
+  },
+  "743c1522456981d7c33e4b65c5e276fd": {
+   "id": "743c1522456981d7c33e4b65c5e276fd",
+   "company": "Mediix",
+   "role": "Gp (15 Hours Per Week) / Defence Health",
+   "location": "Amberley"
   },
   "b721ec7dbd4332b786120e1cb9a35a4b": {
    "id": "b721ec7dbd4332b786120e1cb9a35a4b",
@@ -2990,12 +2996,6 @@
    "role": "Conference And Events Sales Executive (fixed Term)",
    "location": "Melbourne"
   },
-  "5ea0cda74b08bdd339be6b20d8ba629a": {
-   "id": "5ea0cda74b08bdd339be6b20d8ba629a",
-   "company": "Legal Aid Queensland",
-   "role": "Principal Cyber Security Officer, Legal Aid",
-   "location": "Brisbane Inner City"
-  },
   "b68e9e1ec2ccc4d3a62349d4c9344f63": {
    "id": "b68e9e1ec2ccc4d3a62349d4c9344f63",
    "company": "DLA Piper",
@@ -3414,7 +3414,7 @@
    "id": "0bcb333b08ff62a6c9e60cb0ec635ec7",
    "company": "The Good Guys",
    "role": "Warehouse Team Member",
-   "location": "Perth +6"
+   "location": "Perth +5"
   },
   "36657463c475f0abaee06453d0ca392d": {
    "id": "36657463c475f0abaee06453d0ca392d",
@@ -4164,7 +4164,7 @@
    "id": "e4fc79d82467a66ee7659e1a67f8d278",
    "company": "Respect Group Limited",
    "role": "Cleaning Services Assistant",
-   "location": "Hobart +2"
+   "location": "Hobart +1"
   },
   "fe7993c26388a7776c0837fda7520206": {
    "id": "fe7993c26388a7776c0837fda7520206",
@@ -4946,6 +4946,36 @@
    "role": "School Groundsperson",
    "location": "Perth"
   },
+  "743a1195b40ca3dfeedd6964774a731d": {
+   "id": "743a1195b40ca3dfeedd6964774a731d",
+   "company": "Hungry Jack's",
+   "role": "Shift Supervisor Casual Armidale",
+   "location": "Armidale"
+  },
+  "bd6010e0f8fa633af037106b35629cb4": {
+   "id": "bd6010e0f8fa633af037106b35629cb4",
+   "company": "Hungry Jack’s",
+   "role": "Crew Member - Late Nights And Overnights",
+   "location": "Ridgehaven"
+  },
+  "e183eebe4f1b491a45a27c4870cabd7b": {
+   "id": "e183eebe4f1b491a45a27c4870cabd7b",
+   "company": "Hungry Jack’s",
+   "role": "Crew Member - After School And Weekendss",
+   "location": "Sydney"
+  },
+  "59108035f64a0aa98ce83d7a3e19a693": {
+   "id": "59108035f64a0aa98ce83d7a3e19a693",
+   "company": "Hungry Jack's",
+   "role": "Casual Crew Member",
+   "location": "Adelaide +4"
+  },
+  "be0a8054761cbd72cf7df176650b934b": {
+   "id": "be0a8054761cbd72cf7df176650b934b",
+   "company": "Hungry Jack’s",
+   "role": "Hungry Jacks Crew Member Lake Haven",
+   "location": "Lake Haven"
+  },
   "fcd9a26f20f324918fe3615c570432b5": {
    "id": "fcd9a26f20f324918fe3615c570432b5",
    "company": "Pegasus Leisure Group",
@@ -4969,36 +4999,6 @@
    "company": "Basscare",
    "role": "Chef",
    "location": "Canterbury"
-  },
-  "e183eebe4f1b491a45a27c4870cabd7b": {
-   "id": "e183eebe4f1b491a45a27c4870cabd7b",
-   "company": "Hungry Jack’s",
-   "role": "Crew Member - After School And Weekendss",
-   "location": "Sydney"
-  },
-  "59108035f64a0aa98ce83d7a3e19a693": {
-   "id": "59108035f64a0aa98ce83d7a3e19a693",
-   "company": "Hungry Jack's",
-   "role": "Casual Crew Member",
-   "location": "Campbelltown +5"
-  },
-  "be0a8054761cbd72cf7df176650b934b": {
-   "id": "be0a8054761cbd72cf7df176650b934b",
-   "company": "Hungry Jack’s",
-   "role": "Hungry Jacks Crew Member Lake Haven",
-   "location": "Lake Haven"
-  },
-  "539aa99a2b94f203a1a195e0ae9b3d91": {
-   "id": "539aa99a2b94f203a1a195e0ae9b3d91",
-   "company": "Hungry Jack's",
-   "role": "Crew Member",
-   "location": "Perth +16"
-  },
-  "2537b61fc4b6979ac68f6c4045862653": {
-   "id": "2537b61fc4b6979ac68f6c4045862653",
-   "company": "Hungry Jack's",
-   "role": "Crew Member - Casual",
-   "location": "Sydney +11"
   },
   "422227afa35ffc717b9e209ef425b698": {
    "id": "422227afa35ffc717b9e209ef425b698",
@@ -5306,6 +5306,30 @@
    "role": "Kitchen Hand",
    "location": "Melbourne"
   },
+  "d8cdfe9250eac9fff1be8290ec1e7349": {
+   "id": "d8cdfe9250eac9fff1be8290ec1e7349",
+   "company": "Nando's Australia & New Zealand",
+   "role": "Team Member - Carseldine Central",
+   "location": "Brisbane"
+  },
+  "f040ec8f994534e5deb3770fa0b2d0a8": {
+   "id": "f040ec8f994534e5deb3770fa0b2d0a8",
+   "company": "Cater Care",
+   "role": "Cafe Manager / Barista – Term Time Only",
+   "location": "Melbourne"
+  },
+  "359e43d88059c92cee232947e6d88329": {
+   "id": "359e43d88059c92cee232947e6d88329",
+   "company": "Cater Care",
+   "role": "Food & Beverage Attendant - Sydney Domestic Airport",
+   "location": "Sydney +1"
+  },
+  "6a367ec51e1d593c29c6a12b0ecac3b0": {
+   "id": "6a367ec51e1d593c29c6a12b0ecac3b0",
+   "company": "Cater Care",
+   "role": "Food & Beverage Attendant - Sydney International Airport",
+   "location": "Sydney +1"
+  },
   "b62b0668968b7f5dad20f3a4baba6222": {
    "id": "b62b0668968b7f5dad20f3a4baba6222",
    "company": "Moran Health Care Group",
@@ -5321,8 +5345,8 @@
   "96882fb6d496933e74dbdedf70aacbcf": {
    "id": "96882fb6d496933e74dbdedf70aacbcf",
    "company": "Respect Group Limited",
-   "role": "Food Service Cook.",
-   "location": "Cooma +1"
+   "role": "Food Service Cook",
+   "location": "Penguin"
   },
   "c2cc9e6f5f3b431c8ad77d27637a3b05": {
    "id": "c2cc9e6f5f3b431c8ad77d27637a3b05",
@@ -5389,12 +5413,6 @@
    "company": "Wyndham Destinations",
    "role": "Cook",
    "location": "Melbourne +1"
-  },
-  "f2b9f5e384c4c127194cb9bf2f8573fe": {
-   "id": "f2b9f5e384c4c127194cb9bf2f8573fe",
-   "company": "Wyndham Destinations",
-   "role": "Commis Chef",
-   "location": "Melbourne"
   },
   "356837e65e7f66b01d85b047ce71bdfe": {
    "id": "356837e65e7f66b01d85b047ce71bdfe",
@@ -5503,18 +5521,6 @@
    "company": "Four Seasons Hotels & Resorts",
    "role": "Guest Service Officer",
    "location": "Sydney"
-  },
-  "359e43d88059c92cee232947e6d88329": {
-   "id": "359e43d88059c92cee232947e6d88329",
-   "company": "Cater Care",
-   "role": "Food & Beverage Attendant - Sydney Domestic Airport",
-   "location": "Sydney +1"
-  },
-  "6a367ec51e1d593c29c6a12b0ecac3b0": {
-   "id": "6a367ec51e1d593c29c6a12b0ecac3b0",
-   "company": "Cater Care",
-   "role": "Food & Beverage Attendant - Sydney International Airport",
-   "location": "Sydney +1"
   },
   "77184993156b446fcf73e111121138a8": {
    "id": "77184993156b446fcf73e111121138a8",
@@ -5634,7 +5640,7 @@
    "id": "154adfdbe941e601a6a6ac54392f90ba",
    "company": "Green Leaves Early Learning",
    "role": "Kitchen Hand",
-   "location": "Albury +2"
+   "location": "Knox +1"
   },
   "96bb11f1c4e995a7ed56dd7634648f68": {
    "id": "96bb11f1c4e995a7ed56dd7634648f68",
@@ -5660,11 +5666,11 @@
    "role": "Wheels Attendant (porter)",
    "location": "Brisbane"
   },
-  "200335b1b179e85d6cc860290dbef0b0": {
-   "id": "200335b1b179e85d6cc860290dbef0b0",
-   "company": "CLUB View",
-   "role": "Cook",
-   "location": "Phillip Island"
+  "4ac0fbae30e10683ca4b32987a8ba384": {
+   "id": "4ac0fbae30e10683ca4b32987a8ba384",
+   "company": "Sofitel Sydney Wentworth",
+   "role": "Reservations & Deposit Coordinator (temporary)",
+   "location": "Melbourne"
   },
   "9939d647d3dbd90fab9bae086a69de45": {
    "id": "9939d647d3dbd90fab9bae086a69de45",
@@ -5870,12 +5876,6 @@
    "role": "Junior Innovation Chef",
    "location": "Sydney"
   },
-  "529153aa0aa36b355990f04ffb3b19de": {
-   "id": "529153aa0aa36b355990f04ffb3b19de",
-   "company": "Brewdog PLC",
-   "role": "Bar & Floor Crew",
-   "location": "Queensland"
-  },
   "fe91b04ecb617a464e2cbac07d72e5eb": {
    "id": "fe91b04ecb617a464e2cbac07d72e5eb",
    "company": "McDonald's Australia",
@@ -5936,6 +5936,12 @@
    "role": "Underground Service Crew – Gold Mine",
    "location": "Perth"
   },
+  "4ec71ff0dba2a924278cee670e890084": {
+   "id": "4ec71ff0dba2a924278cee670e890084",
+   "company": "BWS",
+   "role": "Liquor Team Member - Bws Maroochydore Plaza",
+   "location": "Maroochydore"
+  },
   "071e594f7c692bd702111fc8ec4ec0d9": {
    "id": "071e594f7c692bd702111fc8ec4ec0d9",
    "company": "Aldi Stores Limited",
@@ -5988,7 +5994,7 @@
    "id": "890897d38f21d39ae448ed9edbe6cb06",
    "company": "Burson Auto Parts",
    "role": "Casual Sales Assistant",
-   "location": "Melbourne +10"
+   "location": "Melbourne +9"
   },
   "25c542c989bc23dc416790b18a255988": {
    "id": "25c542c989bc23dc416790b18a255988",
@@ -6234,7 +6240,7 @@
    "id": "5cdc7912f78dde66b084bf49ff44c1e5",
    "company": "Spendless Shoes",
    "role": "Casual Retail Sales Assistant",
-   "location": "Grand Central/Toowoomba +9"
+   "location": "Kalgoorlie +8"
   },
   "3874a6ce7a287cdf85da747489700ab3": {
    "id": "3874a6ce7a287cdf85da747489700ab3",
@@ -6290,11 +6296,11 @@
    "role": "Casual Merchandiser - Mars Snacking - Riverland",
    "location": "Adelaide"
   },
-  "0a2f99610ce6a5a1c3d41bd008afa6ae": {
-   "id": "0a2f99610ce6a5a1c3d41bd008afa6ae",
-   "company": "Strikeforce AMC",
-   "role": "Casual Merchandiser - Mars Snacking - Adelaide All Areas",
-   "location": "Adelaide"
+  "eee418e9eebb5a094455fa23e12c383c": {
+   "id": "eee418e9eebb5a094455fa23e12c383c",
+   "company": "Arnott's Biscuits Ltd",
+   "role": "Merchandiser - Seven Hills",
+   "location": "Huntingwood"
   },
   "2c34711c8c0b09d87f3d350f3fa7e405": {
    "id": "2c34711c8c0b09d87f3d350f3fa7e405",
@@ -6650,12 +6656,6 @@
    "role": "Part-time Retail Sales Assistant / Hobart Tas",
    "location": "Hobart"
   },
-  "a22a0758a64a4f4b5eac7116d360f47a": {
-   "id": "a22a0758a64a4f4b5eac7116d360f47a",
-   "company": "Grill’d",
-   "role": "Team Member - Albert Street",
-   "location": "Brisbane"
-  },
   "47cf3912202c07111339218697dd3fdd": {
    "id": "47cf3912202c07111339218697dd3fdd",
    "company": "L’Oréal",
@@ -6986,12 +6986,6 @@
    "role": "Customer Service Representative",
    "location": "Melbourne"
   },
-  "29033425fb5943ae39b280ac67be779b": {
-   "id": "29033425fb5943ae39b280ac67be779b",
-   "company": "Richemont Australia Pty Ltd",
-   "role": "Retail Finance Project Specialist",
-   "location": "Sydney"
-  },
   "738d065f7a5ad99d7320ac20057718c4": {
    "id": "738d065f7a5ad99d7320ac20057718c4",
    "company": "Lululemon",
@@ -7015,6 +7009,12 @@
    "company": "AusPost",
    "role": "Retail Operations Manager - North",
    "location": "Sydney"
+  },
+  "4d333b2153aef399cec4919e4904a7a6": {
+   "id": "4d333b2153aef399cec4919e4904a7a6",
+   "company": "atomica",
+   "role": "Retail Manager - atomica Chadstone",
+   "location": "Melbourne"
   }
  }
 }
