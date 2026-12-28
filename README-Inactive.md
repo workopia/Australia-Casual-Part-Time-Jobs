@@ -23169,4 +23169,25 @@
 <tr><td>Strikeforce AMC</td><td>Casual Merchandiser - Mars Snacking - Adelaide All Areas</td><td>Adelaide</td><td>2026-12-27</td></tr>
 <tr><td>Grill’d</td><td>Team Member - Albert Street</td><td>Brisbane</td><td>2026-12-27</td></tr>
 <tr><td>Richemont Australia Pty Ltd</td><td>Retail Finance Project Specialist</td><td>Sydney</td><td>2026-12-27</td></tr>
+<tr><td>Cater Care</td><td>Catering Assistant - Aged Care/retirement - Uniting - Wesley Heights Nsw</td><td>Sydney</td><td>2026-12-28</td></tr>
+<tr><td>Respect Group Limited</td><td>Personal Care Assistant</td><td>Gunnedah +19</td><td>2026-12-28</td></tr>
+<tr><td>Dm50</td><td>Contract Administrator - Residential Care</td><td>Sydney</td><td>2026-12-28</td></tr>
+<tr><td>Camp Australia</td><td>Permanent Educator - Morayfield</td><td>Brisbane</td><td>2026-12-28</td></tr>
+<tr><td>Camp Australia</td><td>Permanent Educator - Caboolture</td><td>Brisbane</td><td>2026-12-28</td></tr>
+<tr><td>Wilson Group</td><td>Job Title: Security Officer - Townsville</td><td>Townsville</td><td>2026-12-28</td></tr>
+<tr><td>WA Government Jobs</td><td>Facility & Events Administrator</td><td>Perth Metropolitan</td><td>2026-12-28</td></tr>
+<tr><td>WA Government Jobs</td><td>Health Promotion Project Officer</td><td>Mid West Region</td><td>2026-12-28</td></tr>
+<tr><td>Accorhotel</td><td>Conference And Events Sales Executive (fixed Term)</td><td>Melbourne</td><td>2026-12-28</td></tr>
+<tr><td>Art Series Hotel Group</td><td>Conference And Events Sales Executive (fixed Term)</td><td>Melbourne</td><td>2026-12-28</td></tr>
+<tr><td>Detmold Group</td><td>Production Technician</td><td>Regency Park</td><td>2026-12-28</td></tr>
+<tr><td>WA Government Jobs</td><td>Cleaner</td><td>Great Southern Region</td><td>2026-12-28</td></tr>
+<tr><td>Hungry Jack’s</td><td>Hungry Jacks Crew Member Lake Haven</td><td>Lake Haven</td><td>2026-12-28</td></tr>
+<tr><td>Lancemore Group</td><td>Casual Food And Beverage Attendant</td><td>Macedon Ranges</td><td>2026-12-28</td></tr>
+<tr><td>CraigCare</td><td>Kitchen Hand</td><td>Melbourne</td><td>2026-12-28</td></tr>
+<tr><td>Universal Parks & Resorts</td><td>Food & Beverage Quick Service Opportunities</td><td>Orlando</td><td>2026-12-28</td></tr>
+<tr><td>WA Government Jobs</td><td>Customer Service Officer</td><td>Bunbury</td><td>2026-12-28</td></tr>
+<tr><td>WA Government Jobs</td><td>Temporary Employment Register – Case Management Officer And Customer Service Officer</td><td>Perth</td><td>2026-12-28</td></tr>
+<tr><td>Wesfarmers Health</td><td>Retail Support Coordinator</td><td>Australia</td><td>2026-12-28</td></tr>
+<tr><td>Palm Lake Group</td><td>Sales Administration</td><td>Maroochydore</td><td>2026-12-28</td></tr>
+<tr><td>Visy</td><td>Customer Service Representative</td><td>Melbourne</td><td>2026-12-28</td></tr>
 </table>
