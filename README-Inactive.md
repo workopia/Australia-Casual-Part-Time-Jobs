@@ -23221,4 +23221,69 @@
 <tr><td>GV Health</td><td>Customer Service Officer - Elective Surgery Patient Support Unit</td><td>Shepparton</td><td>2026-12-29</td></tr>
 <tr><td>M.J. Bale</td><td>Part-time Retail Sales Assistant / Hobart Tas</td><td>Hobart</td><td>2026-12-29</td></tr>
 <tr><td>ASIC</td><td>Customer Service Officer (mailroom)</td><td>Traralgon</td><td>2026-12-29</td></tr>
+<tr><td>cohealth</td><td>Aboriginal & Tsi Health - Support Worker</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Neurosurgeon role (org unclear)</td><td>Home Care Employee - Community (north And Eastern Suburbs)</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Catholic Healthcare</td><td>Clinical Assessor - Aged Care Assessment Services</td><td>Griffith +1</td><td>2026-12-30</td></tr>
+<tr><td>Catholic Healthcare</td><td>Personal Care Assistant - St Joseph's Coffs Harbour</td><td>Coffs Harbour</td><td>2026-12-30</td></tr>
+<tr><td>selectability - mental wellbein…</td><td>Senior Youth Worker - Mackay</td><td>Mackay</td><td>2026-12-30</td></tr>
+<tr><td>Monash Health</td><td>Allied Health Assistant Locum Bank - Casual Weekdays</td><td>Heatherton</td><td>2026-12-30</td></tr>
+<tr><td>HealthCareJobHunt</td><td>Personal Care Assistant</td><td>Geelong</td><td>2026-12-30</td></tr>
+<tr><td>Bodycare Workplace Solutions</td><td>Aged Care Clinical Assessor / Casual</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Bolton Clarke</td><td>Personal Care Worker</td><td>Melbourne +17</td><td>2026-12-30</td></tr>
+<tr><td>Calvary</td><td>Personal Care Worker</td><td>Melbourne +3</td><td>2026-12-30</td></tr>
+<tr><td>G8 Education</td><td>Casual Educator</td><td>Sydney +9</td><td>2026-12-30</td></tr>
+<tr><td>Legends Global APAC</td><td>Casual Event Car Park Team</td><td>Newcastle</td><td>2026-12-30</td></tr>
+<tr><td>MSS Security</td><td>Security Officer - Part Time / Seven Network</td><td>South Australia</td><td>2026-12-30</td></tr>
+<tr><td>Queensland Government</td><td>Marketing And Events Officer - Springwood State High School, Education</td><td>Brisbane</td><td>2026-12-30</td></tr>
+<tr><td>Big River Group</td><td>Yard Person / Forklift Operator – Dry Creek</td><td>South Australia 5094</td><td>2026-12-30</td></tr>
+<tr><td>Grace Worldwide</td><td>Grg - Assistant Packer/loader</td><td>Melbourne +3</td><td>2026-12-30</td></tr>
+<tr><td>Domino's Pizza</td><td>Delivery Driver Biggera Waters</td><td>Biggera Waters</td><td>2026-12-30</td></tr>
+<tr><td>Domino's Pizza</td><td>Delivery E-bike Rider Biggera Waters</td><td>Biggera Waters</td><td>2026-12-30</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Warehouse Assistant Section Leader - Brendale</td><td>Brendale</td><td>2026-12-30</td></tr>
+<tr><td>Star Pharmacy Group</td><td>Webster Packer</td><td>Mount Gambier</td><td>2026-12-30</td></tr>
+<tr><td>CityFM</td><td>Cleaner Casual - Revo Salisbury Downs Sa</td><td>Adelaide</td><td>2026-12-30</td></tr>
+<tr><td>Central Adelaide Local Health N…</td><td>Services Assistant - Catering And Cleaning - Casual</td><td>Berri</td><td>2026-12-30</td></tr>
+<tr><td>CityFM</td><td>Cleaner Part Time - Belmont Wa</td><td>Geelong</td><td>2026-12-30</td></tr>
+<tr><td>CityFM</td><td>Cleaner Part Time - Cockburn Wa</td><td>Cockburn</td><td>2026-12-30</td></tr>
+<tr><td>Bolton Clarke</td><td>Hospitality Assistant - Laundry</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Townsville Grammar School</td><td>School Cleaners</td><td>Townsville</td><td>2026-12-30</td></tr>
+<tr><td>Australian Unity</td><td>Laundry Assistant</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Hungry Jack’s</td><td>Crew Member - Late Nights And Overnights</td><td>Ridgehaven</td><td>2026-12-30</td></tr>
+<tr><td>The Sporting Globe</td><td>Kitchen Hand</td><td>Maitland / Casual +4</td><td>2026-12-30</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Casual Crew Cronulla- New Restaurant Opening!!!</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Cook And Kitchen Crew Gyg Bondi Junction</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Cook – Guzman Y Gomez (gyg) Frenchs Forest</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>Guzman y Gomez</td><td>Casual Crew - Monash University</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Guzman y Gomez</td><td>Cook - Franchise</td><td>Brisbane +1</td><td>2026-12-30</td></tr>
+<tr><td>Pinnacle People</td><td>Casual F&b Attendants, Baristas & Foh Talent</td><td>Melbourne VIC +1</td><td>2026-12-30</td></tr>
+<tr><td>El Jannah</td><td>Dishwasher</td><td>Campbelltown +4</td><td>2026-12-30</td></tr>
+<tr><td>Delaware North</td><td>Food And Beverage Opportunities, Melbourne Venues</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Delaware North</td><td>Kitchen Steward, Mindil Beach Casino Resort</td><td>Darwin</td><td>2026-12-30</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Commis Chef</td><td>Sydney +3</td><td>2026-12-30</td></tr>
+<tr><td>Wyndham Destinations</td><td>Commis Chef</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Mosman, Sydney Centre Cook Nsw 2088</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>CLUB View</td><td>Cook</td><td>Phillip Island</td><td>2026-12-30</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Junior Store Assistant - Karingal</td><td>Karingal</td><td>2026-12-30</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Liquor Team Member - Bws Port Hedland</td><td>Port Hedland</td><td>2026-12-30</td></tr>
+<tr><td>Spotlight Retail Group</td><td>Team Member - Queanbeyan</td><td>Belconnen</td><td>2026-12-30</td></tr>
+<tr><td>Petbarn</td><td>Casual Sales Assistant - Petbarn Richlands</td><td>Richlands</td><td>2026-12-30</td></tr>
+<tr><td>Petbarn</td><td>Casual Sales Assistant - Petbarn Merrylands</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>Adairs</td><td>Sales Advisor Butler Homemaker-cas</td><td>Wa</td><td>2026-12-30</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual) - Bp Toronto, Nsw</td><td>Newcastle</td><td>2026-12-30</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual) - Bp Newnham, Tas</td><td>Newnham</td><td>2026-12-30</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual) - Bp Waterford, Qld</td><td>Brisbane</td><td>2026-12-30</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual) - Bp Dalrymple (garbutt), Qld</td><td>Dalrymple +1</td><td>2026-12-30</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual) - Bp Valentine, Nsw</td><td>Newcastle</td><td>2026-12-30</td></tr>
+<tr><td>Spendless Shoes</td><td>Casual Retail Sales Assistant</td><td>Kalgoorlie +8</td><td>2026-12-30</td></tr>
+<tr><td>Hanes Australasia</td><td>Casual Sales Assistant / Bonds Outlet / Canberra</td><td>Belconnen</td><td>2026-12-30</td></tr>
+<tr><td>Tarocash</td><td>Rockwear Casual Stylist - Dubbo, Nsw</td><td>Dubbo</td><td>2026-12-30</td></tr>
+<tr><td>Strikeforce AMC</td><td>Jura Sales Consultant (weekend Role) - Cairns</td><td>Cairns</td><td>2026-12-30</td></tr>
+<tr><td>Strikeforce AMC</td><td>Casual Merchandiser - Mars Snacking - Melbourne Bayside & Surrounds</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>H&M</td><td>Part Time Sales Advisor (chadstone, Melbourne) - 1 November 2026 To 31 January 2027</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Liverpool</td><td>Campbelltown</td><td>2026-12-30</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Norwood</td><td>Adelaide</td><td>2026-12-30</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (part Time / Afternoons / Overnight Shift) - Bp Newstead (fortitude Valley), Qld</td><td>Brisbane</td><td>2026-12-30</td></tr>
+<tr><td>Australian Red Cross</td><td>Store Assistant - Jape</td><td>Australia</td><td>2026-12-30</td></tr>
+<tr><td>Beacon Lighting</td><td>Part Time Customer Service And Sales Assistant</td><td>Melbourne +6</td><td>2026-12-30</td></tr>
+<tr><td>Swarovski</td><td>Sales Consultant - Booragoon</td><td>Perth</td><td>2026-12-30</td></tr>
 </table>
