@@ -23286,4 +23286,132 @@
 <tr><td>Australian Red Cross</td><td>Store Assistant - Jape</td><td>Australia</td><td>2026-12-30</td></tr>
 <tr><td>Beacon Lighting</td><td>Part Time Customer Service And Sales Assistant</td><td>Melbourne +6</td><td>2026-12-30</td></tr>
 <tr><td>Swarovski</td><td>Sales Consultant - Booragoon</td><td>Perth</td><td>2026-12-30</td></tr>
+<tr><td>Cater Care</td><td>Catering Assistant - Aged Care/retirement</td><td>The Basin +8</td><td>2026-12-31</td></tr>
+<tr><td>Cater Care</td><td>Catering Assistant - Aged Care/retirement - Peakhurst - Nsw</td><td>Sydney</td><td>2026-12-31</td></tr>
+<tr><td>Cater Care</td><td>Catering Assistant - Aged Care/retirement - Pines Living Act</td><td>Belconnen</td><td>2026-12-31</td></tr>
+<tr><td>Melba Support Services</td><td>Disability Support Worker - Sil - Casual</td><td>Melbourne +2</td><td>2026-12-31</td></tr>
+<tr><td>Whiddon</td><td>Assistant In Nursing - Kyogle</td><td>Kyogle</td><td>2026-12-31</td></tr>
+<tr><td>BaptistCare NSW & ACT</td><td>Personal Care Worker</td><td>Melbourne +2</td><td>2026-12-31</td></tr>
+<tr><td>NSW Health</td><td>Casual Assistant In Nursing</td><td>Broken Hill</td><td>2026-12-31</td></tr>
+<tr><td>Cater Care</td><td>Chef / Cold Larder - Aged Care/retirement - Lake Cathie Manor Nsw</td><td>Lake Cathie</td><td>2026-12-31</td></tr>
+<tr><td>Arcare</td><td>Personal Support Worker</td><td>Sydney +9</td><td>2026-12-31</td></tr>
+<tr><td>EACH</td><td>Support At Home Care Partner (non-clinical Case Manager)</td><td>Port Macquarie</td><td>2026-12-31</td></tr>
+<tr><td>Amana Living</td><td>Carer</td><td>Mandurah +1</td><td>2026-12-31</td></tr>
+<tr><td>Infinite Care</td><td>Lifestyle Assistant / Aged Care - Casa Mia, Padstow Nsw</td><td>Sydney</td><td>2026-12-31</td></tr>
+<tr><td>Central Adelaide Local Health N…</td><td>Community Support Worker</td><td>Renmark</td><td>2026-12-31</td></tr>
+<tr><td>Victorian Aboriginal Child Care…</td><td>Case Support Worker - Nugel</td><td>Preston</td><td>2026-12-31</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Tamworth South Casual Educator Nsw 2340</td><td>Tamworth</td><td>2026-12-31</td></tr>
+<tr><td>Green Leaves Early Learning</td><td>Casual Early Childhood Educator</td><td>Melbourne +1</td><td>2026-12-31</td></tr>
+<tr><td>Green Leaves Early Learning</td><td>Educator - South Plympton</td><td>South Plympton</td><td>2026-12-31</td></tr>
+<tr><td>WA Government Jobs</td><td>Aboriginal Education Support Coordinator</td><td>Pilbara Region</td><td>2026-12-31</td></tr>
+<tr><td>Coomera Anglican College</td><td>Teaching Assistant - Food Technology</td><td>Gold Coast</td><td>2026-12-31</td></tr>
+<tr><td>Wilson Group</td><td>Job Title: Casual Security Officer - Hobart</td><td>Hobart</td><td>2026-12-31</td></tr>
+<tr><td>Downer</td><td>Scuh Security Officer - Casual</td><td>Birtinya</td><td>2026-12-31</td></tr>
+<tr><td>Western Health</td><td>Population Health Promotion Officer</td><td>Melbourne</td><td>2026-12-31</td></tr>
+<tr><td>Eurofins Scientific</td><td>Plasma Sampling Team Leader</td><td>Melbourne</td><td>2026-12-31</td></tr>
+<tr><td>Eurofins Scientific</td><td>Plasma Sampling Technician</td><td>Melbourne</td><td>2026-12-31</td></tr>
+<tr><td>Programmed / PERSOLKELLY</td><td>Production Operators / Process Workers</td><td>Somersby NSW 2250</td><td>2026-12-31</td></tr>
+<tr><td>Programmed / PERSOLKELLY</td><td>Machine Operators With Forklift Licence</td><td>Campbelltown</td><td>2026-12-31</td></tr>
+<tr><td>Programmed / PERSOLKELLY</td><td>Production Operator- Dalby</td><td>Dalby</td><td>2026-12-31</td></tr>
+<tr><td>Programmed / PERSOLKELLY</td><td>Production Operator - Kingsthorpe</td><td>Kingsthorpe</td><td>2026-12-31</td></tr>
+<tr><td>Programmed / PERSOLKELLY</td><td>Freight Handlers & Courier Drivers - Toowoomba</td><td>Toowoomba</td><td>2026-12-31</td></tr>
+<tr><td>Workfast</td><td>Forklift Operator - Approx. $1300 A Week!!</td><td>Campbelltown</td><td>2026-12-31</td></tr>
+<tr><td>ProQuest Recruitment & Training</td><td>High Reach (lf) Forklifter - Rochedale</td><td>Rochedale</td><td>2026-12-31</td></tr>
+<tr><td>Scalabrini Communities</td><td>Bus Driver (wellbeing)</td><td>Allambie Road</td><td>2026-12-31</td></tr>
+<tr><td>OCS Australia</td><td>Waste Coordinator (forklift License) - Macquarie Park Nsw</td><td>Sydney</td><td>2026-12-31</td></tr>
+<tr><td>The Good Guys</td><td>Warehouse Team Member</td><td>Perth +5</td><td>2026-12-31</td></tr>
+<tr><td>BlueCare</td><td>Truck Driver</td><td>Rockhampton</td><td>2026-12-31</td></tr>
+<tr><td>Universal Parks & Resorts</td><td>Warehouse Distributor - 3rd Shift (valid Fldl Required)</td><td>Orlando</td><td>2026-12-31</td></tr>
+<tr><td>lululemon</td><td>Outbound Logistics Specialist / 12 Month Contract (distribution Center, Ravenhall)</td><td>Ravenhall</td><td>2026-12-31</td></tr>
+<tr><td>CityFM</td><td>Cleaner Casual - Dubbo Nsw</td><td>Dubbo</td><td>2026-12-31</td></tr>
+<tr><td>CityFM</td><td>Cleaner Casual - Kings Meadows</td><td>Kings Meadows</td><td>2026-12-31</td></tr>
+<tr><td>Bolton Clarke</td><td>Hospitality Assistant - Cleaner</td><td>Gold Coast +1</td><td>2026-12-31</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Housekeeping Room Attendant</td><td>Sydney +1</td><td>2026-12-31</td></tr>
+<tr><td>Airlite Group</td><td>Cleaner / Part-time</td><td>Bordertown</td><td>2026-12-31</td></tr>
+<tr><td>Bolton Clarke</td><td>Laundry</td><td>Sydney</td><td>2026-12-31</td></tr>
+<tr><td>Wyndham Destinations</td><td>Room Attendant</td><td>Melbourne +2</td><td>2026-12-31</td></tr>
+<tr><td>Spotless</td><td>Pt Cleaner - Melbourne Connect</td><td>Melbourne</td><td>2026-12-31</td></tr>
+<tr><td>Hungry Jack's</td><td>Shift Supervisor Casual Armidale</td><td>Armidale</td><td>2026-12-31</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Commis Chef</td><td>Sydney +4</td><td>2026-12-31</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Cook - Birtinya Gyg</td><td>Birtinya</td><td>2026-12-31</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Casual Crew</td><td>Brisbane +2</td><td>2026-12-31</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Cook - Aspendale Gardens</td><td>Melbourne</td><td>2026-12-31</td></tr>
+<tr><td>Pinnacle People</td><td>Casual F&b Attendants, Baristas & Foh Talent</td><td>Melbourne VIC +2</td><td>2026-12-31</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Cook - Emu Hotel</td><td>Adelaide</td><td>2026-12-31</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Food And Beverage Attendant - Anglers Arms Hotel</td><td>Gold Coast</td><td>2026-12-31</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Chef - Village Hotel</td><td>Adelaide</td><td>2026-12-31</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Kitchen Attendant - Pelican Waters Hotel</td><td>Maroochydore</td><td>2026-12-31</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Food And Beverage Attendant - Miami Tavern</td><td>Gold Coast</td><td>2026-12-31</td></tr>
+<tr><td>Contemporary Catering</td><td>Chef</td><td>Sydney +5</td><td>2026-12-31</td></tr>
+<tr><td>Sydney Adventist Hospital</td><td>Chef</td><td>Sydney</td><td>2026-12-31</td></tr>
+<tr><td>Taronga Western Plains Zoo</td><td>Chef - Twpz</td><td>Dubbo</td><td>2026-12-31</td></tr>
+<tr><td>Federal Group</td><td>Food And Beverage Gaming Attendant</td><td>Bridgewater</td><td>2026-12-31</td></tr>
+<tr><td>Cater Care</td><td>Casual Chef</td><td>Maroochydore</td><td>2026-12-31</td></tr>
+<tr><td>St Margaret’s Anglican Girls Sc…</td><td>Kitchen Hand</td><td>Brisbane</td><td>2026-12-31</td></tr>
+<tr><td>Southern Cross Care WA</td><td>Cook</td><td>Kalgoorlie</td><td>2026-12-31</td></tr>
+<tr><td>Neurosurgeon role (org unclear)</td><td>Hotel Services Assistant</td><td>Brisbane</td><td>2026-12-31</td></tr>
+<tr><td>St Vincent’s Hospital Melbourne</td><td>Hotel Services Assistant</td><td>Brisbane</td><td>2026-12-31</td></tr>
+<tr><td>Endeavour Group</td><td>Food And Beverage Attendant - Petrie Hotel</td><td>Brisbane</td><td>2026-12-31</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Income Controller</td><td>Algiers</td><td>2026-12-31</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Receiving Clerk</td><td>Algiers</td><td>2026-12-31</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Food & Beverage Supervisor</td><td>Adelaide</td><td>2026-12-31</td></tr>
+<tr><td>Wyndham Destinations</td><td>Cook</td><td>Melbourne +1</td><td>2026-12-31</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Shift Leader - Gyg Fairfield Waters</td><td>Idalia</td><td>2026-12-31</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Shift Leader - Part Time</td><td>Brisbane</td><td>2026-12-31</td></tr>
+<tr><td>Guzman y Gomez Mexican Kitchen</td><td>Part Time Cook - St Ives</td><td>St Ives</td><td>2026-12-31</td></tr>
+<tr><td>Village Roadshow Theme Parks</td><td>Farmstay Host (internal)</td><td>Gold Coast</td><td>2026-12-31</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Liquor Team Member - Bws Gosnells Hotel Drive</td><td>Perth</td><td>2026-12-31</td></tr>
+<tr><td>Starbucks Australia</td><td>Part Time Shift Supervisor - Garden City</td><td>Garden City</td><td>2026-12-31</td></tr>
+<tr><td>Uniting Kingscliff</td><td>Hotel Services Officer - Kitchen Hand/cook</td><td>Gold Coast</td><td>2026-12-31</td></tr>
+<tr><td>Green Leaves Early Learning</td><td>Kitchen Hand</td><td>Knox +1</td><td>2026-12-31</td></tr>
+<tr><td>UnitingCare</td><td>Hotel Services Officer - Kitchen Hand/cook</td><td>Gold Coast</td><td>2026-12-31</td></tr>
+<tr><td>Queensland Health</td><td>Cook</td><td>Ingham</td><td>2026-12-31</td></tr>
+<tr><td>Lutheran Aged Care</td><td>Kitchen Hand</td><td>Albury</td><td>2026-12-31</td></tr>
+<tr><td>Marriott International</td><td>Wheels Attendant (porter)</td><td>Brisbane</td><td>2026-12-31</td></tr>
+<tr><td>Woolworths Supermarkets</td><td>Junior Innovation Chef</td><td>Sydney</td><td>2026-12-31</td></tr>
+<tr><td>Adairs</td><td>Sales Advisor Bundaberg-cas</td><td>Queensland</td><td>2026-12-31</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual) - Bp Huntingdale, Wa</td><td>Perth</td><td>2026-12-31</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual) - Bp Dalrymple (garbutt), Qld</td><td>Dalrymple +1</td><td>2026-12-31</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual) - Bp Kangaroo Flat, Vic</td><td>Bendigo</td><td>2026-12-31</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual) - Bp Oxenford, Qld</td><td>Oxenford</td><td>2026-12-31</td></tr>
+<tr><td>BP Service Stations</td><td>Customer Service Representative (casual) - Bp Valentine, Nsw</td><td>Newcastle</td><td>2026-12-31</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Liquor Team Member - Bws Kyogle</td><td>Kyogle</td><td>2026-12-31</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Liquor Team Member - Bws Eight Mile Plains</td><td>Brisbane</td><td>2026-12-31</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Liquor Team Member - Bws Cowra</td><td>Cowra</td><td>2026-12-31</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Liquor Team Member - Bws Bli Bli</td><td>Maroochydore</td><td>2026-12-31</td></tr>
+<tr><td>Spendless Shoes</td><td>Casual Retail Sales Assistant</td><td>Kalgoorlie +11</td><td>2026-12-31</td></tr>
+<tr><td>Spotlight Retail Group</td><td>Team Member - Bennetts Green</td><td>Regional</td><td>2026-12-31</td></tr>
+<tr><td>Petbarn</td><td>Casual Sales Assistant And Full Time Supervisor - Petbarn Woden</td><td>Woden</td><td>2026-12-31</td></tr>
+<tr><td>Swarovski</td><td>Casual Sales Consultant - Morley</td><td>Perth</td><td>2026-12-31</td></tr>
+<tr><td>Ampol</td><td>Team Member - Broome North</td><td>Broome North</td><td>2026-12-31</td></tr>
+<tr><td>Ampol</td><td>Team Member - Yass Valley Way</td><td>Belconnen</td><td>2026-12-31</td></tr>
+<tr><td>POP MART Global</td><td>Field Replenishment Merchandiser</td><td>Brisbane</td><td>2026-12-31</td></tr>
+<tr><td>JB Hi-Fi</td><td>Retail Team Member</td><td>Mackay +1</td><td>2026-12-31</td></tr>
+<tr><td>MYER</td><td>Sales Assistant - Casual - Dotti - Bathurst</td><td>Bathurst</td><td>2026-12-31</td></tr>
+<tr><td>Dotti</td><td>Sales Assistant - Casual - Dotti - Bathurst</td><td>Bathurst</td><td>2026-12-31</td></tr>
+<tr><td>Repco Australia - A Division of…</td><td>Sales Assistant - Amx Rockhampton - Casual</td><td>Rockhampton</td><td>2026-12-31</td></tr>
+<tr><td>Assembly Label</td><td>Casual Retail Stylist</td><td>Sydney</td><td>2026-12-31</td></tr>
+<tr><td>Anglicare TAS</td><td>Customer Service Assistant</td><td>Hobart</td><td>2026-12-31</td></tr>
+<tr><td>Beacon Lighting</td><td>Casual Customer Service And Sales Assistant</td><td>Ballarat VIC +4</td><td>2026-12-31</td></tr>
+<tr><td>Kiddman</td><td>Retail Assistant- Tamworth</td><td>Tamworth</td><td>2026-12-31</td></tr>
+<tr><td>Bed, Bath N' Table</td><td>Casual Sales Assistant / Fountain Gate</td><td>Fountain Gate</td><td>2026-12-31</td></tr>
+<tr><td>Hanes Australasia</td><td>Casual Sales Assistant / Bonds / Bendigo</td><td>Bendigo</td><td>2026-12-31</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Marrickville</td><td>Sydney</td><td>2026-12-31</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Alexandra Hills</td><td>Brisbane</td><td>2026-12-31</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Somerville</td><td>Melbourne</td><td>2026-12-31</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Richmond</td><td>Melbourne</td><td>2026-12-31</td></tr>
+<tr><td>Aldi Stores Limited</td><td>Retail Assistant - Gilles Plains</td><td>Gilles Plains</td><td>2026-12-31</td></tr>
+<tr><td>Pinnacle Drinks</td><td>Liquor Team Member - Bws Malaga</td><td>Malaga</td><td>2026-12-31</td></tr>
+<tr><td>VilleroyBoch</td><td>Shop Employee</td><td>Gold Coast</td><td>2026-12-31</td></tr>
+<tr><td>Nike Digital</td><td>Part Time Athlete (retail Associate) - 15 Hours Per Week</td><td>Belconnen</td><td>2026-12-31</td></tr>
+<tr><td>MYER</td><td>Sales Assistant - Part Time - Just Jeans - Innaloo</td><td>Perth</td><td>2026-12-31</td></tr>
+<tr><td>Dotti</td><td>Sales Assistant - Part Time - Just Jeans - Innaloo</td><td>Perth</td><td>2026-12-31</td></tr>
+<tr><td>The Salvation Army</td><td>Part-time Sales Assistant</td><td>Brisbane</td><td>2026-12-31</td></tr>
+<tr><td>Crossmark</td><td>Retail Planogram Merchandiser - Edmonton - Qld</td><td>Cairns</td><td>2026-12-31</td></tr>
+<tr><td>Crossmark</td><td>Retail Planogram Merchandiser - Cairns - Qld</td><td>Cairns</td><td>2026-12-31</td></tr>
+<tr><td>Prosegur</td><td>Prosegurchange - Retail Fx Sales Consultant - Brisbane Airport</td><td>Brisbane Airport</td><td>2026-12-31</td></tr>
+<tr><td>Ally Fashion</td><td>Part Time Sales Assistant - Mildura, Vic</td><td>Mildura</td><td>2026-12-31</td></tr>
+<tr><td>POP MART Global</td><td>Part-time Sales Associate (sydney Airport)</td><td>Sydney</td><td>2026-12-31</td></tr>
+<tr><td>Fuse Recruitment</td><td>Customer Service Officer</td><td>Brisbane</td><td>2026-12-31</td></tr>
+<tr><td>WSB Distributors</td><td>Sales Administration (12-month Fixed Term Contract)</td><td>Clare</td><td>2026-12-31</td></tr>
 </table>
